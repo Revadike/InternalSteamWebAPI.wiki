@@ -1,7 +1,7 @@
 # POST /ajaxrequestplaytestaccess/:appid
 
 ## Rate limits
-*No known rate limit*
+> *No known rate limit*
 
 ## Request
 > **Authenticated**: yes
