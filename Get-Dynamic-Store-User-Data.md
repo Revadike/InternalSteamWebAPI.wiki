@@ -20,7 +20,7 @@
 > | `v` | number | no | Version, used for cache-control (any other key name would suffice too) |
 
 ## Response
-### 200 OK
+> ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `rgWishlist[]` | array | `TODO` |
