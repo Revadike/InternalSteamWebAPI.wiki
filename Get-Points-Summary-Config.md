@@ -1,4 +1,4 @@
-# GET /dynamicstore/userdata
+# GET /pointssummary/ajaxgetasyncconfig
 
 ## Rate limits
 > *No known rate limit*
