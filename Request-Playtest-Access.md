@@ -23,14 +23,14 @@
 > | `sessionid` | string | yes | The value of the `sessionid` cookie |
 
 ## Response
-### 200 OK
+> ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `granted` | number | `1` if it granted you instant access to the playtest, `null` if only requested access |
 > | `success` | number | `1` if successful |
 > | `rwgrsn` | number | `-2` |
-
-### 401 Unauthorized
+>
+> ### 401 Unauthorized
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > |  | boolean | `false` |
