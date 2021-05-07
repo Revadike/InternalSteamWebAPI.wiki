@@ -7,6 +7,7 @@ Welcome to the unofficial Steam Web API Documentation!
 
  * POST [/ajaxrequestplaytestaccess/:appid](/Revadike/UnofficialSteamWebAPI/wiki/Request-Playtest-Access) ([*](#welcome))
  * GET [/dynamicstore/userdata](/Revadike/UnofficialSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#welcome))
+ * GET [/pointssummary/ajaxgetasyncconfig](/Revadike/UnofficialSteamWebAPI/wiki/Get-Points-Summary-Config) ([*](#welcome))
 
 ## `help.steampowered.com`
 
