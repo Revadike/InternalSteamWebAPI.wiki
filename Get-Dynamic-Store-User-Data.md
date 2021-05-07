@@ -1,5 +1,8 @@
 # GET /dynamicstore/userdata
 
+## Rate limits
+*No known rate limit*
+
 ## Request
 > **Authenticated**: yes
 > 
