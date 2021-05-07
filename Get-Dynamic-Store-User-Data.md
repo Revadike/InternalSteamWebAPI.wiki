@@ -52,7 +52,7 @@
 GET https://store.steampowered.com/dynamicstore/userdata
 ```
 ```json
-VM214:1 {
+{
     "rgWishlist": [],
     "rgOwnedPackages": [],
     "rgOwnedApps": [],
