@@ -12,7 +12,6 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET /actions/EmoticonData
  * GET /actions/GameAvatars
  * GET /actions/QueryLocations/:country/:region
- * POST [/ajaxrequestplaytestaccess/:appid](/Revadike/UnofficialSteamWebAPI/wiki/Request-Playtest-Access) ([*](#documentation))
  * GET /api/featured
  * GET /api/libraryappdetails
  * GET /api/messages
@@ -46,3 +45,4 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET /textfilter/ajaxgettextfiltercustomwords
  * GET /textfilter/gettextfilterdictionary
  * GET /updated/ajaxgetmyappsraw
+ * POST [/ajaxrequestplaytestaccess/:appid](/Revadike/UnofficialSteamWebAPI/wiki/Request-Playtest-Access) ([*](#documentation))
