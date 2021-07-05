@@ -15,7 +15,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `appid` | number | Yes | `Store presence for the appid is required` |
+> | `appid` | number | Yes | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 
 ## Response
 > ### 200 OK
