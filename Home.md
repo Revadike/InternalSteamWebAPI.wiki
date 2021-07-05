@@ -33,7 +33,7 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET /market/popular
  * GET /market/recent
  * GET /market/search/render
- * GET /miniprofile/:accountid/json/
+ * GET [/miniprofile/:accountid/json/](/Revadike/UnofficialSteamWebAPI/wiki/Get-miniprofile-accountid-json) (WIP)
  * GET /my/ajaxgroupinvite
  * GET /ogg/:appid/ajaxgetvanityandclanid/
  * GET /points/heroimage
