@@ -15,7 +15,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `origin` | `TODO` | no | `TODO` |
+> | `origin` | string | no | The origin URL, changes the `Access-Control-Allow-Origin` header in response |
 
 ## Response
 > ### 200 OK
