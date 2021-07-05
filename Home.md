@@ -13,7 +13,7 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET /actions/GameAvatars
  * GET /actions/QueryLocations/:country/:region
  * GET /api/featured
- * GET /api/libraryappdetails
+ * GET [/api/libraryappdetails](/Revadike/UnofficialSteamWebAPI/wiki/Get-library-app-details) ([*](#documentation))
  * GET /api/messages
  * GET /api/storesearch
  * GET /apphoverpublic/:appid
