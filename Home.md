@@ -44,5 +44,5 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET /textfilter/ajaxgetfriendslist
  * GET /textfilter/ajaxgettextfiltercustomwords
  * GET /textfilter/gettextfilterdictionary
- * GET /updated/ajaxgetmyappsraw
+ * GET [/updated/ajaxgetmyappsraw](/Revadike/UnofficialSteamWebAPI/wiki/Get-my-apps-raw) ([*](#documentation))
  * POST [/ajaxrequestplaytestaccess/:appid](/Revadike/UnofficialSteamWebAPI/wiki/Request-Playtest-Access) ([*](#documentation))
