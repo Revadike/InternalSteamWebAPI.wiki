@@ -22,10 +22,10 @@
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `status` | number | `1` do have a store page, `2` do not have a store page|
-> | `appid` | number | appid |
-> | `name` | string| title |
+> | `appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `name` | string| Title of the app |
 > | `strFullDescription` | string| ABOUT THIS GAME section of the store page. |
-> | `strSnippet` | string| Short Description, Length: 200-300 characters. |
+> | `strSnippet` | string| Short description, length: 200-300 characters. |
 > | `rgDevelopers[]` | array | Array of developers |
 > | `rgDevelopers[].name` | string | Name of the developer |
 > | `rgDevelopers[].url` | string | Website of the developer, `null` if none |
