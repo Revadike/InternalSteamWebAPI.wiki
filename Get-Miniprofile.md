@@ -15,7 +15,7 @@
 > **Variables**:
 > | **Name** | **Type**  | **Description** |
 > |:---|:---|:---|
-> | `:accountid` | `number ` | The Steam account number ("W"-part in SteamID3) |
+> | `:accountid` | number | The Steam account number (["W"-part in SteamID3](https://developer.valvesoftware.com/wiki/SteamID#Steam_ID_as_a_Steam_Community_ID)) |
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
