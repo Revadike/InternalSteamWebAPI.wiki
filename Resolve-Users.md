@@ -15,13 +15,24 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `steamids` |  | Yes |  |
+> | `steamids` | array | Yes | Concatenated array of [SteamID64](https://developer.valvesoftware.com/wiki/SteamID#Steam_ID_as_a_Steam_Community_ID)'s, separated by `,` (max 200) |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-
+> | []steamid | string | The [SteamID64](https://developer.valvesoftware.com/wiki/SteamID#Steam_ID_as_a_Steam_Community_ID) of the user |
+> | []accountid | number | The Steam account number (["W"-part in SteamID3](https://developer.valvesoftware.com/wiki/SteamID#Steam_ID_as_a_Steam_Community_ID)) |
+> | []persona_name | string | The player's persona name (display name) |
+> | []avatar_url | string | The last part of the player's avatar URL. Repeating `0`'s, if none. |
+> | []profile_url | string | |
+> | []persona_state | number | |
+> | []city | string | |
+> | []state | string | |
+> | []country | string | |
+> | []real_name | string | |
+> | []is_friend | boolean | If authenticated, whether this is a steam friend, else `false` |
+> | []friends_in_common | number | If authenticated, how many friends in common, else `0` |
 
 ## Example
 ```
