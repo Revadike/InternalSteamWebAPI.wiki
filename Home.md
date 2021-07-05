@@ -8,7 +8,7 @@ Welcome to the unofficial Steam Web API Documentation!
 
 *Requires session to be authenticated / logged in to Steam
 
- * GET /actions/ajaxresolveusers
+ * GET [/actions/ajaxresolveusers](/Revadike/UnofficialSteamWebAPI/wiki/Resolve-Users)
  * GET /actions/EmoticonData
  * GET /actions/GameAvatars
  * GET /actions/QueryLocations/:country/:region
