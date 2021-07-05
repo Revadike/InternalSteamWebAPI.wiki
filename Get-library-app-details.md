@@ -15,7 +15,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `appid` | `TODO` | Yes | `Store presence for the appid is required` |
+> | `appid` | number | Yes | `Store presence for the appid is required` |
 
 ## Response
 > ### 200 OK
