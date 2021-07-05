@@ -26,13 +26,13 @@
 > | `name` | string| title |
 > | `strFullDescription` | string| ABOUT THIS GAME section of the store page. |
 > | `strSnippet` | string| Short Description, Length: 200-300 characters. |
-> | `rgDevelopers` | array \| object| `[]` if empty |
-> | `rgDevelopers.name` | string | Name of the developers |
-> | `rgDevelopers.url` | string | Website of the developers, `null` if none |
-> | `rgPublishers` | array \| object| `[]` if empty |
-> | `rgPublishers.name` | string | Name of the publishers |
-> | `rgPublishers.url` | string | Website of the publishers, `null` if none |
-> | `rgSocialMedia` | array \| object | `[]` if empty |
+> | `rgDevelopers[]` | array | Array of developers |
+> | `rgDevelopers[].name` | string | Name of the developer |
+> | `rgDevelopers[].url` | string | Website of the developer, `null` if none |
+> | `rgPublishers[]` | array | Array of publishers |
+> | `rgPublishers[].name` | string | Name of the publisher |
+> | `rgPublishers[].url` | string | Website of the publisher, `null` if none |
+> | `rgSocialMedia[]` | array | Array of social media |
 
 ## Example
 ```
