@@ -8,7 +8,7 @@
 > 
 > **Method**: `GET`
 > 
-> **Host**: `steamcommunity.com` or `community.cloudflare.steamstatic.com` (no auth)
+> **Host**: `steamcommunity.com` or `community.cloudflare.steamstatic.com`
 > 
 > **Path**: `/miniprofile/:accountid/json/`
 > 
