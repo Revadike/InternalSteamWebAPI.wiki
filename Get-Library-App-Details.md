@@ -10,7 +10,7 @@
 > 
 > **Host**: `store.steampowered.com`
 > 
-> **Path**: `/api/libraryappdetails/`
+> **Path**: `/api/libraryappdetails`
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
