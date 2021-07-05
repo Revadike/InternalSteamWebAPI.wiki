@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: No
+> **Authenticated**: no
 > 
 > **Method**: `GET`
 > 
@@ -15,7 +15,7 @@
 > **Variables**:
 > | **Name** | **Type**  | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `:accountid` | `number ` | Yes | The Steam account number ("W"-part in SteamID3) |
+> | `:accountid` | `number ` | yes | The Steam account number ("W"-part in SteamID3) |
 
 ## Response
 > ### 200 OK
