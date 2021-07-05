@@ -8,7 +8,7 @@
 > 
 > **Method**: `GET`
 > 
-> **Host**: `store.steampowered.com` or `steamcommunity.com`
+> **Host**: `store.steampowered.com`
 > 
 > **Path**: `/api/libraryappdetails/`
 > 
