@@ -25,6 +25,7 @@
 > | `appid` | number | appid |
 > | `name` | string| title |
 > | `strFullDescription` | string| ABOUT THIS GAME section of the store page. |
+> | `strSnippet` | string| Short Description, Length: 200-300 characters. |
 > | `rgDevelopers` | array \| object| `[]` if empty |
 > | `rgPublishers` | array \| object| `[]` if empty |
 > | `rgSocialMedia` | array \| object | `[]` if empty |
