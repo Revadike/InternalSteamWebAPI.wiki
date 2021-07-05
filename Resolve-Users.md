@@ -25,12 +25,12 @@
 > | []accountid | number | The Steam account number (["W"-part in SteamID3](https://developer.valvesoftware.com/wiki/SteamID#Steam_ID_as_a_Steam_Community_ID)) |
 > | []persona_name | string | The player's persona name (display name) |
 > | []avatar_url | string | The last part of the player's avatar URL. Repeating `0`'s, if none. |
-> | []profile_url | string | |
-> | []persona_state | number | |
-> | []city | string | |
-> | []state | string | |
-> | []country | string | |
-> | []real_name | string | |
+> | []profile_url | string | The custom URL part of the player's Steam Community profile link. Empty string, if none. |
+> | []persona_state | number | The user's current status. 0 - Offline or private, 1 - Online, 2 - Busy, 3 - Away, 4 - Snooze, 5 - looking to trade, 6 - looking to play |
+> | []city | string | The city of the user. Empty string, if none. |
+> | []state | string | The state of the user. Empty string, if none.|
+> | []country | string | The country of the user. Empty string, if none.|
+> | []real_name | string | The real name of the user. Empty string, if none.|
 > | []is_friend | boolean | If authenticated, whether this is a steam friend, else `false` |
 > | []friends_in_common | number | If authenticated, how many friends in common, else `0` |
 
