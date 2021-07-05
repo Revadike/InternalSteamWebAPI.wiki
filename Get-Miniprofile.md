@@ -14,7 +14,7 @@
 > 
 > **Variables**:
 > | **Name** | **Type**  | **Description** |
-> |:---|:---|:---|:---|
+> |:---|:---|:---|
 > | `:accountid` | `number ` | The Steam account number ("W"-part in SteamID3) |
 
 ## Response
