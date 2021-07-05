@@ -12,10 +12,10 @@
 > 
 > **Path**: `/miniprofile/:accountid/json/`
 > 
-> **Query Parameters**:
-> | **Name** | **Type** | **Required** | **Description** |
+> **Variables**:
+> | **Name** | **Type**  | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `accountid` | `number ` | Yes | `The Steam account number ("W"-part in SteamID3)` |
+> | `:accountid` | `number ` | Yes | The Steam account number ("W"-part in SteamID3) |
 
 ## Response
 > ### 200 OK
