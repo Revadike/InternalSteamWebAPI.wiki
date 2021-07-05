@@ -21,9 +21,6 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `1` if successful |
-> | `data` | array \| object | `[]` if empty |
-
 > | `status` | number | `1` do have a store page, `2` do not have a store page|
 > | `appid` | number | appid |
 > | `name` | string| title |
