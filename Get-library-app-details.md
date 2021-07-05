@@ -24,6 +24,14 @@
 > | `success` | number | `1` if successful |
 > | `data` | array \| object | `[]` if empty |
 
+> | `status` | number | `1` do have a store page, `2` do not have a store page|
+> | `appid` | number | appid |
+> | `name` | string| title |
+> | `strFullDescription` | string| ABOUT THIS GAME section of the store page. |
+> | `rgDevelopers` | array \| object| `[]` if empty |
+> | `rgPublishers` | array \| object| `[]` if empty |
+> | `rgSocialMedia` | array \| object | `[]` if empty |
+
 ## Example
 ```
 GET https://store.steampowered.com/api/libraryappdetails/?appid=730
