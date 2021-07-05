@@ -15,22 +15,23 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `appid` | number | Yes | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `appid` | number | No | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `l` | string | No | Language |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `status` | number | `1` do have a store page, `2` do not have a store page|
-> | `appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `appid` | string | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 > | `name` | string| Title of the app |
-> | `strFullDescription` | string| ABOUT THIS GAME section of the store page. |
-> | `strSnippet` | string| Short description, length: 200-300 characters. |
+> | `strFullDescription` | string| ABOUT THIS GAME section of the store page (HTML string), empty string if none. |
+> | `strSnippet` | string| Short description, length: 200-300 characters, empty string if none. |
 > | `rgDevelopers[]` | array | Array of developers |
-> | `rgDevelopers[].name` | string | Name of the developer |
+> | `rgDevelopers[].name` | string | Name of the developer, `null` if none |
 > | `rgDevelopers[].url` | string | Website of the developer, `null` if none |
 > | `rgPublishers[]` | array | Array of publishers |
-> | `rgPublishers[].name` | string | Name of the publisher |
+> | `rgPublishers[].name` | string | Name of the publisher, `null` if none |
 > | `rgPublishers[].url` | string | Website of the publisher, `null` if none |
 > | `rgSocialMedia[]` | array | Array of social media |
 
