@@ -1,4 +1,4 @@
-# GET /api/libraryappdetails/?appid=730
+# GET /api/libraryappdetails
 
 ## Rate limits
 > *No known rate limit*
@@ -27,7 +27,11 @@
 > | `strFullDescription` | string| ABOUT THIS GAME section of the store page. |
 > | `strSnippet` | string| Short Description, Length: 200-300 characters. |
 > | `rgDevelopers` | array \| object| `[]` if empty |
+> | `rgDevelopers.name` | string | Name of the developers |
+> | `rgDevelopers.url` | string | Website of the developers, `null` if none |
 > | `rgPublishers` | array \| object| `[]` if empty |
+> | `rgPublishers.name` | string | Name of the publishers |
+> | `rgPublishers.url` | string | Website of the publishers, `null` if none |
 > | `rgSocialMedia` | array \| object | `[]` if empty |
 
 ## Example
