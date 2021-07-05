@@ -8,7 +8,7 @@
 > 
 > **Method**: `GET`
 > 
-> **Host**: `steamcommunity.com` or `community.cloudflare.steamstatic.com`
+> **Host**: `steamcommunity.com`, `steam-chat.com` or `community.cloudflare.steamstatic.com`
 > 
 > **Path**: `/miniprofile/:accountid/json/`
 > 
@@ -16,6 +16,11 @@
 > | **Name** | **Type**  | **Description** |
 > |:---|:---|:---|
 > | `:accountid` | `number ` | The Steam account number ("W"-part in SteamID3) |
+> 
+> **Query Parameters**:
+> | **Name** | **Type** | **Required** | **Description** |
+> |:---|:---|:---|:---|
+> | `origin` | string | no | The origin URL, changes the `Access-Control-Allow-Origin` header in response |
 
 ## Response
 > ### 200 OK
