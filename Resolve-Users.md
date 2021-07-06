@@ -31,33 +31,10 @@
 > | []state | string | The state of the user. Empty string, if none.|
 > | []country | string | The country of the user. Empty string, if none.|
 > | []real_name | string | The real name of the user. Empty string, if none.|
-> | []is_friend | boolean | If authenticated, whether this is a steam friend, else `false`. if multiple ids, then is_friend is omitted Example 2 |
-> | []friends_in_common | number | If authenticated, how many friends in common, else `0`. if multiple ids, then friends_in_common is omitted Example 2 |
+> | []is_friend | boolean | If authenticated, whether this is a steam friend, else `false`. Omitted, if multiple steamids were provided. |
+> | []friends_in_common | number | If authenticated, how many friends in common, else `0`. Omitted, if multiple steamids were provided. |
 
 ## Example
-```
-GET https://steamcommunity.com/actions/ajaxresolveusers?steamids=76561198042965266
-```
-```json
-[
-  {
-    "steamid": "76561198042965266",
-    "accountid": 82699538,
-    "persona_name": "Revadike",
-    "avatar_url": "67db6e3a056e16b8389085dc3eae5ec6b12660a4",
-    "profile_url": "revadike",
-    "persona_state": 1,
-    "city": "",
-    "state": "",
-    "country": "",
-    "real_name": "revadike.com",
-    "is_friend": false,
-    "friends_in_common": 0
-  }
-]
-```
-
-## Example 2
 ```
 GET https://steamcommunity.com/actions/ajaxresolveusers?steamids=76561198034957967,76561198042965266
 ```
