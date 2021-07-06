@@ -19,7 +19,7 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `l` | string | `TODO` | `TODO` |
-> | `origin` | string | no | The origin URL, changes the `Access-Control-Allow-Origin` header in response |
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in response |
 
 ## Response
 > ### 200 OK
