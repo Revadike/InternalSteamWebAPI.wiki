@@ -1,4 +1,4 @@
-# GET /miniprofile/110644573/json/
+# GET /miniprofile/:accountid/json/
 ## Rate limits
 > *No known rate limit*
 ## Request
