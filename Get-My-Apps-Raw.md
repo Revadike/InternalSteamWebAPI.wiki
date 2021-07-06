@@ -15,9 +15,9 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `page` | number | no | Index of the page |
-> | `numPerPage` | number | no | The amount of items per page |
-> | `includeAnnouncements` | boolean | no | Whether to include announcements (not working?) |
+> | `page` | number | No | Index of the page |
+> | `numPerPage` | number | No | The amount of items per page |
+> | `includeAnnouncements` | boolean | No | Whether to include announcements (not working?) |
 
 ## Response
 > ### 200 OK
