@@ -8,7 +8,7 @@
 > 
 > **Host**: `steam-chat.com`
 > 
-> **Path**: `/miniprofile/110644573/json/`
+> **Path**: `/miniprofile/:accountid/json/`
 >
 > **Variables**:
 > | **Name** | **Type**  | **Description** |
@@ -18,7 +18,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `l` | string | `TODO` | `TODO` |
+> | `l` | string | No | Language |
 > | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in response |
 
 ## Response
