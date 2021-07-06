@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: yes
+> **Authenticated**: Yes
 > 
 > **Method**: `GET`
 > 
@@ -15,7 +15,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `origin` | string | no | The origin URL, changes the `Access-Control-Allow-Origin` header in response |
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in response |
 
 ## Response
 > ### 200 OK
