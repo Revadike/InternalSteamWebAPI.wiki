@@ -2,7 +2,7 @@
 ## Rate limits
 > *No known rate limit*
 ## Request
-> **Authenticated**: `No`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -27,16 +27,6 @@
 > | `rgRecentGames[].avatars[]` | array | `TODO` |
 > | `rgRecentGames[].avatars[].ordinal` | number | `TODO` |
 > | `rgRecentGames[].avatars[].avatar_hash` | string | `TODO` |
-> | `[]ordinal` | number | `TODO` |
-> | `[]avatar_hash` | string | `TODO` |
-> | `[]appid` | number | `TODO` |
-> | `[]name` | string | `TODO` |
-> | `[]avatar_count` | number | `TODO` |
-> | `[]avatars[]` | array | `TODO` |
-> | `[]avatars[].ordinal` | number | `TODO` |
-> | `[]avatars[].avatar_hash` | string | `TODO` |
-> | `[]ordinal` | number | `TODO` |
-> | `[]avatar_hash` | string | `TODO` |
 > | `rgOwnedGames[]` | array | `TODO` |
 > | `rgOwnedGames[].appid` | number | `TODO` |
 > | `rgOwnedGames[].name` | string | `TODO` |
@@ -44,16 +34,6 @@
 > | `rgOwnedGames[].avatars[]` | array | `TODO` |
 > | `rgOwnedGames[].avatars[].ordinal` | number | `TODO` |
 > | `rgOwnedGames[].avatars[].avatar_hash` | string | `TODO` |
-> | `[]ordinal` | number | `TODO` |
-> | `[]avatar_hash` | string | `TODO` |
-> | `[]appid` | number | `TODO` |
-> | `[]name` | string | `TODO` |
-> | `[]avatar_count` | number | `TODO` |
-> | `[]avatars[]` | array | `TODO` |
-> | `[]avatars[].ordinal` | number | `TODO` |
-> | `[]avatars[].avatar_hash` | string | `TODO` |
-> | `[]ordinal` | number | `TODO` |
-> | `[]avatar_hash` | string | `TODO` |
 > | `rgOtherGames[]` | array | `TODO` |
 > | `rgOtherGames[].appid` | number | `TODO` |
 > | `rgOtherGames[].name` | string | `TODO` |
@@ -61,16 +41,6 @@
 > | `rgOtherGames[].avatars[]` | array | `TODO` |
 > | `rgOtherGames[].avatars[].ordinal` | number | `TODO` |
 > | `rgOtherGames[].avatars[].avatar_hash` | string | `TODO` |
-> | `[]ordinal` | number | `TODO` |
-> | `[]avatar_hash` | string | `TODO` |
-> | `[]appid` | number | `TODO` |
-> | `[]name` | string | `TODO` |
-> | `[]avatar_count` | number | `TODO` |
-> | `[]avatars[]` | array | `TODO` |
-> | `[]avatars[].ordinal` | number | `TODO` |
-> | `[]avatars[].avatar_hash` | string | `TODO` |
-> | `[]ordinal` | number | `TODO` |
-> | `[]avatar_hash` | string | `TODO` |
 
 ## Example
 ```
