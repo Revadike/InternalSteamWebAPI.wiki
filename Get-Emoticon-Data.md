@@ -9,6 +9,10 @@
 > **Host**: `steamcommunity.com`
 > 
 > **Path**: `/actions/EmoticonData`
+> 
+> **Query Parameters**:
+> | **Name** | **Type** | **Required** | **Description** |
+> |:---|:---|:---|:---|
 
 ## Response
 > ### 200 OK
@@ -21,12 +25,6 @@
 > | `emoticons[].use_count` | number | `TODO` |
 > | `emoticons[].time_received` | number | `TODO` |
 > | `emoticons[].appid` | number | `TODO` |
-> | `[]name` | string | `TODO` |
-> | `[]count` | number | `TODO` |
-> | `[]time_last_used` | number | `TODO` |
-> | `[]use_count` | number | `TODO` |
-> | `[]time_received` | number | `TODO` |
-> | `[]appid` | number | `TODO` |
 > | `success` | number | `TODO` |
 > | `rwgrsn` | number | `TODO` |
 
