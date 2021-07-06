@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: yes
+> **Authenticated**: Yes
 > 
 > **Method**: `POST`
 > 
