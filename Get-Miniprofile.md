@@ -2,7 +2,7 @@
 ## Rate limits
 > *No known rate limit*
 ## Request
-> **Authenticated**: `No`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
