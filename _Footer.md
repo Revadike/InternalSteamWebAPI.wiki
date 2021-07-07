@@ -1,0 +1,1 @@
+![logo](https://github.com/Revadike/UnofficialSteamWebAPI/raw/master/logo.png)
