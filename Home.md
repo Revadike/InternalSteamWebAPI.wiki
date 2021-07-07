@@ -13,7 +13,7 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET [/actions/EmoticonData](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Emoticon-Data)
  * GET [/actions/GameAvatars](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Game-Avatars)
  * GET [/actions/QueryLocations/:country/:region](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-QueryLocations)
- * GET [/api/featured]()
+ * GET /api/featured
  * GET [/api/libraryappdetails](/Revadike/UnofficialSteamWebAPI/wiki/Get-library-app-details)
  * GET [/api/messages](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Marketing-Messages)
  * GET [/api/storesearch](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Search-Store)
@@ -21,14 +21,14 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET [/broadcast/ajaxgetappinfoforcap](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-App-Info-For-Cap)
  * GET [/broadcast/ajaxgetbatchappcapsuleinfo](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Batch-App-Capsule)
  * GET [/broadcast/getbroadcastinfo](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Broadcast)
- * GET [/broadcast/getbroadcastmpd]()
+ * GET /broadcast/getbroadcastmpd
  * GET [/broadcast/getbroadcastviewers](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Broadcast-Viewers)
  * GET [/broadcast/getchatinfo](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Broadcast-Chat)
  * GET [/cart/getcartstate](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Cart-State)
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Filtered-Recommendations)
  * GET [/dynamicstore/userdata](/Revadike/UnofficialSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#documentation))
  * GET [/market/itemordersactivity](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Market-Item-Orders-Activity)
- * GET [/market/itemordershistogram]()
+ * GET /market/itemordershistogram
  * GET [/market/myhistory](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-My-Market-History)
  * GET [/market/mylistings](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-My-Market-Listings)
  * GET [/market/popular](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Market-Popular)
@@ -40,10 +40,10 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET [/points/heroimage](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Hero-Image)
  * GET [/pointssummary/ajaxgetasyncconfig](/Revadike/UnofficialSteamWebAPI/wiki/Get-Points-Summary-Config) ([*](#documentation))
  * GET [/sale/ajaxgetcategoriesbytag](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Categories-By-Tag)
- * GET [/saleaction/ajaxgetsaledynamicappquery]()
+ * GET /saleaction/ajaxgetsaledynamicappquery
  * GET [/textfilter/ajaxgetcommunitypreferences](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Community-Preferences)
  * GET [/textfilter/ajaxgetfriendslist](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Friends-List)
  * GET [/textfilter/ajaxgettextfiltercustomwords](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Textfilter-Words)
- * GET [/textfilter/gettextfilterdictionary]()
+ * GET /textfilter/gettextfilterdictionary
  * GET [/updated/ajaxgetmyappsraw](/Revadike/UnofficialSteamWebAPI/wiki/Get-my-apps-raw) ([*](#documentation))
  * POST [/ajaxrequestplaytestaccess/:appid](/Revadike/UnofficialSteamWebAPI/wiki/Request-Playtest-Access) ([*](#documentation))
