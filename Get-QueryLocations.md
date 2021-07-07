@@ -1,4 +1,4 @@
-# GET /actions/QueryLocations/US/AK
+# GET /actions/QueryLocations/:country/:region
 
 ## Rate limits
 > *No known rate limit*
@@ -10,9 +10,15 @@
 > 
 > **Host**: `steamcommunity.com`
 > 
-> **Path**: `/actions/QueryLocations/US/AK`
+> **Path**: `/actions/QueryLocations/:country/:region`
 > 
-> **Query Parameters**:
+> **Variables**:
+> | **Name** | **Type**  | **Description** |
+> |:---|:---|:---|
+> | `:country` | string | The two-letter country code (may be omitted) |
+> | `:region` | string | The two-letter region or state code (may be omitted) |
+>
+> **Variables**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 
