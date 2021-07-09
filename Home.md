@@ -9,9 +9,12 @@ Welcome to the unofficial Steam Web API Documentation!
 *Requires session to be authenticated / logged in to Steam
 
 
+ * GET /actions/ajaxgetstorecategories
+ * GET /actions/ajaxgetstoretags
  * GET [/actions/ajaxresolveusers](/Revadike/UnofficialSteamWebAPI/wiki/Resolve-Users)
  * GET [/actions/EmoticonData](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Emoticon-Data)
  * GET [/actions/GameAvatars](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Game-Avatars)
+ * GET /actions/GetNotificationCounts
  * GET [/actions/QueryLocations/:country/:region](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-QueryLocations)
  * GET /api/featured
  * GET [/api/libraryappdetails](/Revadike/UnofficialSteamWebAPI/wiki/Get-library-app-details)
