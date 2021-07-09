@@ -30,6 +30,8 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET [/cart/getcartstate](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Cart-State)
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Filtered-Recommendations)
  * GET [/dynamicstore/userdata](/Revadike/UnofficialSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#documentation))
+ * GET /events/ajaxgeteventdetails
+ * GET /gid/:gid/ajaxgetpartnereventpermissions
  * GET [/market/itemordersactivity](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Market-Item-Orders-Activity)
  * GET /market/itemordershistogram
  * GET [/market/myhistory](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-My-Market-History)
@@ -50,3 +52,7 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET /textfilter/gettextfilterdictionary
  * GET [/updated/ajaxgetmyappsraw](/Revadike/UnofficialSteamWebAPI/wiki/Get-my-apps-raw) ([*](#documentation))
  * POST [/ajaxrequestplaytestaccess/:appid](/Revadike/UnofficialSteamWebAPI/wiki/Request-Playtest-Access) ([*](#documentation))
+ * POST /checkout/addfreelicense
+ * POST /checkout/addfreebundle
+ * POST /wizard/AjaxDoPackageRestore
+ * POST /wizard/AjaxDoPackageRemove
