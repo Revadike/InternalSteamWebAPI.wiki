@@ -2,7 +2,7 @@
 ## Rate limits
 > *No known rate limit*
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: Optional
 > 
 > **Method**: `GET`
 > 
