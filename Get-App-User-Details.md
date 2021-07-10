@@ -24,12 +24,12 @@
 > | `:appid.data` | object | Information about apps & users in the context of the Steam account logged in to storefront. |
 > | `:appid.data.friendswant[]` | array | Array of friends who want it, and their playtimes. |
 > | `:appid.data.friendswant[].steamid` | string | The friend's [SteamID64](https://developer.valvesoftware.com/wiki/SteamID#Steam_ID_as_a_Steam_Community_ID) |
-> | `:appid.data.friendswant[].playtime_twoweeks` | number | The friend's playtime of the last 2 weeks. |
-> | `:appid.data.friendswant[].playtime_total` | number | The friend's total playtime. |
+> | `:appid.data.friendswant[].playtime_twoweeks` | number |  The total number of minutes played in the last 2 weeks. |
+> | `:appid.data.friendswant[].playtime_total` | number | The total number of minutes played "on record", since Steam began tracking total playtime in early 2009. |
 > | `:appid.data.friendsown[]` | array | Array of friends who own it, and their playtimes. |
 > | `:appid.data.friendsown[].steamid` | string | The friend's [SteamID64](https://developer.valvesoftware.com/wiki/SteamID#Steam_ID_as_a_Steam_Community_ID) |
-> | `:appid.data.friendsown[].playtime_twoweeks` | number | The friend's playtime of the last 2 weeks. |
-> | `:appid.data.friendsown[].playtime_total` | number | The friend's total playtime. |
+> | `:appid.data.friendsown[].playtime_twoweeks` | number |  The total number of minutes played in the last 2 weeks. |
+> | `:appid.data.friendsown[].playtime_total` | number | The total number of minutes played "on record", since Steam began tracking total playtime in early 2009. |
 > | `:appid.data.recommendations` | object | The friend recommendations |
 > | `:appid.data.recommendations.totalfriends` | number | Amount of friends who recommended it. |
 > | `:appid.data.recommendations.friends[]` | array | Array of friends who recommended it. |
