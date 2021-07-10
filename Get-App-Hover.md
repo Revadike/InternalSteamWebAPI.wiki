@@ -22,7 +22,7 @@
 > |:---|:---|:---|:---|
 > | `l` | string | `TODO` | Language |
 > | `json` | string | `TODO` | `TODO` |
-
+> | `full` | number | No | If `1`, it will return `strFullDescription` |
 
 ## Response
 > ### 200 OK
@@ -38,6 +38,7 @@
 > | `rgCategories[]` | array | `TODO` |
 > | `rgCategories[].strDisplayName` | string | `TODO` |
 > | `strGenres` | string | `TODO` |
+> | `strFullDescription` | string | `TODO` |
 > | `strMicroTrailerURL` | string | `TODO` |
 > | `ReviewSummary` | object | `TODO` |
 > | `ReviewSummary.strReviewSummary` | string | `TODO` |
