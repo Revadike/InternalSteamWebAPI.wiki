@@ -15,7 +15,7 @@
 > |:---|:---|:---|:---|
 > | `trailer` | string | No | `TODO` |
 > | `extra` | string | No | `TODO` |
-> | `cc` | string | No | The country code |
+> | `cc` | string | No | Country code |
 > | `l` | string | No | Language |
 
 ## Response
