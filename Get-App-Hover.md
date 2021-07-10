@@ -1,4 +1,4 @@
-# GET /apphoverpublic/221910/
+# GET /apphoverpublic/:appid
 
 ## Rate limits
 > *No known rate limit*
@@ -10,12 +10,17 @@
 > 
 > **Host**: `store.steampowered.com`
 > 
-> **Path**: `/apphoverpublic/221910/`
+> **Path**: `/apphoverpublic/:appid`
+>
+> **Variables**:
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|:---|
+> | `:appid` | string | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `l` | string | `TODO` | `TODO` |
+> | `l` | string | `TODO` | Language |
 > | `json` | string | `TODO` | `TODO` |
 
 
