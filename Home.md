@@ -16,9 +16,14 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET [/actions/GameAvatars](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Game-Avatars)
  * GET /actions/GetNotificationCounts
  * GET [/actions/QueryLocations/:country/:region](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-QueryLocations)
+ * GET /api/appdetails
+ * GET /api/appuserdetails
  * GET /api/featured
+ * GET /api/featuredcategories
  * GET [/api/libraryappdetails](/Revadike/UnofficialSteamWebAPI/wiki/Get-library-app-details)
  * GET [/api/messages](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Marketing-Messages)
+ * GET /api/packagedetails
+ * GET /api/salepage
  * GET [/api/storesearch](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Search-Store)
  * GET [/apphoverpublic/:appid](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-App-Hover)
  * GET [/broadcast/ajaxgetappinfoforcap](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-App-Info-For-Cap)
