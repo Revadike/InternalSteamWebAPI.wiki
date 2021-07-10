@@ -15,7 +15,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `steamids` | array | Yes | Concatenated array of [SteamID64](https://developer.valvesoftware.com/wiki/SteamID#Steam_ID_as_a_Steam_Community_ID)'s, separated by `,` (max 200) |
+> | `steamids` | array | Yes | CSV of [SteamID64](https://developer.valvesoftware.com/wiki/SteamID#Steam_ID_as_a_Steam_Community_ID)'s (max 200) |
 
 ## Response
 > ### 200 OK
