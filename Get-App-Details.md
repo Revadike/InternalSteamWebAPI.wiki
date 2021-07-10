@@ -1,6 +1,6 @@
 # GET /api/appdetails
 ## Rate limits
-> This API is now rate limited to 200 requests per 5 minutes, and multiple appids no longer work in a single request (without filters). 
+> This API is now rate limited to 200 requests per 5 minutes, and multiple appids no longer work in a single request without filters. 
 > 
 > If you request information about more than 1 appid, you'll need to set `filters` parameter to value "price_overview," otherwise the server will respond with a `null` and the status code 400 Bad Request. If you use multiple appids and try to use multiple filters or any other filter, the server will respond with `null`. 
 > 
