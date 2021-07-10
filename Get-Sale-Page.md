@@ -1,32 +1,34 @@
-# GET /api/salepage/
+# GET /api/salepage
 ## Rate limits
 > *No known rate limit*
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
 > **Host**: `store.steampowered.com`
 > 
-> **Path**: `/api/salepage/`
+> **Path**: `/api/salepage`
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `id` | string | `TODO` | `TODO` |
+> | `id` | string | Yes | ID of the sale, e.g. "cod". |
+> | `cc` | string | No | Country code |
+> | `l` | string | No | Language |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `status` | number | `TODO` |
-> | `id` | string | `TODO` |
-> | `name` | string | `TODO` |
-> | `available` | string | `TODO` |
-> | `items[]` | array | `TODO` |
-> | `items[].id` | number | `TODO` |
-> | `items[].name` | string | `TODO` |
-> | `items[].type` | number | `TODO` |
+> | `id` | string | ID of the sale, e.g. "cod". |
+> | `name` | string | 'Default' observed, seemingly unused. |
+> | `available` | string | Date-range of the sale, formatted as `%b %d - %b %d` |
+> | `items[]` | array | Array of apps in the sale. |
+> | `items[].id` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `items[].name` | string | Name of app |
+> | `items[].type` | number | Type of app, usually seen as string but represented as an int here; enum structure not known. E.g. `0` is game. |
 
 ## Example
 ```
