@@ -14,7 +14,7 @@
 >
 > **Variables**:
 > | **Name** | **Type** | **Description** |
-> |:---|:---|:---|:---|
+> |:---|:---|:---|
 > | `:appid` | string | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 > 
 > **Query Parameters**:
