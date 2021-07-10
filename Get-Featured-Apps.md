@@ -13,7 +13,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | No | The country code |
+> | `cc` | string | No | Country code |
 > | `l` | string | No | Language |
 
 ## Response
