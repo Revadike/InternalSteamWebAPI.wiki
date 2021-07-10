@@ -33,7 +33,7 @@ POST https://help.steampowered.com/wizard/AjaxDoPackageRemove { packageid: 469, 
 ```
 ```json
 {
-    hash: "HelpPackageRemoved?appid=&packageid=469",
-    success: true
+    "hash": "HelpPackageRemoved?appid=&packageid=469",
+    "success": true
 }
 ```
