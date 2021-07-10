@@ -50,17 +50,7 @@
 > | `:appid.data.linux_requirements` | object | `TODO` |
 > | `:appid.data.linux_requirements.minimum` | string | `TODO` |
 > | `:appid.data.developers[]` | array | `TODO` |
-> | `:appid.data.developers[].0` | string | `TODO` |
-> | `:appid.data.developers[].1` | string | `TODO` |
-> | `:appid.data.developers[].2` | string | `TODO` |
-> | `:appid.data.developers[].3` | string | `TODO` |
-> | `:appid.data.developers[].4` | string | `TODO` |
 > | `:appid.data.publishers[]` | array | `TODO` |
-> | `:appid.data.publishers[].0` | string | `TODO` |
-> | `:appid.data.publishers[].1` | string | `TODO` |
-> | `:appid.data.publishers[].2` | string | `TODO` |
-> | `:appid.data.publishers[].3` | string | `TODO` |
-> | `:appid.data.publishers[].4` | string | `TODO` |
 > | `:appid.data.packages[]` | array | `TODO` |
 > | `:appid.data.package_groups[]` | array | `TODO` |
 > | `:appid.data.package_groups[].name` | string | `TODO` |
