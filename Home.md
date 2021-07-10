@@ -9,36 +9,36 @@ Welcome to the unofficial Steam Web API Documentation!
 *Requires session to be authenticated / logged in to Steam
 
 
- * GET /actions/ajaxgetstorecategories
- * GET /actions/ajaxgetstoretags
+ * GET [/actions/ajaxgetstorecategories](/Revadike/UnofficialSteamWebAPI/wiki/Get-Store-Categories)
+ * GET [/actions/ajaxgetstoretags](/Revadike/UnofficialSteamWebAPI/wiki/Get-Store-Tags)
  * GET [/actions/ajaxresolveusers](/Revadike/UnofficialSteamWebAPI/wiki/Resolve-Users)
  * GET [/actions/EmoticonData](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Emoticon-Data)
  * GET [/actions/GameAvatars](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Game-Avatars)
- * GET /actions/GetNotificationCounts
+ * GET [/actions/GetNotificationCounts](/Revadike/UnofficialSteamWebAPI/wiki/Get-Notification-Counts) ([*](#documentation))
  * GET [/actions/QueryLocations/:country/:region](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-QueryLocations)
- * GET /api/appdetails
- * GET /api/appuserdetails
- * GET /api/featured
- * GET /api/featuredcategories
+ * GET [/api/appdetails](/Revadike/UnofficialSteamWebAPI/wiki/Get-App-Details)
+ * GET [/api/appuserdetails](/Revadike/UnofficialSteamWebAPI/wiki/Get-App-User-Details) ([*](#documentation))
+ * GET [/api/featured](/Revadike/UnofficialSteamWebAPI/wiki/Get-Featured-Apps)
+ * GET [/api/featuredcategories](/Revadike/UnofficialSteamWebAPI/wiki/Get-Featured-Categories)
  * GET [/api/libraryappdetails](/Revadike/UnofficialSteamWebAPI/wiki/Get-library-app-details)
  * GET [/api/messages](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Marketing-Messages)
- * GET /api/packagedetails
- * GET /api/salepage
+ * GET [/api/packagedetails](/Revadike/UnofficialSteamWebAPI/wiki/Get-Package-Details)
+ * GET [/api/salepage](/Revadike/UnofficialSteamWebAPI/wiki/Get-Sale-Page)
  * GET [/api/storesearch](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Search-Store)
  * GET [/apphoverpublic/:appid](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-App-Hover)
  * GET [/broadcast/ajaxgetappinfoforcap](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-App-Info-For-Cap)
  * GET [/broadcast/ajaxgetbatchappcapsuleinfo](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Batch-App-Capsule)
  * GET [/broadcast/getbroadcastinfo](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Broadcast)
- * GET /broadcast/getbroadcastmpd
+ * GET [/broadcast/getbroadcastmpd](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Broadcast-Status) ([*](#documentation))
  * GET [/broadcast/getbroadcastviewers](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Broadcast-Viewers)
  * GET [/broadcast/getchatinfo](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Broadcast-Chat)
  * GET [/cart/getcartstate](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Cart-State)
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Filtered-Recommendations)
  * GET [/dynamicstore/userdata](/Revadike/UnofficialSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#documentation))
- * GET /events/ajaxgeteventdetails
- * GET /gid/:gid/ajaxgetpartnereventpermissions
+ * GET [/events/ajaxgeteventdetails](/Revadike/UnofficialSteamWebAPI/wiki/Get-Event-Details)
+ * GET [/gid/:gid/ajaxgetpartnereventpermissions](/Revadike/UnofficialSteamWebAPI/wiki/Get-Partner-Event-Permissions)
  * GET [/market/itemordersactivity](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Market-Item-Orders-Activity)
- * GET /market/itemordershistogram
+ * GET [/market/itemordershistogram](/Revadike/UnofficialSteamWebAPI/wiki/Get-Market-Item-Orders-Histogram)
  * GET [/market/myhistory](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-My-Market-History)
  * GET [/market/mylistings](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-My-Market-Listings)
  * GET [/market/popular](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Market-Popular)
@@ -50,14 +50,15 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET [/points/heroimage](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Hero-Image)
  * GET [/pointssummary/ajaxgetasyncconfig](/Revadike/UnofficialSteamWebAPI/wiki/Get-Points-Summary-Config) ([*](#documentation))
  * GET [/sale/ajaxgetcategoriesbytag](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Categories-By-Tag)
- * GET /saleaction/ajaxgetsaledynamicappquery
+ * GET [/saleaction/ajaxgetsaledynamicappquery](/Revadike/UnofficialSteamWebAPI/wiki/Get-Sale-Dynamic-App-Query)
  * GET [/textfilter/ajaxgetcommunitypreferences](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Community-Preferences)
  * GET [/textfilter/ajaxgetfriendslist](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Friends-List)
  * GET [/textfilter/ajaxgettextfiltercustomwords](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Textfilter-Words)
- * GET /textfilter/gettextfilterdictionary
+ * GET [/textfilter/gettextfilterdictionary](/Revadike/UnofficialSteamWebAPI/wiki/Get-Textfilter-Dictionary)
  * GET [/updated/ajaxgetmyappsraw](/Revadike/UnofficialSteamWebAPI/wiki/Get-my-apps-raw) ([*](#documentation))
+ * POST [/account/removelicense](/Revadike/UnofficialSteamWebAPI/wiki/Remove-Free-Package) ([*](#documentation))
  * POST [/ajaxrequestplaytestaccess/:appid](/Revadike/UnofficialSteamWebAPI/wiki/Request-Playtest-Access) ([*](#documentation))
- * POST /checkout/addfreelicense
- * POST /checkout/addfreebundle
- * POST /wizard/AjaxDoPackageRestore
- * POST /wizard/AjaxDoPackageRemove
+ * POST [/checkout/addfreelicense/:packageid](/Revadike/UnofficialSteamWebAPI/wiki/Request-Free-Package) ([*](#documentation))
+ * POST [/checkout/addfreebundle/:bundleid](/Revadike/UnofficialSteamWebAPI/wiki/Request-Free-Bundle) ([*](#documentation))
+ * POST [/wizard/AjaxDoPackageRestore](/Revadike/UnofficialSteamWebAPI/wiki/Restore-Package) ([*](#documentation))
+ * POST [/wizard/AjaxDoPackageRemove](/Revadike/UnofficialSteamWebAPI/wiki/Remove-Package) ([*](#documentation))
