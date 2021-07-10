@@ -8,7 +8,6 @@ Welcome to the unofficial Steam Web API Documentation!
 
 *Requires session to be authenticated / logged in to Steam
 
-
  * GET [/actions/ajaxgetstorecategories](/Revadike/UnofficialSteamWebAPI/wiki/Get-Store-Categories)
  * GET [/actions/ajaxgetstoretags](/Revadike/UnofficialSteamWebAPI/wiki/Get-Store-Tags)
  * GET [/actions/ajaxresolveusers](/Revadike/UnofficialSteamWebAPI/wiki/Resolve-Users)
@@ -58,7 +57,7 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET [/updated/ajaxgetmyappsraw](/Revadike/UnofficialSteamWebAPI/wiki/Get-my-apps-raw) ([*](#documentation))
  * POST [/account/removelicense](/Revadike/UnofficialSteamWebAPI/wiki/Remove-Free-Package) ([*](#documentation))
  * POST [/ajaxrequestplaytestaccess/:appid](/Revadike/UnofficialSteamWebAPI/wiki/Request-Playtest-Access) ([*](#documentation))
- * POST [/checkout/addfreelicense/:packageid](/Revadike/UnofficialSteamWebAPI/wiki/Request-Free-Package) ([*](#documentation))
  * POST [/checkout/addfreebundle/:bundleid](/Revadike/UnofficialSteamWebAPI/wiki/Request-Free-Bundle) ([*](#documentation))
- * POST [/wizard/AjaxDoPackageRestore](/Revadike/UnofficialSteamWebAPI/wiki/Restore-Package) ([*](#documentation))
+ * POST [/checkout/addfreelicense/:packageid](/Revadike/UnofficialSteamWebAPI/wiki/Request-Free-Package) ([*](#documentation))
  * POST [/wizard/AjaxDoPackageRemove](/Revadike/UnofficialSteamWebAPI/wiki/Remove-Package) ([*](#documentation))
+ * POST [/wizard/AjaxDoPackageRestore](/Revadike/UnofficialSteamWebAPI/wiki/Restore-Package) ([*](#documentation))
