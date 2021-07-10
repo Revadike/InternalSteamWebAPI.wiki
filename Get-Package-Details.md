@@ -2,7 +2,7 @@
 ## Rate limits
 > *No known rate limit*
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -13,7 +13,9 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `packageids` | string | `TODO` | `TODO` |
+> | `packageids` | string | Yes | CSV of Steam Package IDs to return details of. |
+> | `cc` | string | No | Country code |
+> | `l` | string | No | Language |
 
 ## Response
 > ### 200 OK
@@ -24,17 +26,18 @@
 > | `:packageid.data` | object | `TODO` |
 > | `:packageid.data.name` | string | `TODO` |
 > | `:packageid.data.page_content` | string | `TODO` |
-> | `:packageid.data.page_image` | string | `TODO` |
+> | `:packageid.data.page_image` | string | Header image on the storefront page. |
+> | `:packageid.data.header_image` | string |Header image but scaled to the same size as appdetails' header_image images. May be omitted. |
 > | `:packageid.data.small_logo` | string | `TODO` |
-> | `:packageid.data.apps[]` | array | `TODO` |
+> | `:packageid.data.apps[]` | array | Array of apps the package contains. |
 > | `:packageid.data.apps[].id` | number | `TODO` |
 > | `:packageid.data.apps[].name` | string | `TODO` |
 > | `:packageid.data.price` | object | `TODO` |
-> | `:packageid.data.price.currency` | string | `TODO` |
-> | `:packageid.data.price.initial` | number | `TODO` |
-> | `:packageid.data.price.final` | number | `TODO` |
+> | `:packageid.data.price.currency` | string | Currency prices are denoted in. |
+> | `:packageid.data.price.initial` | number | Pre-discount price. |
+> | `:packageid.data.price.final` | number | Post-discount price. |
 > | `:packageid.data.price.discount_percent` | number | `TODO` |
-> | `:packageid.data.price.individual` | number | `TODO` |
+> | `:packageid.data.price.individual` | number | The sum of each individual app's price. |
 > | `:packageid.data.platforms` | object | `TODO` |
 > | `:packageid.data.platforms.windows` | boolean | `TODO` |
 > | `:packageid.data.platforms.mac` | boolean | `TODO` |
@@ -42,8 +45,8 @@
 > | `:packageid.data.controller` | object | `TODO` |
 > | `:packageid.data.controller.full_gamepad` | boolean | `TODO` |
 > | `:packageid.data.release_date` | object | `TODO` |
-> | `:packageid.data.release_date.coming_soon` | boolean | `TODO` |
-> | `:packageid.data.release_date.date` | string | `TODO` |
+> | `:packageid.data.release_date.coming_soon` | boolean | `true` if unreleased, `false` if released. |
+> | `:packageid.data.release_date.date` | string | Format is localized, according to the `cc` parameter passed. Is an empty string when date is unannounced. |
 
 ## Example
 ```
