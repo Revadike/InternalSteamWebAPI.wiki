@@ -13,6 +13,10 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
+> | `trailer` | string | No | `TODO` |
+> | `extra` | string | No | `TODO` |
+> | `cc` | string | No | The country code |
+> | `l` | string | No | Language |
 
 ## Response
 > ### 200 OK
