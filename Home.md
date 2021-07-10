@@ -36,7 +36,7 @@ Welcome to the unofficial Steam Web API Documentation!
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Filtered-Recommendations)
  * GET [/dynamicstore/userdata](/Revadike/UnofficialSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#documentation))
  * GET [/events/ajaxgeteventdetails](/Revadike/UnofficialSteamWebAPI/wiki/Get-Event-Details)
- * GET [/gid/:gid/ajaxgetpartnereventpermissions](/Revadike/UnofficialSteamWebAPI/wiki/Get-Partner-Event-Permissions)
+ * GET [/gid/:gid/ajaxgetpartnereventpermissions](/Revadike/UnofficialSteamWebAPI/wiki/Get-Partner-Event-Permissions) ([*](#documentation))
  * GET [/market/itemordersactivity](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-Market-Item-Orders-Activity)
  * GET [/market/itemordershistogram](/Revadike/UnofficialSteamWebAPI/wiki/Get-Market-Item-Orders-Histogram)
  * GET [/market/myhistory](https://github.com/Revadike/UnofficialSteamWebAPI/wiki/Get-My-Market-History)
