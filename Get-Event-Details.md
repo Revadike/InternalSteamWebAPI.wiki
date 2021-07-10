@@ -1,4 +1,4 @@
-VM157:68 # GET /events/ajaxgeteventdetails
+# GET /events/ajaxgeteventdetails
 ## Rate limits
 > *No known rate limit*
 ## Request
