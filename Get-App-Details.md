@@ -20,7 +20,7 @@
 > |:---|:---|:---|:---|
 > | `appids` | string | Yes | CSV of Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) to return details of (max 100). |
 > | `filters` | string | No | CSV list of keys to return, e.g. `name,platforms,price_overview`.<br>The filter `basic` returns the following keys:<br><ul><li>`type`<li>`name`<li>`steam_appid`<li>`required_age`<li>`dlc`<li>`detailed_description`<li>`about_the_game`<li>`supported_languages`<li>`detailed_description`<li>`supported_languages`<li>`header_image`<li>`website`<li>`pc_requirements`<li>`mac_requirements`<li>`linux_requirements`</ul>Any key names except those listed under basic are acceptable as filter values.|
-> | `cc` | string | No | The country code |
+> | `cc` | string | No | Country code |
 > | `l` | string | No | Language |
 
 ## Response
@@ -30,37 +30,54 @@
 > | `:appid` | object | `TODO` |
 > | `:appid.success` | boolean | `TODO` |
 > | `:appid.data` | object | `TODO` |
-> | `:appid.data.type` | string | `TODO` |
+> | `:appid.data.type` | string | Observed values: "game", "dlc", "demo", "advertising", "mod", "video". |
 > | `:appid.data.name` | string | `TODO` |
 > | `:appid.data.steam_appid` | number | `TODO` |
 > | `:appid.data.required_age` | number | `TODO` |
+> | `:appid.data.controller_support | string | Whether the app has controller support. Known values: "partial", "full". May be omitted. |
 > | `:appid.data.is_free` | boolean | `TODO` |
-> | `:appid.data.dlc[]` | array | `TODO` |
-> | `:appid.data.detailed_description` | string | `TODO` |
-> | `:appid.data.about_the_game` | string | `TODO` |
-> | `:appid.data.short_description` | string | `TODO` |
-> | `:appid.data.supported_languages` | string | `TODO` |
-> | `:appid.data.header_image` | string | `TODO` |
+> | `:appid.data.dlc[]` | array | Array of Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs). May be omitted. |
+> | `:appid.data.detailed_description` | string | A detailed description of the app, in HTML. |
+> | `:appid.data.about_the_game` | string | About the game, in HTML. |
+> | `:appid.data.short_description` | string | A short description of the app, in HTML. |
+> | `:appid.data.fullgame[] | array | E.g. shown for movies or demos. May be omitted. |
+> | `:appid.data.fullgame[].appid | number \| object | The Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs). May be `null`. |
+> | `:appid.data.fullgame[].name | string | The app name. May be "Uninitialized". |
+> | `:appid.data.supported_languages` | string | Supported languages, in HTML. |
+> | `:appid.data.header_image` | string | URL to the app header image. |
 > | `:appid.data.website` | string | `TODO` |
 > | `:appid.data.pc_requirements` | object | `TODO` |
-> | `:appid.data.pc_requirements.minimum` | string | `TODO` |
-> | `:appid.data.pc_requirements.recommended` | string | `TODO` |
+> | `:appid.data.pc_requirements.minimum` | string | The minimum PC requirements, in HTML. |
+> | `:appid.data.pc_requirements.recommended` | string | The recommended PC requirements, in HTML. May be omitted. |
 > | `:appid.data.mac_requirements` | object | `TODO` |
-> | `:appid.data.mac_requirements.minimum` | string | `TODO` |
+> | `:appid.data.mac_requirements.minimum` | string | The minimum Mac requirements, in HTML. |
+> | `:appid.data.mac_requirements.recommended` | string | The recommended Mac requirements, in HTML. May be omitted. |
 > | `:appid.data.linux_requirements` | object | `TODO` |
-> | `:appid.data.linux_requirements.minimum` | string | `TODO` |
+> | `:appid.data.linux_requirements.minimum` | string | The minimum Linux requirements, in HTML. |
+> | `:appid.data.linux_requirements.recommended` | string | The recommended Linux requirements, in HTML. May be omitted. |
+> | `:appid.data.legal_notice` | `TODO` | `TODO` |
 > | `:appid.data.developers[]` | array | `TODO` |
 > | `:appid.data.publishers[]` | array | `TODO` |
-> | `:appid.data.packages[]` | array | `TODO` |
-> | `:appid.data.package_groups[]` | array | `TODO` |
-> | `:appid.data.package_groups[].name` | string | `TODO` |
+> | `:appid.data.demos[] | array | Whether there are demos available for this app. May be omitted. |
+> | `:appid.data.demos[].appid | number | The Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) of the demo. |
+> | `:appid.data.demos[].description | number | To note the demo's restrictions. |
+> | `:appid.data.price_overview` | object | The price information. May be omitted, if free-to-play. |
+> | `:appid.data.price_overview.currency` | string | Currency prices are denoted in. |
+> | `:appid.data.price_overview.initial` | number | Pre-discount price. |
+> | `:appid.data.price_overview.final` | number | Post-discount price. |
+> | `:appid.data.price_overview.discount_percent` | number | Discount percentage. |
+> | `:appid.data.price_overview.initial_formatted` | string | `TODO` |
+> | `:appid.data.price_overview.final_formatted` | string | `TODO` |
+> | `:appid.data.packages[]` | array | Array of Steam Package IDs. |
+> | `:appid.data.package_groups[]` | array | Array of purchase options. |
+> | `:appid.data.package_groups[].name` | string | Observed values: "default", "subscriptions". |
 > | `:appid.data.package_groups[].title` | string | `TODO` |
 > | `:appid.data.package_groups[].description` | string | `TODO` |
-> | `:appid.data.package_groups[].selection_text` | string | `TODO` |
-> | `:appid.data.package_groups[].save_text` | string | `TODO` |
-> | `:appid.data.package_groups[].display_type` | number | `TODO` |
+> | `:appid.data.package_groups[].selection_text` | string | If display_type is 1, this describes what the subs represent. |
+> | `:appid.data.package_groups[].save_text` | string | Marketing text about the massive savings you'll get! |
+> | `:appid.data.package_groups[].display_type` | number | Numeric value noting how it should be displayed on store pages.<ul><li>0 - list subs as seperate purchase blocks.<li>1 - list subs in a dropdown box, contained within a single purchase block for the package group.</ul> |
 > | `:appid.data.package_groups[].is_recurring_subscription` | string | `TODO` |
-> | `:appid.data.package_groups[].subs[]` | array | `TODO` |
+> | `:appid.data.package_groups[].subs[]` | array | Array of subscriptions in this package group. |
 > | `:appid.data.package_groups[].subs[].packageid` | number | `TODO` |
 > | `:appid.data.package_groups[].subs[].percent_savings_text` | string | `TODO` |
 > | `:appid.data.package_groups[].subs[].percent_savings` | number | `TODO` |
@@ -73,40 +90,40 @@
 > | `:appid.data.platforms.windows` | boolean | `TODO` |
 > | `:appid.data.platforms.mac` | boolean | `TODO` |
 > | `:appid.data.platforms.linux` | boolean | `TODO` |
-> | `:appid.data.metacritic` | object | `TODO` |
+> | `:appid.data.metacritic` | object | `Metacritic information. May be omitted.|
 > | `:appid.data.metacritic.score` | number | `TODO` |
 > | `:appid.data.metacritic.url` | string | `TODO` |
-> | `:appid.data.categories[]` | array | `TODO` |
+> | `:appid.data.categories[]` | array | The app categories. May be omitted. |
 > | `:appid.data.categories[].id` | number | `TODO` |
 > | `:appid.data.categories[].description` | string | `TODO` |
-> | `:appid.data.genres[]` | array | `TODO` |
+> | `:appid.data.genres[]` | array | The app genres. May be omitted. |
 > | `:appid.data.genres[].id` | string | `TODO` |
 > | `:appid.data.genres[].description` | string | `TODO` |
-> | `:appid.data.screenshots[]` | array | `TODO` |
+> | `:appid.data.screenshots[]` | array | The app screenshots. May be omitted. |
 > | `:appid.data.screenshots[].id` | number | `TODO` |
-> | `:appid.data.screenshots[].path_thumbnail` | string | `TODO` |
-> | `:appid.data.screenshots[].path_full` | string | `TODO` |
-> | `:appid.data.movies[]` | array | `TODO` |
+> | `:appid.data.screenshots[].path_thumbnail` | string | URL to thumbnail image. |
+> | `:appid.data.screenshots[].path_full` | string | URL to full image. |
+> | `:appid.data.movies[]` | array | The app videos. May be omitted. |
 > | `:appid.data.movies[].id` | number | `TODO` |
 > | `:appid.data.movies[].name` | string | `TODO` |
 > | `:appid.data.movies[].thumbnail` | string | `TODO` |
 > | `:appid.data.movies[].webm` | object | `TODO` |
-> | `:appid.data.movies[].webm.480` | string | `TODO` |
-> | `:appid.data.movies[].webm.max` | string | `TODO` |
+> | `:appid.data.movies[].webm.480` | string | URL of 480p video, in webm format. |
+> | `:appid.data.movies[].webm.max` | string | URL of max-quality video, in webm format. |
 > | `:appid.data.movies[].mp4` | object | `TODO` |
-> | `:appid.data.movies[].mp4.480` | string | `TODO` |
-> | `:appid.data.movies[].mp4.max` | string | `TODO` |
+> | `:appid.data.movies[].mp4.480` | string | URL of 480p video, in mp4 format. |
+> | `:appid.data.movies[].mp4.max` | string | URL of max-quality video, in mp4 format. |
 > | `:appid.data.movies[].highlight` | boolean | `TODO` |
-> | `:appid.data.recommendations` | object | `TODO` |
+> | `:appid.data.recommendations` | object | The app reviews. May be omitted. |
 > | `:appid.data.recommendations.total` | number | `TODO` |
-> | `:appid.data.achievements` | object | `TODO` |
+> | `:appid.data.achievements` | object | The app achievements. May be omitted. |
 > | `:appid.data.achievements.total` | number | `TODO` |
 > | `:appid.data.achievements.highlighted[]` | array | `TODO` |
 > | `:appid.data.achievements.highlighted[].name` | string | `TODO` |
-> | `:appid.data.achievements.highlighted[].path` | string | `TODO` |
+> | `:appid.data.achievements.highlighted[].path` | string | URL to achievement icon. |
 > | `:appid.data.release_date` | object | `TODO` |
-> | `:appid.data.release_date.coming_soon` | boolean | `TODO` |
-> | `:appid.data.release_date.date` | string | `TODO` |
+> | `:appid.data.release_date.coming_soon` | boolean |  `true` if unreleased, `false` if released. |
+> | `:appid.data.release_date.date` | string | Format is localized, according to the `cc` parameter passed. Is an empty string when date is unannounced. |
 > | `:appid.data.support_info` | object | `TODO` |
 > | `:appid.data.support_info.url` | string | `TODO` |
 > | `:appid.data.support_info.email` | string | `TODO` |
