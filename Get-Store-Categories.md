@@ -18,6 +18,7 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
+> | `[]` | array | `TODO` |
 > | `[]categoryid` | number | `TODO` |
 > | `[]type` | number | `TODO` |
 > | `[]name` | string | `TODO` |
