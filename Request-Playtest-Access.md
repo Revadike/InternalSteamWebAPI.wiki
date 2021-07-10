@@ -20,7 +20,7 @@
 > **Form Data**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `sessionid` | string | yes | The value of the `sessionid` cookie |
+> | `sessionid` | string | Yes | The value of the `sessionid` cookie |
 
 ## Response
 > ### 200 OK
