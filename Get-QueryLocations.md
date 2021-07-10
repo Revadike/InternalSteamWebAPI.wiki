@@ -17,11 +17,6 @@
 > |:---|:---|:---|
 > | `:country` | string | The two-letter country code (may be omitted) |
 > | `:region` | string | The two-letter region or state code (may be omitted) |
->
-> **Variables**:
-> | **Name** | **Type** | **Required** | **Description** |
-> |:---|:---|:---|:---|
-
 
 ## Response
 > ### 200 OK
