@@ -19,31 +19,31 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `469` | object | `TODO` |
-> | `469.success` | boolean | `TODO` |
-> | `469.data` | object | `TODO` |
-> | `469.data.name` | string | `TODO` |
-> | `469.data.page_content` | string | `TODO` |
-> | `469.data.page_image` | string | `TODO` |
-> | `469.data.small_logo` | string | `TODO` |
-> | `469.data.apps[]` | array | `TODO` |
-> | `469.data.apps[].id` | number | `TODO` |
-> | `469.data.apps[].name` | string | `TODO` |
-> | `469.data.price` | object | `TODO` |
-> | `469.data.price.currency` | string | `TODO` |
-> | `469.data.price.initial` | number | `TODO` |
-> | `469.data.price.final` | number | `TODO` |
-> | `469.data.price.discount_percent` | number | `TODO` |
-> | `469.data.price.individual` | number | `TODO` |
-> | `469.data.platforms` | object | `TODO` |
-> | `469.data.platforms.windows` | boolean | `TODO` |
-> | `469.data.platforms.mac` | boolean | `TODO` |
-> | `469.data.platforms.linux` | boolean | `TODO` |
-> | `469.data.controller` | object | `TODO` |
-> | `469.data.controller.full_gamepad` | boolean | `TODO` |
-> | `469.data.release_date` | object | `TODO` |
-> | `469.data.release_date.coming_soon` | boolean | `TODO` |
-> | `469.data.release_date.date` | string | `TODO` |
+> | `:packageid` | object | `TODO` |
+> | `:packageid.success` | boolean | `TODO` |
+> | `:packageid.data` | object | `TODO` |
+> | `:packageid.data.name` | string | `TODO` |
+> | `:packageid.data.page_content` | string | `TODO` |
+> | `:packageid.data.page_image` | string | `TODO` |
+> | `:packageid.data.small_logo` | string | `TODO` |
+> | `:packageid.data.apps[]` | array | `TODO` |
+> | `:packageid.data.apps[].id` | number | `TODO` |
+> | `:packageid.data.apps[].name` | string | `TODO` |
+> | `:packageid.data.price` | object | `TODO` |
+> | `:packageid.data.price.currency` | string | `TODO` |
+> | `:packageid.data.price.initial` | number | `TODO` |
+> | `:packageid.data.price.final` | number | `TODO` |
+> | `:packageid.data.price.discount_percent` | number | `TODO` |
+> | `:packageid.data.price.individual` | number | `TODO` |
+> | `:packageid.data.platforms` | object | `TODO` |
+> | `:packageid.data.platforms.windows` | boolean | `TODO` |
+> | `:packageid.data.platforms.mac` | boolean | `TODO` |
+> | `:packageid.data.platforms.linux` | boolean | `TODO` |
+> | `:packageid.data.controller` | object | `TODO` |
+> | `:packageid.data.controller.full_gamepad` | boolean | `TODO` |
+> | `:packageid.data.release_date` | object | `TODO` |
+> | `:packageid.data.release_date.coming_soon` | boolean | `TODO` |
+> | `:packageid.data.release_date.date` | string | `TODO` |
 
 ## Example
 ```
