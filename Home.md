@@ -8,7 +8,7 @@ Welcome to the unofficial Steam Web API Documentation!
 
 *Requires session to be authenticated / logged in to Steam
 
- * GET /about/stats
+ * GET [/about/stats](/Revadike/UnofficialSteamWebAPI/wiki/Get-About-Stats)
  * GET [/actions/ajaxgetstorecategories](/Revadike/UnofficialSteamWebAPI/wiki/Get-Store-Categories)
  * GET [/actions/ajaxgetstoretags](/Revadike/UnofficialSteamWebAPI/wiki/Get-Store-Tags)
  * GET [/actions/ajaxresolveusers](/Revadike/UnofficialSteamWebAPI/wiki/Resolve-Users)
