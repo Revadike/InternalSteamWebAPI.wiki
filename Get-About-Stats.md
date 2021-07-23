@@ -1,29 +1,27 @@
-# GET /en/about/stats
+# GET /about/stats
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
 > **Host**: `www.valvesoftware.com`
 > 
-> **Path**: `/en/about/stats`
-> 
-> **Query Parameters**:
-> | **Name** | **Type** | **Required** | **Description** |
-> |:---|:---|:---|:---|
+> **Path**: `/about/stats`
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `users_online` | string | `TODO` |
-> | `users_ingame` | string | `TODO` |
+> | `users_online` | string | The amount of users that are currently online on Steam |
+> | `users_ingame` | string | The amount of users that are currently in-game on Steam  |
 
 ## Example
 ```
-GET https://www.valvesoftware.com/en/about/stats
+GET https://www.valvesoftware.com/about/stats
 ```
 ```json
 {
