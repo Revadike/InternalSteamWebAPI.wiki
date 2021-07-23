@@ -61,8 +61,8 @@ Welcome to the internal Steam Web API Documentation!
  * GET [/textfilter/gettextfilterdictionary](/Revadike/InternalSteamWebAPI/wiki/Get-Textfilter-Dictionary)
  * GET [/updated/ajaxgetmyappsraw](/Revadike/InternalSteamWebAPI/wiki/Get-my-apps-raw) ([*](#documentation))
  * POST [/account/removelicense](/Revadike/InternalSteamWebAPI/wiki/Remove-Free-Package) ([*](#documentation))
- * POST /api/addtowishlist
- * POST /api/removefromwishlist
+ * POST /api/addtowishlist ([*](#documentation))
+ * POST /api/removefromwishlist ([*](#documentation))
  * POST [/ajaxrequestplaytestaccess/:appid](/Revadike/InternalSteamWebAPI/wiki/Request-Playtest-Access) ([*](#documentation))
  * POST [/checkout/addfreebundle/:bundleid](/Revadike/InternalSteamWebAPI/wiki/Request-Free-Bundle) ([*](#documentation))
  * POST [/checkout/addfreelicense/:packageid](/Revadike/InternalSteamWebAPI/wiki/Request-Free-Package) ([*](#documentation))
