@@ -1,4 +1,4 @@
-# GET /market/pricehistory/
+# GET /market/pricehistory
 ## Rate limits
 > *No known rate limit*
 ## Request
