@@ -38,8 +38,9 @@ Welcome to the internal Steam Web API Documentation!
  * GET [/broadcast/getbroadcastviewers](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Viewers)
  * GET [/broadcast/getchatinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Chat)
  * GET [/cart/getcartstate](/Revadike/InternalSteamWebAPI/wiki/Get-Cart-State)
- * GET /comment/PublishedFile_Public/render/:steamid/:sharedfileid
  * GET /comment/ForumTopic/render/:groupid/:gidforum
+ * GET /comment/Profile/render/:steamid/-1
+ * GET /comment/PublishedFile_Public/render/:steamid/:sharedfileid
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](/Revadike/InternalSteamWebAPI/wiki/Get-Filtered-Recommendations)
  * GET /curators/ajaxgetmycuratorsalelists
  * GET [/dynamicstore/userdata](/Revadike/InternalSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#documentation))
@@ -47,6 +48,7 @@ Welcome to the internal Steam Web API Documentation!
  * GET /events/ajaxgetadjacentpartnerevents
  * GET /events/ajaxgetusereventcalendarrange
  * GET [/events/ajaxgeteventdetails](/Revadike/InternalSteamWebAPI/wiki/Get-Event-Details)
+ * GET /forum/:owner/General/render/:gidfeature
  * GET [/gid/:groupid/ajaxgetpartnereventpermissions](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event-Permissions) ([*](#documentation))
  * GET [/gid/:groupid/ajaxgetvanityandclanid/](/Revadike/InternalSteamWebAPI/wiki/Get-vanity-and-clanid)
  * GET [/market/itemordersactivity](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Item-Orders-Activity)
