@@ -16,6 +16,7 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `review_score_preference` | string | `TODO` | `TODO` |
+> | `full` | string | No | `TODO` |
 > | `u` | string | `TODO` | `TODO` |
 > | `pagev6` | string | `TODO` | `TODO` |
 > | `json` | string | `TODO` | `TODO` |
