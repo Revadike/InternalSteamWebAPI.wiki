@@ -27,8 +27,10 @@ Welcome to the internal Steam Web API Documentation!
  * GET [/api/storesearch](/Revadike/InternalSteamWebAPI/wiki/Search-Store)
  * GET [/apphover/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Hover)
  * GET [/apphoverpublic/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Hover-Public)
+ * GET /broadcast/ajaxcheckbroadcast
  * GET [/broadcast/ajaxgetappinfoforcap](/Revadike/InternalSteamWebAPI/wiki/Get-App-Info-For-Cap)
  * GET [/broadcast/ajaxgetbatchappcapsuleinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Batch-App-Capsule)
+ * GET /broadcast/ajaxgetstreamersforpage
  * GET [/broadcast/getbroadcastinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast)
  * GET [/broadcast/getbroadcastmpd](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Status) ([*](#documentation))
  * GET [/broadcast/getbroadcastviewers](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Viewers)
