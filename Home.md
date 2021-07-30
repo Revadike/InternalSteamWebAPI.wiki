@@ -2,7 +2,7 @@
 Welcome to the internal Steam Web API Documentation!
 
 # About the wiki
-[README.md](/Revadike/InternalSteamWebAPI/blob/master/README.md)
+Please, check out [README.md](/Revadike/InternalSteamWebAPI/blob/master/README.md).
 
 # Documentation
 
