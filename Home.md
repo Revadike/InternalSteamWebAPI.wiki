@@ -92,7 +92,7 @@ These endpoints may use the following URL variations:
     * Also accepts: `/id/:vanity_url/*` (if custom URL set), `/my/*` (if logged in)
 
 # About HTTP methods
-It's rare, but some endpoints support multiple HTTP methods.
+Some endpoints support multiple HTTP methods.
 The displayed method is determined using the following priority order:
  1. `GET`
  2. `POST`
