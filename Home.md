@@ -38,6 +38,8 @@ Welcome to the internal Steam Web API Documentation!
  * GET [/broadcast/getbroadcastviewers](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Viewers)
  * GET [/broadcast/getchatinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Chat)
  * GET [/cart/getcartstate](/Revadike/InternalSteamWebAPI/wiki/Get-Cart-State)
+ * GET /comment/PublishedFile_Public/render/:steamid/:sharedfileid
+ * GET /comment/ForumTopic/render/:groupid/:gidforum
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](/Revadike/InternalSteamWebAPI/wiki/Get-Filtered-Recommendations)
  * GET /curators/ajaxgetmycuratorsalelists
  * GET [/dynamicstore/userdata](/Revadike/InternalSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#documentation))
@@ -82,6 +84,6 @@ Welcome to the internal Steam Web API Documentation!
 # About group & profiles endpoints
 These endpoints may use the following URL variations:
  * Group: `/gid/:groupid/*`
-    * Also accepts: `/groups/:vanity_url/*`, `/ogg/:appid/*` (if ogg)
+    * Also accepts: `/groups/:vanity_url/*`, `/ogg/:appid/*` (if ogg), `/games/:vanity_url/*` (if ogg)
  * Profiles: `/profiles/:steamid/*`
     * Also accepts: `/id/:vanity_url/*` (if custom URL set), `/my/*` (if logged in)
