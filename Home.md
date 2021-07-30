@@ -45,7 +45,8 @@ Welcome to the internal Steam Web API Documentation!
  * GET /events/ajaxgetadjacentpartnerevents
  * GET /events/ajaxgetusereventcalendarrange
  * GET [/events/ajaxgeteventdetails](/Revadike/InternalSteamWebAPI/wiki/Get-Event-Details)
- * GET [/gid/:gid/ajaxgetpartnereventpermissions](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event-Permissions) ([*](#documentation))
+ * GET [/gid/:groupid/ajaxgetpartnereventpermissions](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event-Permissions) ([*](#documentation))
+ * GET [/gid/:groupid/ajaxgetvanityandclanid/](/Revadike/InternalSteamWebAPI/wiki/Get-vanity-and-clanid)
  * GET [/market/itemordersactivity](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Item-Orders-Activity)
  * GET [/market/itemordershistogram](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Item-Orders-Histogram)
  * GET [/market/myhistory](/Revadike/InternalSteamWebAPI/wiki/Get-My-Market-History)
@@ -56,11 +57,10 @@ Welcome to the internal Steam Web API Documentation!
  * GET [/market/recent](/Revadike/InternalSteamWebAPI/wiki/Get-Recent-Market-Listings)
  * GET [/market/search/render](/Revadike/InternalSteamWebAPI/wiki/Search-Market)
  * GET [/miniprofile/:accountid/json/](/Revadike/InternalSteamWebAPI/wiki/Get-miniprofile)
- * GET /my/ajaxgetbadgeinfo/:appid ([*](#documentation))
- * GET [/my/ajaxgroupinvite](/Revadike/InternalSteamWebAPI/wiki/Get-Groups)
- * GET [/ogg/:appid/ajaxgetvanityandclanid/](/Revadike/InternalSteamWebAPI/wiki/Get-vanity-and-clanid)
  * GET [/points/heroimage](/Revadike/InternalSteamWebAPI/wiki/Get-Hero-Image)
  * GET [/pointssummary/ajaxgetasyncconfig](/Revadike/InternalSteamWebAPI/wiki/Get-Points-Summary-Config) ([*](#documentation))
+ * GET /profiles/:steamid/ajaxgetbadgeinfo/:appid ([*](#documentation))
+ * GET [/profiles/:steamid/ajaxgroupinvite](/Revadike/InternalSteamWebAPI/wiki/Get-Groups)
  * GET /reservation/ajaxgetuserstate
  * GET [/sale/ajaxgetcategoriesbytag](/Revadike/InternalSteamWebAPI/wiki/Get-Categories-By-Tag)
  * GET [/saleaction/ajaxgetsaledynamicappquery](/Revadike/InternalSteamWebAPI/wiki/Get-Sale-Dynamic-App-Query)
@@ -78,3 +78,10 @@ Welcome to the internal Steam Web API Documentation!
  * POST [/checkout/addfreelicense/:packageid](/Revadike/InternalSteamWebAPI/wiki/Request-Free-Package) ([*](#documentation))
  * POST [/wizard/AjaxDoPackageRemove](/Revadike/InternalSteamWebAPI/wiki/Remove-Package) ([*](#documentation))
  * POST [/wizard/AjaxDoPackageRestore](/Revadike/InternalSteamWebAPI/wiki/Restore-Package) ([*](#documentation))
+
+# About group & profiles endpoints
+These endpoints may use the following URL variations:
+ * Group: `/gid/:groupid/*`
+    * Also accepts: `/groups/:vanity_url/*`, `/ogg/:appid/*` (if ogg)
+ * Profiles: `/profiles/:steamid/*`
+    * Also accepts: `/id/:vanity_url/*` (if custom URL set), `/my/*` (if logged in)
