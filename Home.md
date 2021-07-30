@@ -48,6 +48,7 @@ Welcome to the internal Steam Web API Documentation!
  * GET [/market/recent](/Revadike/InternalSteamWebAPI/wiki/Get-Recent-Market-Listings)
  * GET [/market/search/render](/Revadike/InternalSteamWebAPI/wiki/Search-Market)
  * GET [/miniprofile/:accountid/json/](/Revadike/InternalSteamWebAPI/wiki/Get-miniprofile)
+ * GET /my/ajaxgetbadgeinfo/:appid ([*](#documentation))
  * GET [/my/ajaxgroupinvite](/Revadike/InternalSteamWebAPI/wiki/Get-Groups)
  * GET [/ogg/:appid/ajaxgetvanityandclanid/](/Revadike/InternalSteamWebAPI/wiki/Get-vanity-and-clanid)
  * GET [/points/heroimage](/Revadike/InternalSteamWebAPI/wiki/Get-Hero-Image)
