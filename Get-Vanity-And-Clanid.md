@@ -1,4 +1,4 @@
-# GET /ogg/:appid/ajaxgetvanityandclanid/
+# GET /ogg/:appid/ajaxgetvanityandclanid
 
 ## Rate limits
 > *No known rate limit*
@@ -10,7 +10,7 @@
 > 
 > **Host**: `steamcommunity.com` or `community.cloudflare.steamstatic.com` (no auth)
 > 
-> **Path**: `/ogg/:appid/ajaxgetvanityandclanid/`
+> **Path**: `/ogg/:appid/ajaxgetvanityandclanid`
 > 
 > **Variables**:
 > | **Name** | **Type**  | **Description** |
