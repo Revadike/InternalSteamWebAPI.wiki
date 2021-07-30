@@ -41,6 +41,7 @@ Welcome to the internal Steam Web API Documentation!
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](/Revadike/InternalSteamWebAPI/wiki/Get-Filtered-Recommendations)
  * GET /curators/ajaxgetmycuratorsalelists
  * GET [/dynamicstore/userdata](/Revadike/InternalSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#documentation))
+ * GET /economy/emoticonhoverjson/:emoticon_name
  * GET [/events/ajaxgeteventdetails](/Revadike/InternalSteamWebAPI/wiki/Get-Event-Details)
  * GET [/gid/:gid/ajaxgetpartnereventpermissions](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event-Permissions) ([*](#documentation))
  * GET [/market/itemordersactivity](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Item-Orders-Activity)
