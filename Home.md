@@ -41,6 +41,7 @@ Welcome to the internal Steam Web API Documentation!
  * GET /comment/ForumTopic/render/:groupid/:gidforum
  * GET /comment/Profile/render/:steamid/-1
  * GET /comment/PublishedFile_Public/render/:steamid/:sharedfileid
+ * GET /comment/Recommendation/render/:steamid/:appid
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](/Revadike/InternalSteamWebAPI/wiki/Get-Filtered-Recommendations)
  * GET /curators/ajaxgetmycuratorsalelists
  * GET [/dynamicstore/userdata](/Revadike/InternalSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#documentation))
@@ -89,3 +90,9 @@ These endpoints may use the following URL variations:
     * Also accepts: `/groups/:vanity_url/*`, `/ogg/:appid/*` (if ogg), `/games/:vanity_url/*` (if ogg)
  * Profiles: `/profiles/:steamid/*`
     * Also accepts: `/id/:vanity_url/*` (if custom URL set), `/my/*` (if logged in)
+
+# About HTTP methods
+It's rare, but some endpoints support multiple HTTP methods.
+The displayed method is determined using the following priority order:
+ 1. `GET`
+ 2. `POST`
