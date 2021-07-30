@@ -27,6 +27,8 @@ Welcome to the internal Steam Web API Documentation!
  * GET [/api/storesearch](/Revadike/InternalSteamWebAPI/wiki/Search-Store)
  * GET [/apphover/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Hover)
  * GET [/apphoverpublic/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Hover-Public)
+ * GET /appreviewhistogram/:appid
+ * GET /appreviews/:appid
  * GET /broadcast/ajaxcheckbroadcast
  * GET [/broadcast/ajaxgetappinfoforcap](/Revadike/InternalSteamWebAPI/wiki/Get-App-Info-For-Cap)
  * GET [/broadcast/ajaxgetbatchappcapsuleinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Batch-App-Capsule)
@@ -64,6 +66,7 @@ Welcome to the internal Steam Web API Documentation!
  * GET [/textfilter/ajaxgettextfiltercustomwords](/Revadike/InternalSteamWebAPI/wiki/Get-Textfilter-Words)
  * GET [/textfilter/gettextfilterdictionary](/Revadike/InternalSteamWebAPI/wiki/Get-Textfilter-Dictionary)
  * GET [/updated/ajaxgetmyappsraw](/Revadike/InternalSteamWebAPI/wiki/Get-my-apps-raw) ([*](#documentation))
+ * GET /userreviews/ajaxgetvotes
  * POST [/account/removelicense](/Revadike/InternalSteamWebAPI/wiki/Remove-Free-Package) ([*](#documentation))
  * POST /api/addtowishlist ([*](#documentation))
  * POST /api/removefromwishlist ([*](#documentation))
