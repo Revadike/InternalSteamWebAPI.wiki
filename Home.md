@@ -32,6 +32,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /broadcast/ajaxcheckbroadcast
  * GET [/broadcast/ajaxgetappinfoforcap](/Revadike/InternalSteamWebAPI/wiki/Get-App-Info-For-Cap)
  * GET [/broadcast/ajaxgetbatchappcapsuleinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Batch-App-Capsule)
+ * GET /broadcast/ajaxgetpopularpartnerbroadcasts
  * GET /broadcast/ajaxgetstreamersforpage
  * GET [/broadcast/getbroadcastinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast)
  * GET [/broadcast/getbroadcastmpd](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Status) ([*](#documentation))
@@ -42,11 +43,15 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /comment/Profile/render/:steamid/-1
  * GET /comment/PublishedFile_Public/render/:steamid/:sharedfileid
  * GET /comment/Recommendation/render/:steamid/:appid
+ * GET /contenthub/querypaginated/tags/:tab/render
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](/Revadike/InternalSteamWebAPI/wiki/Get-Filtered-Recommendations)
  * GET /curators/ajaxgetmycuratorsalelists
+ * GET /default/home_additional
  * GET [/dynamicstore/userdata](/Revadike/InternalSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#documentation))
  * GET /economy/emoticonhoverjson/:emoticon_name
  * GET /events/ajaxgetadjacentpartnerevents
+ * GET /events/ajaxgetbesteventsforuser
+ * GET /events/ajaxgetpartnerevent
  * GET /events/ajaxgetusereventcalendarrange
  * GET [/events/ajaxgeteventdetails](/Revadike/InternalSteamWebAPI/wiki/Get-Event-Details)
  * GET /forum/:owner/General/render/:gidfeature
