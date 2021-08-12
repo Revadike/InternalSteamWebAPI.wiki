@@ -57,6 +57,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /forum/:owner/General/render/:gidfeature
  * GET [/gid/:groupid/ajaxgetpartnereventpermissions](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event-Permissions) ([*](#documentation))
  * GET [/gid/:groupid/ajaxgetvanityandclanid/](/Revadike/InternalSteamWebAPI/wiki/Get-vanity-and-clanid)
+ * GET /library/appcommunityfeed/:appid
  * GET [/market/itemordersactivity](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Item-Orders-Activity)
  * GET [/market/itemordershistogram](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Item-Orders-Histogram)
  * GET [/market/myhistory](/Revadike/InternalSteamWebAPI/wiki/Get-My-Market-History)
