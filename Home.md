@@ -75,6 +75,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /reservation/ajaxgetuserstate
  * GET [/sale/ajaxgetcategoriesbytag](/Revadike/InternalSteamWebAPI/wiki/Get-Categories-By-Tag)
  * GET [/saleaction/ajaxgetsaledynamicappquery](/Revadike/InternalSteamWebAPI/wiki/Get-Sale-Dynamic-App-Query)
+ * GET /search/results
  * GET [/textfilter/ajaxgetcommunitypreferences](/Revadike/InternalSteamWebAPI/wiki/Get-Community-Preferences)
  * GET [/textfilter/ajaxgetfriendslist](/Revadike/InternalSteamWebAPI/wiki/Get-Friends-List)
  * GET [/textfilter/ajaxgettextfiltercustomwords](/Revadike/InternalSteamWebAPI/wiki/Get-Textfilter-Words)
