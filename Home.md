@@ -43,13 +43,25 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /comment/Clan/hideandreport/:clanid
  * GET /comment/Clan/post/:clanid
  * GET /comment/Clan/render/:clanid
+ * GET /comment/ClanEvent/delete/:eventid
+ * GET /comment/ClanEvent/hideandreport/:eventid
+ * GET /comment/ClanEvent/post/:eventid
  * GET /comment/ClanEvent/render/:eventid
- * GET /comment/ClanEvent/render/:eventid
- * GET /comment/ClanEvent/render/:eventid
- * GET /comment/ClanEvent/render/:eventid
+ * GET /comment/ForumTopic/delete/:groupid/:gidforum
+ * GET /comment/ForumTopic/hideandreport/:groupid/:gidforum
+ * GET /comment/ForumTopic/post/:groupid/:gidforum
  * GET /comment/ForumTopic/render/:groupid/:gidforum
+ * GET /comment/Profile/delete/:steamid
+ * GET /comment/Profile/hideandreport/:steamid
+ * GET /comment/Profile/post/:steamid
  * GET [/comment/Profile/render/:steamid](/Revadike/InternalSteamWebAPI/wiki/Get-Profile-Comments)
+ * GET /comment/PublishedFile_Public/delete/:steamid/:sharedfileid
+ * GET /comment/PublishedFile_Public/hideandreport/:steamid/:sharedfileid
+ * GET /comment/PublishedFile_Public/post/:steamid/:sharedfileid
  * GET /comment/PublishedFile_Public/render/:steamid/:sharedfileid
+ * GET /comment/Recommendation/delete/:steamid/:appid
+ * GET /comment/Recommendation/hideandreport/:steamid/:appid
+ * GET /comment/Recommendation/post/:steamid/:appid
  * GET /comment/Recommendation/render/:steamid/:appid
  * GET /contenthub/querypaginated/tags/:tab/render
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](/Revadike/InternalSteamWebAPI/wiki/Get-Filtered-Recommendations)
