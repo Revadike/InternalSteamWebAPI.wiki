@@ -40,7 +40,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/broadcast/getchatinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Chat)
  * GET [/cart/getcartstate](/Revadike/InternalSteamWebAPI/wiki/Get-Cart-State)
  * GET /comment/ForumTopic/render/:groupid/:gidforum
- * GET /comment/Profile/render/:steamid/-1
+ * GET [/comment/Profile/render/:steamid](/Revadike/InternalSteamWebAPI/wiki/Get-Profile-Comments)
  * GET /comment/PublishedFile_Public/render/:steamid/:sharedfileid
  * GET /comment/Recommendation/render/:steamid/:appid
  * GET /contenthub/querypaginated/tags/:tab/render
