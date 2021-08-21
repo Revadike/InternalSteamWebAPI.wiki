@@ -34,15 +34,15 @@
 > | `:appid.data.name` | string | `TODO` |
 > | `:appid.data.steam_appid` | number | `TODO` |
 > | `:appid.data.required_age` | number | `TODO` |
-> | `:appid.data.controller_support | string | Whether the app has controller support. Known values: "partial", "full". May be omitted. |
+> | `:appid.data.controller_support` | string | Whether the app has controller support. Known values: "partial", "full". May be omitted. |
 > | `:appid.data.is_free` | boolean | `TODO` |
 > | `:appid.data.dlc[]` | array | Array of Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs). May be omitted. |
 > | `:appid.data.detailed_description` | string | A detailed description of the app, in HTML. |
 > | `:appid.data.about_the_game` | string | About the game, in HTML. |
 > | `:appid.data.short_description` | string | A short description of the app, in HTML. |
-> | `:appid.data.fullgame[] | array | E.g. shown for movies or demos. May be omitted. |
-> | `:appid.data.fullgame[].appid | number \| object | The Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs). May be `null`. |
-> | `:appid.data.fullgame[].name | string | The app name. May be "Uninitialized". |
+> | `:appid.data.fullgame[]` | array | E.g. shown for movies or demos. May be omitted. |
+> | `:appid.data.fullgame[].appid` | number \| object | The Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs). May be `null`. |
+> | `:appid.data.fullgame[].name` | string | The app name. May be "Uninitialized". |
 > | `:appid.data.supported_languages` | string | Supported languages, in HTML. |
 > | `:appid.data.header_image` | string | URL to the app header image. |
 > | `:appid.data.website` | string | `TODO` |
@@ -58,9 +58,9 @@
 > | `:appid.data.legal_notice` | `TODO` | `TODO` |
 > | `:appid.data.developers[]` | array | `TODO` |
 > | `:appid.data.publishers[]` | array | `TODO` |
-> | `:appid.data.demos[] | array | Whether there are demos available for this app. May be omitted. |
-> | `:appid.data.demos[].appid | number | The Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) of the demo. |
-> | `:appid.data.demos[].description | number | To note the demo's restrictions. |
+> | `:appid.data.demos[]` | array | Whether there are demos available for this app. May be omitted. |
+> | `:appid.data.demos[].appid` | number | The Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) of the demo. |
+> | `:appid.data.demos[].description` | number | To note the demo's restrictions. |
 > | `:appid.data.price_overview` | object | The price information. May be omitted, if free-to-play. |
 > | `:appid.data.price_overview.currency` | string | Currency prices are denoted in. |
 > | `:appid.data.price_overview.initial` | number | Pre-discount price. |
