@@ -1,16 +1,16 @@
-# GET /curator/31780023/ajaxgetfilteredrecommendations/
+# GET /curator/:clanid/ajaxgetfilteredrecommendations/
 
 ## Rate limits
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
 > **Host**: `store.steampowered.com`
 > 
-> **Path**: `/curator/31780023/ajaxgetfilteredrecommendations/`
+> **Path**: `/curator/:clanid/ajaxgetfilteredrecommendations/`
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
