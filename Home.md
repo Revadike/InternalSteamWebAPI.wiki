@@ -65,6 +65,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /comment/Recommendation/render/:steamid/:appid
  * GET /contenthub/querypaginated/tags/:tab/render
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](/Revadike/InternalSteamWebAPI/wiki/Get-Filtered-Recommendations)
+ * GET /curators/ajaxgetcurators
  * GET /curators/ajaxgetmycuratorsalelists
  * GET /default/home_additional
  * GET [/dynamicstore/userdata](/Revadike/InternalSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#documentation))
