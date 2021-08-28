@@ -27,13 +27,13 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/api/storesearch](/Revadike/InternalSteamWebAPI/wiki/Search-Store)
  * GET [/apphover/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Hover)
  * GET [/apphoverpublic/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Hover-Public)
- * GET /appreviewhistogram/:appid
- * GET /appreviews/:appid
- * GET /broadcast/ajaxcheckbroadcast
+ * GET [/appreviewhistogram/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Review-Histogram)
+ * GET [/appreviews/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Reviews)
+ * GET [/broadcast/ajaxcheckbroadcast](/Revadike/InternalSteamWebAPI/wiki/Check-Broadcast)
  * GET [/broadcast/ajaxgetappinfoforcap](/Revadike/InternalSteamWebAPI/wiki/Get-App-Info-For-Cap)
  * GET [/broadcast/ajaxgetbatchappcapsuleinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Batch-App-Capsule)
- * GET /broadcast/ajaxgetpopularpartnerbroadcasts
- * GET /broadcast/ajaxgetstreamersforpage
+ * GET [/broadcast/ajaxgetpopularpartnerbroadcasts](/Revadike/InternalSteamWebAPI/wiki/Get-Popular-Partner-Broadcasts)
+ * GET [/broadcast/ajaxgetstreamersforpage](/Revadike/InternalSteamWebAPI/wiki/Get-Streamers-For-Page)
  * GET [/broadcast/getbroadcastinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast)
  * GET [/broadcast/getbroadcastmpd](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Status) ([*](#documentation))
  * GET [/broadcast/getbroadcastviewers](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Viewers)
@@ -63,22 +63,22 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /comment/Recommendation/hideandreport/:steamid/:appid
  * GET /comment/Recommendation/post/:steamid/:appid
  * GET /comment/Recommendation/render/:steamid/:appid
- * GET /contenthub/querypaginated/tags/:tab/render
+ * GET [/contenthub/querypaginated/tags/:tab/render](/Revadike/InternalSteamWebAPI/wiki/Get-Content-Hub-Page)
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](/Revadike/InternalSteamWebAPI/wiki/Get-Filtered-Recommendations)
- * GET /curators/ajaxgetcurators
- * GET /curators/ajaxgetmycuratorsalelists
- * GET /default/home_additional
+ * GET [/curators/ajaxgetcurators](/Revadike/InternalSteamWebAPI/wiki/Get-Curators)
+ * GET [/curators/ajaxgetmycuratorsalelists](/Revadike/InternalSteamWebAPI/wiki/Get-My-Curator-Sale-Lists)
+ * GET [/default/home_additional](/Revadike/InternalSteamWebAPI/wiki/Get-Additional-Home-Info)
  * GET [/dynamicstore/userdata](/Revadike/InternalSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#documentation))
- * GET /economy/emoticonhoverjson/:emoticon_name
- * GET /events/ajaxgetadjacentpartnerevents
- * GET /events/ajaxgetbesteventsforuser
- * GET /events/ajaxgetpartnerevent
- * GET /events/ajaxgetusereventcalendarrange
+ * GET [/economy/emoticonhoverjson/:emoticon_name](/Revadike/InternalSteamWebAPI/wiki/Get-Emoticon-Details)
+ * GET [/events/ajaxgetadjacentpartnerevents](/Revadike/InternalSteamWebAPI/wiki/Get-Adjacent-Partner-Events)
+ * GET [/events/ajaxgetbesteventsforuser](/Revadike/InternalSteamWebAPI/wiki/Get-Best-Events-For-User) ([*](#documentation))
+ * GET [/events/ajaxgetpartnerevent](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event)
+ * GET [/events/ajaxgetusereventcalendarrange](/Revadike/InternalSteamWebAPI/wiki/Get-User-Event-Calendar-Range)
  * GET [/events/ajaxgeteventdetails](/Revadike/InternalSteamWebAPI/wiki/Get-Event-Details)
  * GET /forum/:owner/General/render/:gidfeature
  * GET [/gid/:groupid/ajaxgetpartnereventpermissions](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event-Permissions) ([*](#documentation))
  * GET [/gid/:groupid/ajaxgetvanityandclanid/](/Revadike/InternalSteamWebAPI/wiki/Get-vanity-and-clanid)
- * GET /library/appcommunityfeed/:appid
+ * GET [/library/appcommunityfeed/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Community-Feed)
  * GET [/market/itemordersactivity](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Item-Orders-Activity)
  * GET [/market/itemordershistogram](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Item-Orders-Histogram)
  * GET [/market/myhistory](/Revadike/InternalSteamWebAPI/wiki/Get-My-Market-History)
@@ -91,18 +91,18 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/miniprofile/:accountid/json/](/Revadike/InternalSteamWebAPI/wiki/Get-miniprofile)
  * GET [/points/heroimage](/Revadike/InternalSteamWebAPI/wiki/Get-Hero-Image)
  * GET [/pointssummary/ajaxgetasyncconfig](/Revadike/InternalSteamWebAPI/wiki/Get-Points-Summary-Config) ([*](#documentation))
- * GET /profiles/:steamid/ajaxgetbadgeinfo/:appid ([*](#documentation))
+ * GET [/profiles/:steamid/ajaxgetbadgeinfo/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-Badge-Info) ([*](#documentation))
  * GET [/profiles/:steamid/ajaxgroupinvite](/Revadike/InternalSteamWebAPI/wiki/Get-Groups)
- * GET /reservation/ajaxgetuserstate
+ * GET [/reservation/ajaxgetuserstate](/Revadike/InternalSteamWebAPI/wiki/Get-User-Reservation-State) ([*](#documentation))
  * GET [/sale/ajaxgetcategoriesbytag](/Revadike/InternalSteamWebAPI/wiki/Get-Categories-By-Tag)
  * GET [/saleaction/ajaxgetsaledynamicappquery](/Revadike/InternalSteamWebAPI/wiki/Get-Sale-Dynamic-App-Query)
- * GET /search/results
+ * GET [/search/results](/Revadike/InternalSteamWebAPI/wiki/Get-Search-Results)
  * GET [/textfilter/ajaxgetcommunitypreferences](/Revadike/InternalSteamWebAPI/wiki/Get-Community-Preferences)
  * GET [/textfilter/ajaxgetfriendslist](/Revadike/InternalSteamWebAPI/wiki/Get-Friends-List)
  * GET [/textfilter/ajaxgettextfiltercustomwords](/Revadike/InternalSteamWebAPI/wiki/Get-Textfilter-Words)
  * GET [/textfilter/gettextfilterdictionary](/Revadike/InternalSteamWebAPI/wiki/Get-Textfilter-Dictionary)
- * GET [/updated/ajaxgetmyappsraw](/Revadike/InternalSteamWebAPI/wiki/Get-my-apps-raw) ([*](#documentation))
- * GET /userreviews/ajaxgetvotes
+ * GET [/updated/ajaxgetmyappsraw](/Revadike/InternalSteamWebAPI/wiki/Get-My-Apps-Raw) ([*](#documentation))
+ * GET [/userreviews/ajaxgetvotes](/Revadike/InternalSteamWebAPI/wiki/Get-User-Review-Votes)
  * POST [/account/removelicense](/Revadike/InternalSteamWebAPI/wiki/Remove-Free-Package) ([*](#documentation))
  * POST /api/addtowishlist ([*](#documentation))
  * POST /api/removefromwishlist ([*](#documentation))
