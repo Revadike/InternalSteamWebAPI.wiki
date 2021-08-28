@@ -6,7 +6,7 @@
 > 
 > **Method**: `GET`
 > 
-> **Host**: `steam-chat.com`
+> **Host**: `steam-chat.com`, `steamcommunity.com`, or `community.cloudflare.steamstatic.com`
 > 
 > **Path**: `/miniprofile/:accountid/json/`
 >
