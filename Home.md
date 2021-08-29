@@ -121,6 +121,9 @@ These endpoints may use the following URL variations:
  * Profiles: `/profiles/:steamid/*`
     * Also accepts: `/id/:vanity_url/*` (if custom URL set), `/my/*` (if logged in)
 
+# About global rate limits & domains
+ * `store.steampowered.com`: There's a limit to 300 store requests per 5 mins.
+
 # About HTTP methods
 Some endpoints support multiple HTTP methods.
 The displayed method is determined using the following priority order:
