@@ -109,6 +109,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * POST /api/addtowishlist ([*](#documentation))
  * POST /api/removefromwishlist ([*](#documentation))
  * POST [/ajaxrequestplaytestaccess/:appid](/Revadike/InternalSteamWebAPI/wiki/Request-Playtest-Access) ([*](#documentation))
+ * POST /checkout/inittransaction ([*](#documentation))
  * POST /friends/recommendgame ([*](#documentation))
  * POST [/checkout/addfreebundle/:bundleid](/Revadike/InternalSteamWebAPI/wiki/Request-Free-Bundle) ([*](#documentation))
  * POST [/checkout/addfreelicense/:packageid](/Revadike/InternalSteamWebAPI/wiki/Request-Free-Package) ([*](#documentation))
