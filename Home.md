@@ -39,6 +39,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/broadcast/getbroadcastviewers](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Viewers)
  * GET [/broadcast/getchatinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Chat)
  * GET [/cart/getcartstate](/Revadike/InternalSteamWebAPI/wiki/Get-Cart-State)
+ * GET [/checkout/getfinalprice](/Revadike/InternalSteamWebAPI/wiki/Get-Final-Checkout-Price) ([*](#documentation))
  * GET /comment/Clan/delete/:clanid
  * GET /comment/Clan/hideandreport/:clanid
  * GET /comment/Clan/post/:clanid
