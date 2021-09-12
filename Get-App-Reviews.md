@@ -1,4 +1,4 @@
-# GET /appreviews/440
+# GET /appreviews/:appid
 
 ## Rate limits
 > *No known rate limit*
@@ -10,7 +10,7 @@
 > 
 > **Host**: `store.steampowered.com`
 > 
-> **Path**: `/appreviews/440`
+> **Path**: `/appreviews/:appid`
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
