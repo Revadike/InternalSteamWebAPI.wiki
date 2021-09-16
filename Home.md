@@ -86,7 +86,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/market/mylistings](/Revadike/InternalSteamWebAPI/wiki/Get-My-Market-Listings)
  * GET [/market/popular](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Popular)
  * GET [/market/priceoverview](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Price-Overview)
- * GET [/market/pricehistory](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Price-History)
+ * GET [/market/pricehistory](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Price-History) ([*](#documentation))
  * GET [/market/recent](/Revadike/InternalSteamWebAPI/wiki/Get-Recent-Market-Listings)
  * GET [/market/search/render](/Revadike/InternalSteamWebAPI/wiki/Search-Market)
  * GET [/miniprofile/:accountid/json/](/Revadike/InternalSteamWebAPI/wiki/Get-miniprofile)
