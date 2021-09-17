@@ -18,13 +18,18 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/actions/QueryLocations/:country/:region](/Revadike/InternalSteamWebAPI/wiki/Get-QueryLocations)
  * GET [/api/appdetails](/Revadike/InternalSteamWebAPI/wiki/Get-App-Details)
  * GET [/api/appuserdetails](/Revadike/InternalSteamWebAPI/wiki/Get-App-User-Details) ([*](#documentation))
+ * GET /api/checkoutcountrydata
+ * GET /api/dlcforapp
  * GET [/api/featured](/Revadike/InternalSteamWebAPI/wiki/Get-Featured-Apps)
  * GET [/api/featuredcategories](/Revadike/InternalSteamWebAPI/wiki/Get-Featured-Categories)
+ * GET /api/getappsincategory
+ * GET /api/getgenrelist
  * GET [/api/libraryappdetails](/Revadike/InternalSteamWebAPI/wiki/Get-library-app-details)
  * GET [/api/messages](/Revadike/InternalSteamWebAPI/wiki/Get-Marketing-Messages)
  * GET [/api/packagedetails](/Revadike/InternalSteamWebAPI/wiki/Get-Package-Details)
  * GET [/api/salepage](/Revadike/InternalSteamWebAPI/wiki/Get-Sale-Page)
  * GET [/api/storesearch](/Revadike/InternalSteamWebAPI/wiki/Search-Store)
+ * GET /api/trailerslideshow
  * GET [/apphover/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Hover)
  * GET [/apphoverpublic/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Hover-Public)
  * GET [/appreviewhistogram/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Review-Histogram)
