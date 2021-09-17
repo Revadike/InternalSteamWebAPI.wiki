@@ -23,6 +23,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/api/featured](/Revadike/InternalSteamWebAPI/wiki/Get-Featured-Apps)
  * GET [/api/featuredcategories](/Revadike/InternalSteamWebAPI/wiki/Get-Featured-Categories)
  * GET /api/getappsincategory
+ * GET /api/getappsingenre
  * GET /api/getgenrelist
  * GET [/api/libraryappdetails](/Revadike/InternalSteamWebAPI/wiki/Get-library-app-details)
  * GET [/api/messages](/Revadike/InternalSteamWebAPI/wiki/Get-Marketing-Messages)
@@ -112,6 +113,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/userreviews/ajaxgetvotes](/Revadike/InternalSteamWebAPI/wiki/Get-User-Review-Votes)
  * POST /account/ajaxregisterkey ([*](#documentation))
  * POST [/account/removelicense](/Revadike/InternalSteamWebAPI/wiki/Remove-Free-Package) ([*](#documentation))
+ * POST /api/addtocart ([*](#documentation))
  * POST /api/addtowishlist ([*](#documentation))
  * POST /api/removefromwishlist ([*](#documentation))
  * POST [/ajaxrequestplaytestaccess/:appid](/Revadike/InternalSteamWebAPI/wiki/Request-Playtest-Access) ([*](#documentation))
@@ -121,6 +123,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * POST [/checkout/addfreelicense/:packageid](/Revadike/InternalSteamWebAPI/wiki/Request-Free-Package) ([*](#documentation))
  * POST [/wizard/AjaxDoPackageRemove](/Revadike/InternalSteamWebAPI/wiki/Remove-Package) ([*](#documentation))
  * POST [/wizard/AjaxDoPackageRestore](/Revadike/InternalSteamWebAPI/wiki/Restore-Package) ([*](#documentation))
+ * `TODO` /api/parseagegatecookie
 
 # About group & profiles endpoints
 These endpoints may use the following URL variations:
