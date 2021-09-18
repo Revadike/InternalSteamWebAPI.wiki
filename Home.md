@@ -27,7 +27,10 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /api/getappsincategory
  * GET /api/getappsingenre
  * GET /api/getcart
+ * GET /api/getfundwalletinfo
  * GET /api/getgenrelist
+ * GET /api/gettransactionprice
+ * GET /api/gettransactionstatus
  * GET [/api/libraryappdetails](/Revadike/InternalSteamWebAPI/wiki/Get-library-app-details)
  * GET [/api/messages](/Revadike/InternalSteamWebAPI/wiki/Get-Marketing-Messages)
  * GET [/api/packagedetails](/Revadike/InternalSteamWebAPI/wiki/Get-Package-Details)
@@ -35,6 +38,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/api/salepage](/Revadike/InternalSteamWebAPI/wiki/Get-Sale-Page)
  * GET [/api/storesearch](/Revadike/InternalSteamWebAPI/wiki/Search-Store)
  * GET /api/trailerslideshow
+ * GET /api/verifyshippingaddress
  * GET [/apphover/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Hover)
  * GET [/apphoverpublic/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Hover-Public)
  * GET [/appreviewhistogram/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Review-Histogram)
@@ -129,7 +133,10 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * POST [/wizard/AjaxDoPackageRestore](/Revadike/InternalSteamWebAPI/wiki/Restore-Package) ([*](#documentation))
  * `TODO` /api/addwalletcredittocart
  * `TODO` /api/begincheckout
+ * `TODO` /api/initializetransaction
  * `TODO` /api/finalizetransaction
+ * `TODO` /api/removefromcart
+ * `TODO` /api/setcouponforcartlineitem
 
 # About group & profiles endpoints
 These endpoints may use the following URL variations:
