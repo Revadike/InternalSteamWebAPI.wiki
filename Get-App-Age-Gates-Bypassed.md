@@ -1,14 +1,14 @@
-# GET /id/revadike/ajaxgetappagegatesbypassed
+# GET /profiles/:steamid/ajaxgetappagegatesbypassed
 ## Rate limits
 > *No known rate limit*
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: Yes
 > 
 > **Method**: `GET`
 > 
 > **Host**: `steamcommunity.com`
 > 
-> **Path**: `/id/revadike/ajaxgetappagegatesbypassed`
+> **Path**: `/profiles/:steamid/ajaxgetappagegatesbypassed`
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
