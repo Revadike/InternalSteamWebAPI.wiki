@@ -1,4 +1,4 @@
-# GET /actions/GetOwnedApps/
+# GET /actions/GetOwnedApps
 ## Rate limits
 > *No known rate limit*
 
@@ -9,7 +9,7 @@
 > 
 > **Host**: `steamcommunity.com`
 > 
-> **Path**: `/actions/GetOwnedApps/`
+> **Path**: `/actions/GetOwnedApps`
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
