@@ -15,6 +15,7 @@
 > |:---|:---|:---|:---|
 > | `appid` | string | `TODO` | `TODO` |
 > | `publishedfileid` | string | `TODO` | `TODO` |
+> | `l` | string | `TODO` | `TODO` |
 
 ## Response
 > ### 200 OK
