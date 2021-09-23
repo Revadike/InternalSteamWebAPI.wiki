@@ -18,27 +18,27 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/actions/QueryLocations/:country/:region](/Revadike/InternalSteamWebAPI/wiki/Get-QueryLocations)
  * GET [/api/appdetails](/Revadike/InternalSteamWebAPI/wiki/Get-App-Details)
  * GET [/api/appuserdetails](/Revadike/InternalSteamWebAPI/wiki/Get-App-User-Details) ([*](#documentation))
- * GET /api/checkoutcountrydata
- * GET /api/checkoutcountrydata2
- * GET /api/createagegatecookie
- * GET /api/dlcforapp
+ * GET [/api/checkoutcountrydata/](/Revadike/InternalSteamWebAPI/wiki/Get-Checkout-Country-Data)
+ * GET [/api/checkoutcountrydata2/](/Revadike/InternalSteamWebAPI/wiki/Get-More-Checkout-Country-Data)  ([*](#documentation))
+ * GET [/api/createagegatecookie](/Revadike/InternalSteamWebAPI/wiki/Create-Age-Gate-Cookie)
+ * GET [/api/dlcforapp/](/Revadike/InternalSteamWebAPI/wiki/Get-DLC-For-App)
  * GET [/api/featured](/Revadike/InternalSteamWebAPI/wiki/Get-Featured-Apps)
  * GET [/api/featuredcategories](/Revadike/InternalSteamWebAPI/wiki/Get-Featured-Categories)
- * GET /api/getappsincategory
- * GET /api/getappsingenre
- * GET /api/getcart
- * GET /api/getfundwalletinfo
- * GET /api/getgenrelist
- * GET /api/gettransactionprice
- * GET /api/gettransactionstatus
+ * GET [/api/getappsincategory/](/Revadike/InternalSteamWebAPI/wiki/Get-Apps-In-Category)
+ * GET [/api/getappsingenre/](/Revadike/InternalSteamWebAPI/wiki/Get-Apps-In-Genre)
+ * GET [/api/getcart/](/Revadike/InternalSteamWebAPI/wiki/Get-Cart)  ([*](#documentation))
+ * GET [/api/getfundwalletinfo/](/Revadike/InternalSteamWebAPI/wiki/Get-Fund-Wallet-Info)  ([*](#documentation))
+ * GET [/api/getgenrelist/](/Revadike/InternalSteamWebAPI/wiki/Get-Genre-List)
+ * GET [/api/gettransactionprice/](/Revadike/InternalSteamWebAPI/wiki/Get-Transaction-Price)  ([*](#documentation))
+ * GET [/api/gettransactionstatus/](/Revadike/InternalSteamWebAPI/wiki/Get-Transaction-Status)  ([*](#documentation))
  * GET [/api/libraryappdetails](/Revadike/InternalSteamWebAPI/wiki/Get-library-app-details)
  * GET [/api/messages](/Revadike/InternalSteamWebAPI/wiki/Get-Marketing-Messages)
  * GET [/api/packagedetails](/Revadike/InternalSteamWebAPI/wiki/Get-Package-Details)
- * GET /api/parseagegatecookie
+ * GET [/api/parseagegatecookie/](/Revadike/InternalSteamWebAPI/wiki/Parse-Age-Gate-Cookie)
  * GET [/api/salepage](/Revadike/InternalSteamWebAPI/wiki/Get-Sale-Page)
  * GET [/api/storesearch](/Revadike/InternalSteamWebAPI/wiki/Search-Store)
- * GET /api/trailerslideshow
- * GET /api/verifyshippingaddress
+ * GET [/api/trailerslideshow/](/Revadike/InternalSteamWebAPI/wiki/Get-Trailer-Slideshow)
+ * GET [/api/verifyshippingaddress/](/Revadike/InternalSteamWebAPI/wiki/Verify-Shipping-Address)  ([*](#documentation))
  * GET [/apphover/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Hover)
  * GET [/apphoverpublic/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Hover-Public)
  * GET [/appreviewhistogram/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Review-Histogram)
@@ -87,11 +87,11 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/economy/emoticonhoverjson/:emoticon_name](/Revadike/InternalSteamWebAPI/wiki/Get-Emoticon-Details)
  * GET [/events/ajaxgetadjacentpartnerevents](/Revadike/InternalSteamWebAPI/wiki/Get-Adjacent-Partner-Events)
  * GET [/events/ajaxgetbesteventsforuser](/Revadike/InternalSteamWebAPI/wiki/Get-Best-Events-For-User) ([*](#documentation))
+ * GET [/events/ajaxgeteventdetails](/Revadike/InternalSteamWebAPI/wiki/Get-Event-Details)
  * GET [/events/ajaxgetpartnerevent](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event)
  * GET [/events/ajaxgetusereventcalendarrange](/Revadike/InternalSteamWebAPI/wiki/Get-User-Event-Calendar-Range)
- * GET [/events/ajaxgeteventdetails](/Revadike/InternalSteamWebAPI/wiki/Get-Event-Details)
- * GET /forum/:owner/General/render/:gidfeature
  * GET /forum/:owner/General/gettopicdestinations
+ * GET /forum/:owner/General/render/:gidfeature
  * GET [/gid/:groupid/ajaxgetpartnereventpermissions](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event-Permissions) ([*](#documentation))
  * GET [/gid/:groupid/ajaxgetvanityandclanid/](/Revadike/InternalSteamWebAPI/wiki/Get-vanity-and-clanid)
  * GET [/library/appcommunityfeed/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Community-Feed)
@@ -100,8 +100,8 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/market/myhistory](/Revadike/InternalSteamWebAPI/wiki/Get-My-Market-History)
  * GET [/market/mylistings](/Revadike/InternalSteamWebAPI/wiki/Get-My-Market-Listings)
  * GET [/market/popular](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Popular)
- * GET [/market/priceoverview](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Price-Overview)
  * GET [/market/pricehistory](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Price-History) ([*](#documentation))
+ * GET [/market/priceoverview](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Price-Overview)
  * GET [/market/recent](/Revadike/InternalSteamWebAPI/wiki/Get-Recent-Market-Listings)
  * GET [/market/search/render](/Revadike/InternalSteamWebAPI/wiki/Search-Market)
  * GET [/miniprofile/:accountid/json/](/Revadike/InternalSteamWebAPI/wiki/Get-miniprofile)
@@ -120,7 +120,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/textfilter/gettextfilterdictionary](/Revadike/InternalSteamWebAPI/wiki/Get-Textfilter-Dictionary)
  * GET [/updated/ajaxgetmyappsraw](/Revadike/InternalSteamWebAPI/wiki/Get-My-Apps-Raw) ([*](#documentation))
  * GET [/userreviews/ajaxgetvotes](/Revadike/InternalSteamWebAPI/wiki/Get-User-Review-Votes)
- * POST /account/ajaxregisterkey ([*](#documentation))
+ * POST [/account/ajaxregisterkey](/Revadike/InternalSteamWebAPI/wiki/Register-Key) ([*](#documentation))
  * POST [/account/removelicense](/Revadike/InternalSteamWebAPI/wiki/Remove-Free-Package) ([*](#documentation))
  * POST /api/addtocart ([*](#documentation))
  * POST /api/addtowishlist ([*](#documentation))
@@ -154,3 +154,6 @@ Some endpoints support multiple HTTP methods.
 The displayed method is determined using the following priority order:
  1. `GET`
  2. `POST`
+
+# About Authentication
+An endpoint is authenticated when it behaves differently when the user is logged in. This is typically reflected in the returned data. Additionally, an endpoint may not even work without an authenticated user.
