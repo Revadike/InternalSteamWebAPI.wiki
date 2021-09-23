@@ -17,6 +17,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/actions/GetNotificationCounts](/Revadike/InternalSteamWebAPI/wiki/Get-Notification-Counts) ([*](#documentation))
  * GET [/actions/GetOwnedApps](/Revadike/InternalSteamWebAPI/wiki/Get-Owned-Apps) ([*](#documentation))
  * GET [/actions/QueryLocations/:country/:region](/Revadike/InternalSteamWebAPI/wiki/Get-QueryLocations)
+ * GET [/actions/SearchApps/:query](/Revadike/InternalSteamWebAPI/wiki/Search-Apps)
  * GET [/api/appdetails](/Revadike/InternalSteamWebAPI/wiki/Get-App-Details)
  * GET [/api/appuserdetails](/Revadike/InternalSteamWebAPI/wiki/Get-App-User-Details) ([*](#documentation))
  * GET [/api/checkoutcountrydata](/Revadike/InternalSteamWebAPI/wiki/Get-Checkout-Country-Data)
