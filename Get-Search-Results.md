@@ -15,11 +15,13 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `filter` | string | `TODO` | `TODO` |
-> | `ignore_preferences` | string | `TODO` | `TODO` |
-> | `category1` | string | `TODO` | `TODO` |
-> | `descids[]` | string | `TODO` | `TODO` |
-> | `json` | string | `TODO` | `TODO` |
+> | `filter` | string | No | `TODO` |
+> | `ignore_preferences` | string | No | `TODO` |
+> | `category1` | string | No | `TODO` |
+> | `descids[]` | string | No | `TODO` |
+> | `list_of_subs` | string | No | CSV of Steam SubIDs to return apps of. |
+> | `sort_by` | string | No | Determine the ordering. |
+> | `json` | number | No | Determines whether returned JSON data is an HTML string or JSON. Either `0` (default), or `1`. |
 
 
 ## Response
