@@ -124,6 +124,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/textfilter/gettextfilterdictionary](/Revadike/InternalSteamWebAPI/wiki/Get-Textfilter-Dictionary)
  * GET [/updated/ajaxgetmyappsraw](/Revadike/InternalSteamWebAPI/wiki/Get-My-Apps-Raw) ([*](#documentation))
  * GET [/userreviews/ajaxgetvotes](/Revadike/InternalSteamWebAPI/wiki/Get-User-Review-Votes)
+ * GET [/wishlist/profiles/:steamid/wishlistdata](/Revadike/InternalSteamWebAPI/wiki/Get-Wishlist-Data)
  * GET [/workshop/ajaxfindworkshops](/Revadike/InternalSteamWebAPI/wiki/Find-Workshops)
  * POST [/account/ajaxregisterkey](/Revadike/InternalSteamWebAPI/wiki/Register-Key) ([*](#documentation))
  * POST [/account/removelicense](/Revadike/InternalSteamWebAPI/wiki/Remove-Free-Package) ([*](#documentation))
