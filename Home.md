@@ -128,6 +128,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/workshop/ajaxfindworkshops](/Revadike/InternalSteamWebAPI/wiki/Find-Workshops)
  * POST [/account/ajaxregisterkey](/Revadike/InternalSteamWebAPI/wiki/Register-Key) ([*](#documentation))
  * POST [/account/removelicense](/Revadike/InternalSteamWebAPI/wiki/Remove-Free-Package) ([*](#documentation))
+ * POST /account/setcountry
  * POST /actions/BlockUserAjax
  * POST /api/addtocart ([*](#documentation))
  * POST /api/addtowishlist ([*](#documentation))
