@@ -1,4 +1,4 @@
-# GET /my/ajaxgetbadgeinfo/440
+# GET /profiles/:steamid/ajaxgetbadgeinfo/:appid
 
 ## Rate limits
 > *No known rate limit*
@@ -10,7 +10,7 @@
 > 
 > **Host**: `steamcommunity.com`
 > 
-> **Path**: `/my/ajaxgetbadgeinfo/440`
+> **Path**: `/profiles/:steamid/ajaxgetbadgeinfo/:appid`
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
