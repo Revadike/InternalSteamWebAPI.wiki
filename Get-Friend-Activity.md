@@ -17,6 +17,7 @@
 > |:---|:---|:---|:---|
 > | `start` | string | No | `TODO` |
 > | `startoffset` | string | No | `TODO` |
+> | `myactivity` | number | No | `TODO` |
 > | `l` | string | No | `TODO` |
 
 ## Response
