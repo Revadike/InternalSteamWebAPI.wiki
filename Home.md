@@ -111,7 +111,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/pointssummary/ajaxgetasyncconfig](/Revadike/InternalSteamWebAPI/wiki/Get-Points-Summary-Config) ([*](#documentation))
  * GET [/profiles/:steamid/ajaxgetappagegatesbypassed](/Revadike/InternalSteamWebAPI/wiki/Get-App-Age-Gates-Bypassed) ([*](#documentation))
  * GET [/profiles/:steamid/ajaxgetbadgeinfo/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-Badge-Info) ([*](#documentation))
- * GET [/profiles/:steamid/ajaxgroupinvite](/Revadike/InternalSteamWebAPI/wiki/Get-Groups)
+ * GET [/profiles/:steamid/ajaxgroupinvite](/Revadike/InternalSteamWebAPI/wiki/Get-Groups) ([*](#documentation))
  * GET [/profiles/:steamid/ajaxgetusernews](/Revadike/InternalSteamWebAPI/wiki/Get-Friend-Activity) ([*](#documentation))
  * GET [/reservation/ajaxgetuserstate](/Revadike/InternalSteamWebAPI/wiki/Get-User-Reservation-State) ([*](#documentation))
  * GET [/sale/ajaxgetcategoriesbytag](/Revadike/InternalSteamWebAPI/wiki/Get-Categories-By-Tag)
