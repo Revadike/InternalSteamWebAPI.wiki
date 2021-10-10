@@ -1,16 +1,16 @@
-# GET /id/revadike/ajaxgroupinvite
+# GET /profiles/:steamid/ajaxgroupinvite
 
 ## Rate limits
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: Yes
 > 
 > **Method**: `GET`
 > 
 > **Host**: `steamcommunity.com`
 > 
-> **Path**: `/id/revadike/ajaxgroupinvite`
+> **Path**: `/profiles/:steamid/ajaxgroupinvite`
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
