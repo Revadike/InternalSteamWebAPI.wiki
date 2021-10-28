@@ -82,6 +82,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /comment/Recommendation/render/:steamid/:appid
  * GET /contenthub/ajaxgetcontenthubdata
  * GET [/contenthub/querypaginated/tags/:tab/render](/Revadike/InternalSteamWebAPI/wiki/Get-Content-Hub-Page)
+ * GET /curator/:clanid/ajaxgetcreatorhomeinfo
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](/Revadike/InternalSteamWebAPI/wiki/Get-Filtered-Recommendations)
  * GET [/curators/ajaxgetcurators](/Revadike/InternalSteamWebAPI/wiki/Get-Curators)
  * GET [/curators/ajaxgetmycuratorsalelists](/Revadike/InternalSteamWebAPI/wiki/Get-My-Curator-Sale-Lists)
