@@ -11,6 +11,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/about/stats](/Revadike/InternalSteamWebAPI/wiki/Get-About-Stats)
  * GET [/actions/ajaxgetstorecategories](/Revadike/InternalSteamWebAPI/wiki/Get-Store-Categories)
  * GET [/actions/ajaxgetstoretags](/Revadike/InternalSteamWebAPI/wiki/Get-Store-Tags)
+ * GET [/actions/ajaxresolvebundles](/Revadike/InternalSteamWebAPI/wiki/Resolve-Bundles)
  * GET [/actions/ajaxresolveusers](/Revadike/InternalSteamWebAPI/wiki/Resolve-Users)
  * GET [/actions/EmoticonData](/Revadike/InternalSteamWebAPI/wiki/Get-Emoticon-Data)
  * GET [/actions/GameAvatars](/Revadike/InternalSteamWebAPI/wiki/Get-Game-Avatars)
