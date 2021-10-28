@@ -2,7 +2,7 @@
 ## Rate limits
 > *No known rate limit*
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -13,9 +13,9 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `appids[]` | string | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | `TODO` |
-> | `origin` | string | `TODO` | `TODO` |
+> | `appids[]` | array | Yes | `TODO` |
+> | `cc` | string | No | `TODO` |
+> | `origin` | string | No | `TODO` |
 
 ## Response
 > ### 200 OK
