@@ -115,6 +115,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/profiles/:steamid/ajaxgetusernews](/Revadike/InternalSteamWebAPI/wiki/Get-Friend-Activity) ([*](#documentation))
  * GET [/reservation/ajaxgetuserstate](/Revadike/InternalSteamWebAPI/wiki/Get-User-Reservation-State) ([*](#documentation))
  * GET [/sale/ajaxgetcategoriesbytag](/Revadike/InternalSteamWebAPI/wiki/Get-Categories-By-Tag)
+ * GET [/saleaction/ajaxgetdemoevents](/Revadike/InternalSteamWebAPI/wiki/Get-Demo-Events)
  * GET [/saleaction/ajaxgetsaledynamicappquery](/Revadike/InternalSteamWebAPI/wiki/Get-Sale-Dynamic-App-Query)
  * GET [/search/results](/Revadike/InternalSteamWebAPI/wiki/Get-Search-Results)
  * GET [/search/suggest](/Revadike/InternalSteamWebAPI/wiki/Get-Search-Suggestions)
