@@ -98,7 +98,8 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /forum/:owner/General/gettopicdestinations
  * GET /forum/:owner/General/render/:gidfeature
  * GET [/gid/:groupid/ajaxgetpartnereventpermissions](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event-Permissions) ([*](#documentation))
- * GET [/gid/:groupid/ajaxgetvanityandclanid](/Revadike/InternalSteamWebAPI/wiki/Get-vanity-and-clanid)
+ * GET [/gid/:groupid/ajaxgetvanityandclanid](/Revadike/InternalSteamWebAPI/wiki/Get-Vanity-And-Clanid)
+ * GET [/inventory/:steamid/:appid/:contextid](/Revadike/InternalSteamWebAPI/wiki/Get-Inventory)
  * GET [/library/appcommunityfeed/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Community-Feed)
  * GET [/market/itemordersactivity](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Item-Orders-Activity)
  * GET [/market/itemordershistogram](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Item-Orders-Histogram)
