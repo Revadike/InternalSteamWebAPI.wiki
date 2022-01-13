@@ -18,6 +18,7 @@
 > | `id` | number | No | The Steam account number (["W"-part in SteamID3](https://developer.valvesoftware.com/wiki/SteamID#Steam_ID_as_a_Steam_Community_ID)) |
 > | `cc` | string | No | The country code of the region (e.g. `US`) |
 > | `v` | number | No | Version, used for cache-control (any other key name would suffice too) |
+> | `l` | string | No | Language
 > | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in response |
 
 ## Response
