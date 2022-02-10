@@ -137,6 +137,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * POST [/account/ajaxregisterkey](/Revadike/InternalSteamWebAPI/wiki/Register-Key) ([*](#documentation))
  * POST [/account/removelicense](/Revadike/InternalSteamWebAPI/wiki/Remove-Free-Package) ([*](#documentation))
  * POST /account/setcountry
+ * POST /actions/AddFriendAjax
  * POST /actions/BlockUserAjax
  * POST /api/addtocart ([*](#documentation))
  * POST /api/addtowishlist ([*](#documentation))
