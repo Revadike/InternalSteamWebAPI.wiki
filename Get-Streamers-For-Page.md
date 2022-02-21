@@ -16,10 +16,12 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `appid` | string | `TODO` | `TODO` |
-> | `test` | string | `TODO` | `TODO` |
+> | `promotionName` | string | `TODO` | `TODO` |
+> | `clanid` | number | `TODO` | `TODO` |
+> | `eventid` | number | `TODO` | `TODO` |
+> | `test` | boolean | `TODO` | `TODO` |
 > | `cc` | string | `TODO` | `TODO` |
 > | `l` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
