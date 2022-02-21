@@ -15,15 +15,16 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `minTime` | string | `TODO` | `TODO` |
-> | `maxTime` | string | `TODO` | `TODO` |
-> | `ascending` | string | `TODO` | `TODO` |
-> | `maxResults` | string | `TODO` | `TODO` |
-> | `populateEvents` | string | `TODO` | `TODO` |
+> | `minTime` | number | `TODO` | `TODO` |
+> | `maxTime` | number | `TODO` | `TODO` |
+> | `ascending` | boolean | `TODO` | `TODO` |
+> | `maxResults` | number | `TODO` | `TODO` |
+> | `populateEvents` | number | `TODO` | `TODO` |
 > | `appTypes` | string | `TODO` | `TODO` |
 > | `eventTypes` | string | `TODO` | `TODO` |
 > | `collectionID` | string | `TODO` | `TODO` |
-
+> | `saleID` | number | `TODO` | `TODO` |
+<!-- either collection id or sale id is required -->
 
 ## Response
 > ### 200 OK
