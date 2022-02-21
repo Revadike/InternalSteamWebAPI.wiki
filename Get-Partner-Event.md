@@ -17,6 +17,7 @@
 > |:---|:---|:---|:---|
 > | `clan_accountid` | string | `TODO` | `TODO` |
 > | `announcement_gid` | string | `TODO` | `TODO` |
+> | `event_gid` | string | `TODO` | `TODO` |
 > | `lang_list` | string | `TODO` | `TODO` |
 > | `last_modified_time` | string | `TODO` | `TODO` |
 > | `origin` | string | `TODO` | `TODO` |
