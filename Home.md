@@ -136,10 +136,10 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/workshop/ajaxfindworkshops](/Revadike/InternalSteamWebAPI/wiki/Find-Workshops)
  * POST [/account/ajaxregisterkey](/Revadike/InternalSteamWebAPI/wiki/Register-Key) ([*](#documentation))
  * POST [/account/removelicense](/Revadike/InternalSteamWebAPI/wiki/Remove-Free-Package) ([*](#documentation))
- * POST /account/setcountry
- * POST /actions/AddFriendAjax
- * POST /actions/ajaxmarkpartnerevents
- * POST /actions/BlockUserAjax
+ * POST /account/setcountry ([*](#documentation))
+ * POST /actions/AddFriendAjax ([*](#documentation))
+ * POST /actions/ajaxmarkpartnerevents ([*](#documentation))
+ * POST /actions/BlockUserAjax ([*](#documentation))
  * POST /api/addtocart ([*](#documentation))
  * POST /api/addtowishlist ([*](#documentation))
  * POST /api/removefromwishlist ([*](#documentation))
@@ -148,6 +148,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * POST /friends/recommendgame ([*](#documentation))
  * POST [/checkout/addfreebundle/:bundleid](/Revadike/InternalSteamWebAPI/wiki/Request-Free-Bundle) ([*](#documentation))
  * POST [/checkout/addfreelicense/:packageid](/Revadike/InternalSteamWebAPI/wiki/Request-Free-Package) ([*](#documentation))
+ * POST /tagdata/tagapp ([*](#documentation))
  * POST [/wizard/AjaxDoPackageRemove](/Revadike/InternalSteamWebAPI/wiki/Remove-Package) ([*](#documentation))
  * POST [/wizard/AjaxDoPackageRestore](/Revadike/InternalSteamWebAPI/wiki/Restore-Package) ([*](#documentation))
  * `TODO` /api/addwalletcredittocart
