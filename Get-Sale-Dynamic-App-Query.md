@@ -15,16 +15,18 @@
 > |:---|:---|:---|:---|
 > | `cc` | string | `TODO` | `TODO` |
 > | `l` | string | `TODO` | `TODO` |
-> | `clanAccountID` | string | `TODO` | `TODO` |
-> | `clanAnnouncementGID` | string | `TODO` | `TODO` |
+> | `clanAccountID` | number | `TODO` | `TODO` |
+> | `clanAnnouncementGID` | number | `TODO` | `TODO` |
 > | `flavor` | string | `TODO` | `TODO` |
 > | `strFacetFilter` | string | `TODO` | `TODO` |
-> | `start` | string | `TODO` | `TODO` |
-> | `count` | string | `TODO` | `TODO` |
-> | `return_capsules` | string | `TODO` | `TODO` |
+> | `start` | number | `TODO` | `TODO` |
+> | `count` | number | `TODO` | `TODO` |
+> | `tabuniqueid` | number | `TODO` | `TODO` |
+> | `return_capsules` | boolean | `TODO` | `TODO` |
 > | `origin` | string | `TODO` | `TODO` |
-> | `bForceUseSaleTag` | string | `TODO` | `TODO` |
+> | `bForceUseSaleTag` | boolean | `TODO` | `TODO` |
 > | `strContentHub` | string | `TODO` | `TODO` |
+> | `bRequestFacetCounts` | boolean | `TODO` | `TODO` |
 > | `bContentHubDiscountedOnly` | string | `TODO` | `TODO` |
 
 ## Response
