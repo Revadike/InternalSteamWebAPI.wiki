@@ -1,4 +1,4 @@
-# GET /tagdata/populartags/language
+# GET /tagdata/populartags/:language
 ## Rate limits
 > *No known rate limit*
 ## Request
