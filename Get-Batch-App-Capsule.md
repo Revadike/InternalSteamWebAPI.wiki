@@ -1,8 +1,6 @@
 # GET /broadcast/ajaxgetbatchappcapsuleinfo
-
 ## Rate limits
 > *No known rate limit*
-
 ## Request
 > **Authenticated**: `TODO`
 > 
@@ -19,7 +17,6 @@
 > | `cc` | string | `TODO` | `TODO` |
 > | `l` | string | `TODO` | `TODO` |
 > | `origin` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
@@ -38,6 +35,7 @@
 > | `apps[].price_in_cents` | number | `TODO` |
 > | `apps[].price` | string | `TODO` |
 > | `apps[].is_free` | boolean | `TODO` |
+> | `apps[].free_weekend_label` | string | `TODO` |
 > | `apps[].library_asset` | string | `TODO` |
 > | `apps[].discount_percent` | number | `TODO` |
 > | `apps[].rt_release_date` | number | `TODO` |
@@ -57,38 +55,6 @@
 > | `apps[].available_mac` | boolean | `TODO` |
 > | `apps[].available_linux` | boolean | `TODO` |
 > | `apps[].screenshot_list[]` | array | `TODO` |
-> | `apps[].screenshot_list[].0` | string | `TODO` |
-> | `apps[].screenshot_list[].1` | string | `TODO` |
-> | `apps[].screenshot_list[].2` | string | `TODO` |
-> | `apps[].screenshot_list[].3` | string | `TODO` |
-> | `apps[].screenshot_list[].4` | string | `TODO` |
-> | `apps[].screenshot_list[].5` | string | `TODO` |
-> | `apps[].screenshot_list[].6` | string | `TODO` |
-> | `apps[].screenshot_list[].7` | string | `TODO` |
-> | `apps[].screenshot_list[].8` | string | `TODO` |
-> | `apps[].screenshot_list[].9` | string | `TODO` |
-> | `apps[].screenshot_list[].10` | string | `TODO` |
-> | `apps[].screenshot_list[].11` | string | `TODO` |
-> | `apps[].screenshot_list[].12` | string | `TODO` |
-> | `apps[].screenshot_list[].13` | string | `TODO` |
-> | `apps[].screenshot_list[].14` | string | `TODO` |
-> | `apps[].screenshot_list[].15` | string | `TODO` |
-> | `apps[].screenshot_list[].16` | string | `TODO` |
-> | `apps[].screenshot_list[].17` | string | `TODO` |
-> | `apps[].screenshot_list[].18` | string | `TODO` |
-> | `apps[].screenshot_list[].19` | string | `TODO` |
-> | `apps[].screenshot_list[].20` | string | `TODO` |
-> | `apps[].screenshot_list[].21` | string | `TODO` |
-> | `apps[].screenshot_list[].22` | string | `TODO` |
-> | `apps[].screenshot_list[].23` | string | `TODO` |
-> | `apps[].screenshot_list[].24` | string | `TODO` |
-> | `apps[].screenshot_list[].25` | string | `TODO` |
-> | `apps[].screenshot_list[].26` | string | `TODO` |
-> | `apps[].screenshot_list[].27` | string | `TODO` |
-> | `apps[].screenshot_list[].28` | string | `TODO` |
-> | `apps[].screenshot_list[].29` | string | `TODO` |
-> | `apps[].screenshot_list[].30` | string | `TODO` |
-> | `apps[].screenshot_list[].31` | string | `TODO` |
 > | `apps[].microtrailer` | string | `TODO` |
 > | `apps[].microtrailer_mp4` | string | `TODO` |
 > | `apps[].button_action` | string | `TODO` |
@@ -104,42 +70,43 @@
 > | `apps[].support_vrhmd_only` | boolean | `TODO` |
 > | `apps[].creator_clan_ids[]` | array | `TODO` |
 > | `apps[].localized_langs[]` | array | `TODO` |
+> | `apps[].deck_compatibility_category` | number | `TODO` |
 > | `success` | number | `TODO` |
-
 
 ## Example
 ```
-GET https://store.steampowered.com/broadcast/ajaxgetbatchappcapsuleinfo?appids=2800,2810,2820,283160,2870,363360,375910,401760,430210,609150,647590&cc=NL&l=english&origin=https:%2F%2Fstore.steampowered.com
+GET https://store.steampowered.com/broadcast/ajaxgetbatchappcapsuleinfo?appids=1012790,1056640,1092430,1097420,1147660,1151680,1178830,1180380,1194830,1252600,1254120,1352080,1370130,1374200,1377580,967050&cc=NL&l=english&origin=https:%2F%2Fstore.steampowered.com
 ```
 ```json
 {
     "apps": [
         {
-            "appid": 2800,
+            "appid": 1012790,
             "type": "game",
-            "title": "X2: The Threat",
-            "capsule": "2800/header.jpg?t=1598361540",
-            "main_capsule": "2800/capsule_616x353.jpg?t=1598361540",
-            "tiny_capsule": "2800/capsule_sm_120.jpg?t=1598361540",
-            "subid": 100,
-            "orig_price_in_cents": 499,
-            "orig_price": "4,99€",
-            "price_in_cents": 249,
-            "price": "2,49€",
+            "title": "Into the Radius VR",
+            "capsule": "1012790/header.jpg?t=1637492521",
+            "main_capsule": "1012790/capsule_616x353.jpg?t=1637492521",
+            "tiny_capsule": "1012790/capsule_sm_120.jpg?t=1637492521",
+            "subid": 335526,
+            "orig_price_in_cents": 2799,
+            "orig_price": "",
+            "price_in_cents": 2799,
+            "price": "27,99€",
             "is_free": false,
-            "library_asset": "2800/library_600x900.jpg?t=1598361540",
-            "discount_percent": 50,
-            "rt_release_date": 1153465200,
-            "release": "21 Jul, 2006",
+            "free_weekend_label": "",
+            "library_asset": "1012790/library_600x900.jpg?t=1637492521",
+            "discount_percent": 0,
+            "rt_release_date": 1595254091,
+            "release": "20 Jul, 2020",
             "reviews_filtered": {
-                "num_reviews": 288,
-                "num_positive": 238,
+                "num_reviews": 3064,
+                "num_positive": 2800,
                 "score": 8,
                 "label": "Very Positive"
             },
             "reviews_unfiltered": {
-                "num_reviews": 288,
-                "num_positive": 238,
+                "num_reviews": 3064,
+                "num_positive": 2800,
                 "score": 8,
                 "label": "Very Positive"
             },
@@ -148,473 +115,257 @@ GET https://store.steampowered.com/broadcast/ajaxgetbatchappcapsuleinfo?appids=2
             "available_mac": false,
             "available_linux": false,
             "screenshot_list": [
-                "2800/0000000397.jpg?t=1598361540",
-                "2800/0000000398.jpg?t=1598361540",
-                "2800/0000000399.jpg?t=1598361540",
-                "2800/0000000400.jpg?t=1598361540"
+                "1012790/ss_9eef75777727bb58f8a345038551e0ff84142a05.jpg?t=1637492521",
+                "1012790/ss_3ffb8f2821d5bbda60d645359120288d3372d3c4.jpg?t=1637492521",
+                "1012790/ss_4524a9ee4c2c1b3fb1918099193e299a7a8c32b8.jpg?t=1637492521",
+                "1012790/ss_f732b44bf719007914c142a2ad62de0901a34c71.jpg?t=1637492521"
             ],
-            "microtrailer": "5968/microtrailer.webm?t=1447353615",
-            "microtrailer_mp4": "5968/microtrailer.mp4?t=1447353615",
+            "microtrailer": "256859052/microtrailer.webm?t=1636053166",
+            "microtrailer_mp4": "256859052/microtrailer.mp4?t=1636053166",
             "button_action": "Add to Cart",
             "tags": [
-                {
-                    "name": "Space",
-                    "tagid": 1755
-                },
-                {
-                    "name": "Strategy",
-                    "tagid": 9
-                },
-                {
-                    "name": "Simulation",
-                    "tagid": 599
-                },
-                {
-                    "name": "Sci-fi",
-                    "tagid": 3942
-                },
-                {
-                    "name": "Singleplayer",
-                    "tagid": 4182
-                },
-                {
-                    "name": "Open World",
-                    "tagid": 1695
-                },
-                {
-                    "name": "Economy",
-                    "tagid": 4695
-                },
-                {
-                    "name": "Space Sim",
-                    "tagid": 16598
-                },
-                {
-                    "name": "Sandbox",
-                    "tagid": 3810
-                },
-                {
-                    "name": "Trading",
-                    "tagid": 4202
-                }
-            ],
-            "app_to_run": 2800,
-            "coming_soon": false,
-            "early_access": false,
-            "no_main_cap": false,
-            "required_age": 0,
-            "support_vrhmd": false,
-            "support_vrhmd_only": false,
-            "creator_clan_ids": [
-                32942949
-            ],
-            "localized_langs": [
-                0,
-                1,
-                2,
-                3,
-                5,
-                8,
-                12,
-                19
-            ]
-        },
-        {
-            "appid": 2810,
-            "type": "game",
-            "title": "X3: Reunion",
-            "capsule": "2810/header.jpg?t=1598361614",
-            "main_capsule": "2810/capsule_616x353.jpg?t=1598361614",
-            "tiny_capsule": "2810/capsule_sm_120.jpg?t=1598361614",
-            "subid": 101,
-            "orig_price_in_cents": 999,
-            "orig_price": "9,99€",
-            "price_in_cents": 499,
-            "price": "4,99€",
-            "is_free": false,
-            "library_asset": "2810/library_600x900.jpg?t=1598361614",
-            "discount_percent": 50,
-            "rt_release_date": 1153465200,
-            "release": "21 Jul, 2006",
-            "reviews_filtered": {
-                "num_reviews": 403,
-                "num_positive": 294,
-                "score": 6,
-                "label": "Mostly Positive"
-            },
-            "reviews_unfiltered": {
-                "num_reviews": 403,
-                "num_positive": 294,
-                "score": 6,
-                "label": "Mostly Positive"
-            },
-            "content_descriptors": [],
-            "available_windows": true,
-            "available_mac": true,
-            "available_linux": true,
-            "screenshot_list": [
-                "2810/0000000402.jpg?t=1598361614",
-                "2810/0000000403.jpg?t=1598361614",
-                "2810/0000000404.jpg?t=1598361614",
-                "2810/0000000405.jpg?t=1598361614"
-            ],
-            "microtrailer": "5968/microtrailer.webm?t=1447353615",
-            "microtrailer_mp4": "5968/microtrailer.mp4?t=1447353615",
-            "button_action": "Add to Cart",
-            "tags": [
-                {
-                    "name": "Space",
-                    "tagid": 1755
-                },
-                {
-                    "name": "Simulation",
-                    "tagid": 599
-                },
-                {
-                    "name": "Strategy",
-                    "tagid": 9
-                },
-                {
-                    "name": "Space Sim",
-                    "tagid": 16598
-                },
-                {
-                    "name": "Sci-fi",
-                    "tagid": 3942
-                },
-                {
-                    "name": "Sandbox",
-                    "tagid": 3810
-                },
-                {
-                    "name": "Economy",
-                    "tagid": 4695
-                },
-                {
-                    "name": "Singleplayer",
-                    "tagid": 4182
-                },
-                {
-                    "name": "Open World",
-                    "tagid": 1695
-                },
-                {
-                    "name": "Flight",
-                    "tagid": 15045
-                }
-            ],
-            "app_to_run": 2810,
-            "coming_soon": false,
-            "early_access": false,
-            "no_main_cap": false,
-            "required_age": 0,
-            "support_vrhmd": false,
-            "support_vrhmd_only": false,
-            "creator_clan_ids": [
-                32942949
-            ],
-            "localized_langs": [
-                0,
-                1,
-                2,
-                3,
-                5,
-                6,
-                7,
-                8,
-                12,
-                19
-            ]
-        },
-        {
-            "appid": 2820,
-            "type": "game",
-            "title": "X3: Terran Conflict",
-            "capsule": "2820/header.jpg?t=1617705027",
-            "main_capsule": "2820/capsule_616x353.jpg?t=1617705027",
-            "tiny_capsule": "2820/capsule_sm_120.jpg?t=1617705027",
-            "subid": 1040,
-            "orig_price_in_cents": 1599,
-            "orig_price": "15,99€",
-            "price_in_cents": 799,
-            "price": "7,99€",
-            "is_free": false,
-            "library_asset": "2820/library_600x900.jpg?t=1617705027",
-            "discount_percent": 50,
-            "rt_release_date": 1224140400,
-            "release": "16 Oct, 2008",
-            "reviews_filtered": {
-                "num_reviews": 1709,
-                "num_positive": 1456,
-                "score": 8,
-                "label": "Very Positive"
-            },
-            "reviews_unfiltered": {
-                "num_reviews": 1709,
-                "num_positive": 1456,
-                "score": 8,
-                "label": "Very Positive"
-            },
-            "content_descriptors": [],
-            "available_windows": true,
-            "available_mac": true,
-            "available_linux": true,
-            "screenshot_list": [
-                "2820/0000005344.jpg?t=1617705027",
-                "2820/0000005345.jpg?t=1617705027",
-                "2820/0000005346.jpg?t=1617705027",
-                "2820/0000005347.jpg?t=1617705027"
-            ],
-            "microtrailer": "https://cdn.cloudflare.steamstatic.com/steam/apps/5785/microtrailer.webm?t=1447353269",
-            "microtrailer_mp4": "https://cdn.cloudflare.steamstatic.com/steam/apps/5785/microtrailer.mp4?t=1447353269",
-            "button_action": "Add to Cart",
-            "tags": [
-                {
-                    "name": "Space",
-                    "tagid": 1755
-                },
-                {
-                    "name": "Simulation",
-                    "tagid": 599
-                },
-                {
-                    "name": "Sandbox",
-                    "tagid": 3810
-                },
-                {
-                    "name": "Sci-fi",
-                    "tagid": 3942
-                },
-                {
-                    "name": "Strategy",
-                    "tagid": 9
-                },
-                {
-                    "name": "Space Sim",
-                    "tagid": 16598
-                },
-                {
-                    "name": "Open World",
-                    "tagid": 1695
-                },
-                {
-                    "name": "Trading",
-                    "tagid": 4202
-                },
-                {
-                    "name": "Singleplayer",
-                    "tagid": 4182
-                },
-                {
-                    "name": "Economy",
-                    "tagid": 4695
-                }
-            ],
-            "app_to_run": 2820,
-            "coming_soon": false,
-            "early_access": false,
-            "no_main_cap": false,
-            "required_age": 0,
-            "support_vrhmd": false,
-            "support_vrhmd_only": false,
-            "creator_clan_ids": [
-                32942949
-            ],
-            "localized_langs": [
-                0,
-                1,
-                2,
-                3,
-                5,
-                6,
-                7,
-                8,
-                10,
-                12,
-                19
-            ]
-        },
-        {
-            "appid": 283160,
-            "type": "game",
-            "title": "House of the Dying Sun",
-            "capsule": "283160/header.jpg?t=1577079246",
-            "main_capsule": "283160/capsule_616x353.jpg?t=1577079246",
-            "tiny_capsule": "283160/capsule_sm_120.jpg?t=1577079246",
-            "subid": 38986,
-            "orig_price_in_cents": 1999,
-            "orig_price": "19,99€",
-            "price_in_cents": 679,
-            "price": "6,79€",
-            "is_free": false,
-            "library_asset": "283160/library_600x900.jpg?t=1577079246",
-            "discount_percent": 66,
-            "rt_release_date": 1478026452,
-            "release": "1 Nov, 2016",
-            "reviews_filtered": {
-                "num_reviews": 1370,
-                "num_positive": 1238,
-                "score": 8,
-                "label": "Very Positive"
-            },
-            "reviews_unfiltered": {
-                "num_reviews": 1370,
-                "num_positive": 1238,
-                "score": 8,
-                "label": "Very Positive"
-            },
-            "content_descriptors": [],
-            "available_windows": true,
-            "available_mac": false,
-            "available_linux": false,
-            "screenshot_list": [
-                "283160/ss_9b37494a4e196b257bdcff87b9a8e6d7b951c8b6.jpg?t=1577079246",
-                "283160/ss_a53d67aecc9f6437ed6bd982721b0e0445f224f9.jpg?t=1577079246",
-                "283160/ss_c91a31528db74b6ec18177aaf2b8c3bde37587a6.jpg?t=1577079246",
-                "283160/ss_9a26ef270ce4f29c3ad3ffacffff893e84a4072d.jpg?t=1577079246"
-            ],
-            "microtrailer": "https://cdn.cloudflare.steamstatic.com/steam/apps/256664552/microtrailer.webm?t=1464274870",
-            "microtrailer_mp4": "https://cdn.cloudflare.steamstatic.com/steam/apps/256664552/microtrailer.mp4?t=1464274870",
-            "button_action": "Add to Cart",
-            "tags": [
-                {
-                    "name": "Action",
-                    "tagid": 19
-                },
-                {
-                    "name": "Simulation",
-                    "tagid": 599
-                },
-                {
-                    "name": "Indie",
-                    "tagid": 492
-                },
-                {
-                    "name": "Space",
-                    "tagid": 1755
-                },
-                {
-                    "name": "Space Sim",
-                    "tagid": 16598
-                },
                 {
                     "name": "VR",
                     "tagid": 21978
                 },
                 {
-                    "name": "Sci-fi",
-                    "tagid": 3942
+                    "name": "Survival",
+                    "tagid": 1662
+                },
+                {
+                    "name": "Atmospheric",
+                    "tagid": 4166
+                },
+                {
+                    "name": "Singleplayer",
+                    "tagid": 4182
+                },
+                {
+                    "name": "Open World",
+                    "tagid": 1695
                 },
                 {
                     "name": "Shooter",
                     "tagid": 1774
                 },
                 {
-                    "name": "Singleplayer",
-                    "tagid": 4182
+                    "name": "Horror",
+                    "tagid": 1667
                 },
                 {
-                    "name": "Flight",
-                    "tagid": 15045
+                    "name": "Post-apocalyptic",
+                    "tagid": 3835
+                },
+                {
+                    "name": "Indie",
+                    "tagid": 492
+                },
+                {
+                    "name": "Realistic",
+                    "tagid": 4175
                 }
             ],
-            "app_to_run": 283160,
+            "app_to_run": 1012790,
             "coming_soon": false,
             "early_access": false,
             "no_main_cap": false,
             "required_age": 0,
             "support_vrhmd": true,
-            "support_vrhmd_only": false,
+            "support_vrhmd_only": true,
             "creator_clan_ids": [],
             "localized_langs": [
                 0
-            ]
+            ],
+            "deck_compatibility_category": 1
         },
         {
-            "appid": 2870,
+            "appid": 1092430,
             "type": "game",
-            "title": "X Rebirth",
-            "capsule": "2870/header.jpg?t=1611605118",
-            "main_capsule": "2870/capsule_616x353.jpg?t=1611605118",
-            "tiny_capsule": "2870/capsule_sm_120.jpg?t=1611605118",
-            "subid": 30310,
-            "orig_price_in_cents": 2999,
-            "orig_price": "29,99€",
-            "price_in_cents": 1499,
-            "price": "14,99€",
+            "title": "Budget Cuts 2: Mission Insolvency",
+            "capsule": "1092430/header.jpg?t=1642144613",
+            "main_capsule": "1092430/capsule_616x353.jpg?t=1642144613",
+            "tiny_capsule": "1092430/capsule_sm_120.jpg?t=1642144613",
+            "subid": 367970,
+            "orig_price_in_cents": 2499,
+            "orig_price": "",
+            "price_in_cents": 2499,
+            "price": "24,99€",
             "is_free": false,
-            "library_asset": "2870/library_600x900.jpg?t=1611605118",
-            "discount_percent": 50,
-            "rt_release_date": 1384516740,
-            "release": "15 Nov, 2013",
+            "free_weekend_label": "",
+            "library_asset": "1092430/library_600x900.jpg?t=1642144613",
+            "discount_percent": 0,
+            "rt_release_date": 1576170000,
+            "release": "12 Dec, 2019",
             "reviews_filtered": {
-                "num_reviews": 5023,
-                "num_positive": 2056,
-                "score": 5,
-                "label": "Mixed"
+                "num_reviews": 313,
+                "num_positive": 259,
+                "score": 8,
+                "label": "Very Positive"
             },
             "reviews_unfiltered": {
-                "num_reviews": 5023,
-                "num_positive": 2056,
-                "score": 5,
-                "label": "Mixed"
+                "num_reviews": 313,
+                "num_positive": 259,
+                "score": 8,
+                "label": "Very Positive"
             },
             "content_descriptors": [],
             "available_windows": true,
-            "available_mac": true,
-            "available_linux": true,
+            "available_mac": false,
+            "available_linux": false,
             "screenshot_list": [
-                "2870/ss_14acb03326709f51a0303a1be7ee73713e74b292.jpg?t=1611605118",
-                "2870/ss_362d9cd877666525627d99e0141e2fdc5a40fed4.jpg?t=1611605118",
-                "2870/ss_fcb31a49d3f80918b25ee8c587d190220b9bf0c2.jpg?t=1611605118",
-                "2870/ss_4ad3baeb96d144ec35af90b246c5cbe410c6a77c.jpg?t=1611605118"
+                "1092430/ss_39cb1f16fc45081cae6f3febbc7986e4ae2225e6.jpg?t=1642144613",
+                "1092430/ss_917ad2e7095fd00421bc9ad7ce14a5710484324a.jpg?t=1642144613",
+                "1092430/ss_226e4e870db0e7e5e856522cd3ca22ea1a66a4fd.jpg?t=1642144613",
+                "1092430/ss_fa4550e91334b05defd71d2a1d57237cf780319e.jpg?t=1642144613"
             ],
-            "microtrailer": "256676399/microtrailer.webm?t=1481819088",
-            "microtrailer_mp4": "256676399/microtrailer.mp4?t=1481819088",
+            "microtrailer": "256768188/microtrailer.webm?t=1574947367",
+            "microtrailer_mp4": "256768188/microtrailer.mp4?t=1574947367",
             "button_action": "Add to Cart",
             "tags": [
                 {
-                    "name": "Simulation",
-                    "tagid": 599
-                },
-                {
-                    "name": "Space",
-                    "tagid": 1755
-                },
-                {
-                    "name": "Sci-fi",
-                    "tagid": 3942
+                    "name": "Adventure",
+                    "tagid": 21
                 },
                 {
                     "name": "Action",
                     "tagid": 19
                 },
                 {
-                    "name": "Space Sim",
-                    "tagid": 16598
+                    "name": "Indie",
+                    "tagid": 492
                 },
                 {
-                    "name": "Sandbox",
-                    "tagid": 3810
+                    "name": "VR",
+                    "tagid": 21978
+                },
+                {
+                    "name": "Stealth",
+                    "tagid": 1687
                 },
                 {
                     "name": "Singleplayer",
                     "tagid": 4182
                 },
                 {
-                    "name": "Open World",
-                    "tagid": 1695
+                    "name": "Robots",
+                    "tagid": 5752
                 },
                 {
-                    "name": "Economy",
-                    "tagid": 4695
+                    "name": "Horror",
+                    "tagid": 1667
                 },
                 {
-                    "name": "Trading",
-                    "tagid": 4202
+                    "name": "First-Person",
+                    "tagid": 3839
+                },
+                {
+                    "name": "Puzzle",
+                    "tagid": 1664
                 }
             ],
-            "app_to_run": 2870,
+            "app_to_run": 1092430,
+            "coming_soon": false,
+            "early_access": false,
+            "no_main_cap": false,
+            "required_age": 0,
+            "support_vrhmd": true,
+            "support_vrhmd_only": true,
+            "creator_clan_ids": [
+                37700539
+            ],
+            "localized_langs": [
+                0,
+                1,
+                2,
+                3,
+                5,
+                8,
+                10
+            ],
+            "deck_compatibility_category": 1
+        },
+        {
+            "appid": 1097420,
+            "type": "game",
+            "title": "No-brainer Heroes 挂机吧！勇者",
+            "capsule": "1097420/header.jpg?t=1605081602",
+            "main_capsule": "1097420/capsule_616x353.jpg?t=1605081602",
+            "tiny_capsule": "1097420/capsule_sm_120.jpg?t=1605081602",
+            "subid": 370051,
+            "orig_price_in_cents": 819,
+            "orig_price": "",
+            "price_in_cents": 819,
+            "price": "8,19€",
+            "is_free": false,
+            "free_weekend_label": "",
+            "library_asset": "1097420/library_600x900.jpg?t=1605081602",
+            "discount_percent": 0,
+            "rt_release_date": 1575029916,
+            "release": "29 Nov, 2019",
+            "reviews_filtered": {
+                "num_reviews": 1265,
+                "num_positive": 999,
+                "score": 6,
+                "label": "Mostly Positive"
+            },
+            "reviews_unfiltered": {
+                "num_reviews": 1265,
+                "num_positive": 999,
+                "score": 6,
+                "label": "Mostly Positive"
+            },
+            "content_descriptors": [],
+            "available_windows": true,
+            "available_mac": true,
+            "available_linux": false,
+            "screenshot_list": [
+                "1097420/ss_e32a0aa3318bbaa10fa35b12738883a828d2e600.jpg?t=1605081602",
+                "1097420/ss_2335b5d0b72ef7bc077d9dfa327e771ae9570b9d.jpg?t=1605081602",
+                "1097420/ss_f7b2d0f7be881da27e7ccd8153424988410719ae.jpg?t=1605081602",
+                "1097420/ss_fc199e4dc2aeb987647d874d7d9801e9788f8ea3.jpg?t=1605081602"
+            ],
+            "microtrailer": "https://cdn.akamai.steamstatic.com/steam/apps/256753579/microtrailer.webm?t=1563850029",
+            "microtrailer_mp4": "https://cdn.akamai.steamstatic.com/steam/apps/256753579/microtrailer.mp4?t=1563850029",
+            "button_action": "Add to Cart",
+            "tags": [
+                {
+                    "name": "Casual",
+                    "tagid": 597
+                },
+                {
+                    "name": "Adventure",
+                    "tagid": 21
+                },
+                {
+                    "name": "RPG",
+                    "tagid": 122
+                },
+                {
+                    "name": "Indie",
+                    "tagid": 492
+                },
+                {
+                    "name": "Strategy",
+                    "tagid": 9
+                },
+                {
+                    "name": "Simulation",
+                    "tagid": 599
+                },
+                {
+                    "name": "Pixel Graphics",
+                    "tagid": 3964
+                },
+                {
+                    "name": "Idler",
+                    "tagid": 615955
+                },
+                {
+                    "name": "Clicker",
+                    "tagid": 379975
+                }
+            ],
+            "app_to_run": 1097420,
             "coming_soon": false,
             "early_access": false,
             "no_main_cap": false,
@@ -622,81 +373,90 @@ GET https://store.steampowered.com/broadcast/ajaxgetbatchappcapsuleinfo?appids=2
             "support_vrhmd": false,
             "support_vrhmd_only": false,
             "creator_clan_ids": [
-                32942949
+                36382426
             ],
             "localized_langs": [
                 0,
-                1,
-                2,
-                3,
-                4,
                 6,
                 7,
-                8
-            ]
+                10
+            ],
+            "deck_compatibility_category": 1
         },
         {
-            "appid": 363360,
+            "appid": 1147660,
             "type": "game",
-            "title": "Interstellar Rift",
-            "capsule": "363360/header.jpg?t=1608771955",
-            "main_capsule": "363360/capsule_616x353.jpg?t=1608771955",
-            "tiny_capsule": "363360/capsule_sm_120.jpg?t=1608771955",
-            "subid": 65298,
-            "orig_price_in_cents": 1799,
-            "orig_price": "17,99€",
-            "price_in_cents": 1079,
-            "price": "10,79€",
-            "is_free": false,
-            "library_asset": "363360/library_600x900.jpg?t=1608771955",
-            "discount_percent": 40,
-            "rt_release_date": 1600963200,
-            "release": "24 Sep, 2020",
+            "title": "ArcheAge: Unchained",
+            "capsule": "1147660/header.jpg?t=1638560845",
+            "main_capsule": "1147660/capsule_616x353.jpg?t=1638560845",
+            "tiny_capsule": "1147660/capsule_sm_120.jpg?t=1638560845",
+            "subid": "",
+            "orig_price_in_cents": null,
+            "orig_price": null,
+            "price_in_cents": null,
+            "price": "",
+            "is_free": true,
+            "free_weekend_label": "",
+            "library_asset": "1147660/library_600x900.jpg?t=1638560845",
+            "discount_percent": "",
+            "rt_release_date": 1571335200,
+            "release": "17 Oct, 2019",
             "reviews_filtered": {
-                "num_reviews": 1137,
-                "num_positive": 811,
-                "score": 6,
-                "label": "Mostly Positive"
+                "num_reviews": 3434,
+                "num_positive": 2034,
+                "score": 5,
+                "label": "Mixed"
             },
             "reviews_unfiltered": {
-                "num_reviews": 1137,
-                "num_positive": 811,
-                "score": 6,
-                "label": "Mostly Positive"
+                "num_reviews": 3434,
+                "num_positive": 2034,
+                "score": 5,
+                "label": "Mixed"
             },
-            "content_descriptors": [],
+            "content_descriptors": [
+                1,
+                2,
+                5
+            ],
             "available_windows": true,
             "available_mac": false,
             "available_linux": false,
             "screenshot_list": [
-                "363360/ss_7c086f7ed1b87218b9132e71a08ea71368e259d5.jpg?t=1608771955",
-                "363360/ss_3be5d48d963e0b77dedb054486774acdc18b9c43.jpg?t=1608771955",
-                "363360/ss_33ac4b7b4d734e5f7b16f512d5595829e200d76e.jpg?t=1608771955",
-                "363360/ss_59a47b89909bc3445b42fcbfb70b73a6e234c65c.jpg?t=1608771955"
+                "1147660/ss_a3b7053b67902caafc44a3fcda730f49be9635ff.jpg?t=1638560845",
+                "1147660/ss_1450e27d81b814645ce0854a5c60870b6f781ec9.jpg?t=1638560845",
+                "1147660/ss_8e2126e8ead040463f27f26328a5a82175af97a9.jpg?t=1638560845"
             ],
-            "microtrailer": "256799073/microtrailer.webm?t=1598725776",
-            "microtrailer_mp4": "256799073/microtrailer.mp4?t=1598725776",
-            "button_action": "Add to Cart",
+            "microtrailer": "https://cdn.akamai.steamstatic.com/steam/apps/256862968/microtrailer.webm?t=1638390118",
+            "microtrailer_mp4": "https://cdn.akamai.steamstatic.com/steam/apps/256862968/microtrailer.mp4?t=1638390118",
+            "button_action": "Play for Free!",
             "tags": [
                 {
-                    "name": "Space Sim",
-                    "tagid": 16598
+                    "name": "Massively Multiplayer",
+                    "tagid": 128
                 },
                 {
-                    "name": "Open World",
-                    "tagid": 1695
+                    "name": "RPG",
+                    "tagid": 122
                 },
                 {
-                    "name": "Building",
-                    "tagid": 1643
+                    "name": "MMORPG",
+                    "tagid": 1754
                 },
                 {
-                    "name": "Exploration",
-                    "tagid": 3834
+                    "name": "Violent",
+                    "tagid": 4667
                 },
                 {
-                    "name": "Crafting",
-                    "tagid": 1702
+                    "name": "Sexual Content",
+                    "tagid": 12095
+                },
+                {
+                    "name": "Gore",
+                    "tagid": 4345
+                },
+                {
+                    "name": "Free to Play",
+                    "tagid": 113
                 },
                 {
                     "name": "Sandbox",
@@ -707,279 +467,54 @@ GET https://store.steampowered.com/broadcast/ajaxgetbatchappcapsuleinfo?appids=2
                     "tagid": 1775
                 },
                 {
-                    "name": "Mining",
-                    "tagid": 5981
-                },
-                {
-                    "name": "Survival",
-                    "tagid": 1662
-                },
-                {
-                    "name": "First-Person",
-                    "tagid": 3839
+                    "name": "Open World",
+                    "tagid": 1695
                 }
             ],
-            "app_to_run": 363360,
+            "app_to_run": 1147660,
             "coming_soon": false,
             "early_access": false,
             "no_main_cap": false,
             "required_age": 0,
             "support_vrhmd": false,
             "support_vrhmd_only": false,
-            "creator_clan_ids": [
-                1137099
-            ],
+            "creator_clan_ids": [],
             "localized_langs": [
                 0,
                 1,
-                2,
-                5,
-                6,
-                8,
-                10
-            ]
+                2
+            ],
+            "deck_compatibility_category": 1
         },
         {
-            "appid": 375910,
+            "appid": 1151680,
             "type": "game",
-            "title": "Anno 2205™",
-            "capsule": "375910/header.jpg?t=1617125892",
-            "main_capsule": "375910/capsule_616x353.jpg?t=1617125892",
-            "tiny_capsule": "375910/capsule_sm_120.jpg?t=1617125892",
-            "subid": 83771,
-            "orig_price_in_cents": 3999,
-            "orig_price": "39,99€",
-            "price_in_cents": 999,
-            "price": "9,99€",
+            "title": "Galactic Rangers VR",
+            "capsule": "1151680/header.jpg?t=1644579864",
+            "main_capsule": "1151680/capsule_616x353.jpg?t=1644579864",
+            "tiny_capsule": "1151680/capsule_sm_120.jpg?t=1644579864",
+            "subid": 392539,
+            "orig_price_in_cents": 1079,
+            "orig_price": "",
+            "price_in_cents": 1079,
+            "price": "10,79€",
             "is_free": false,
-            "library_asset": "375910/library_600x900.jpg?t=1617125892",
-            "discount_percent": 75,
-            "rt_release_date": 1446505200,
-            "release": "3 Nov, 2015",
+            "free_weekend_label": "",
+            "library_asset": "1151680/library_600x900.jpg?t=1644579864",
+            "discount_percent": 0,
+            "rt_release_date": 1572968400,
+            "release": "5 Nov, 2019",
             "reviews_filtered": {
-                "num_reviews": 4537,
-                "num_positive": 3153,
-                "score": 5,
-                "label": "Mixed"
+                "num_reviews": 27,
+                "num_positive": 25,
+                "score": 7,
+                "label": "Positive"
             },
             "reviews_unfiltered": {
-                "num_reviews": 4537,
-                "num_positive": 3153,
-                "score": 5,
-                "label": "Mixed"
-            },
-            "content_descriptors": [],
-            "available_windows": true,
-            "available_mac": false,
-            "available_linux": false,
-            "screenshot_list": [
-                "375910/ss_21fac098cd7fbc6f35e443ab46baebafe4857856.jpg?t=1617125892",
-                "375910/ss_b85d5da5e99e5eeecde7645831c61abcfca74f9a.jpg?t=1617125892",
-                "375910/ss_b17603c33eb4b160e7257b3616fb76acecd3c763.jpg?t=1617125892",
-                "375910/ss_d7e66b572dfcf8e68527dc9c92f8ece94871dc64.jpg?t=1617125892"
-            ],
-            "microtrailer": "",
-            "microtrailer_mp4": "",
-            "button_action": "Add to Cart",
-            "tags": [
-                {
-                    "name": "Strategy",
-                    "tagid": 9
-                },
-                {
-                    "name": "City Builder",
-                    "tagid": 4328
-                },
-                {
-                    "name": "Simulation",
-                    "tagid": 599
-                },
-                {
-                    "name": "Futuristic",
-                    "tagid": 4295
-                },
-                {
-                    "name": "Sci-fi",
-                    "tagid": 3942
-                },
-                {
-                    "name": "Economy",
-                    "tagid": 4695
-                },
-                {
-                    "name": "Singleplayer",
-                    "tagid": 4182
-                },
-                {
-                    "name": "Space",
-                    "tagid": 1755
-                },
-                {
-                    "name": "Management",
-                    "tagid": 12472
-                },
-                {
-                    "name": "Resource Management",
-                    "tagid": 8945
-                }
-            ],
-            "app_to_run": 375910,
-            "coming_soon": false,
-            "early_access": false,
-            "no_main_cap": false,
-            "required_age": 0,
-            "support_vrhmd": false,
-            "support_vrhmd_only": false,
-            "creator_clan_ids": [
-                33075774
-            ],
-            "localized_langs": [
-                0,
-                1,
-                2,
-                5,
-                8,
-                12
-            ]
-        },
-        {
-            "appid": 401760,
-            "type": "game",
-            "title": "Drone Swarm",
-            "capsule": "401760/header.jpg?t=1608643803",
-            "main_capsule": "401760/capsule_616x353.jpg?t=1608643803",
-            "tiny_capsule": "401760/capsule_sm_120.jpg?t=1608643803",
-            "subid": 78392,
-            "orig_price_in_cents": 1999,
-            "orig_price": "19,99€",
-            "price_in_cents": 1599,
-            "price": "15,99€",
-            "is_free": false,
-            "library_asset": "401760/library_600x900.jpg?t=1608643803",
-            "discount_percent": 20,
-            "rt_release_date": 1603180800,
-            "release": "20 Oct, 2020",
-            "reviews_filtered": {
-                "num_reviews": 140,
-                "num_positive": 92,
-                "score": 5,
-                "label": "Mixed"
-            },
-            "reviews_unfiltered": {
-                "num_reviews": 140,
-                "num_positive": 92,
-                "score": 5,
-                "label": "Mixed"
-            },
-            "content_descriptors": [],
-            "available_windows": true,
-            "available_mac": false,
-            "available_linux": false,
-            "screenshot_list": [
-                "401760/ss_3c0e5f1b8e15d025e41c764d7406779148ccbdb7.jpg?t=1608643803",
-                "401760/ss_07caac5e6187c93cd0e5d8ee48d3e12eee33a681.jpg?t=1608643803",
-                "401760/ss_324c6f0351addab40971e4c228fec245139d767d.jpg?t=1608643803",
-                "401760/ss_370ebe3ca4172e06ad1de71af2f7ec0027efe34d.jpg?t=1608643803"
-            ],
-            "microtrailer": "256798058/microtrailer.webm?t=1605286640",
-            "microtrailer_mp4": "256798058/microtrailer.mp4?t=1605286640",
-            "button_action": "Add to Cart",
-            "tags": [
-                {
-                    "name": "Sci-fi",
-                    "tagid": 3942
-                },
-                {
-                    "name": "Action",
-                    "tagid": 19
-                },
-                {
-                    "name": "Real Time Tactics",
-                    "tagid": 3813
-                },
-                {
-                    "name": "Combat",
-                    "tagid": 3993
-                },
-                {
-                    "name": "Physics",
-                    "tagid": 3968
-                },
-                {
-                    "name": "Indie",
-                    "tagid": 492
-                },
-                {
-                    "name": "Singleplayer",
-                    "tagid": 4182
-                },
-                {
-                    "name": "Tactical",
-                    "tagid": 1708
-                },
-                {
-                    "name": "Strategy",
-                    "tagid": 9
-                },
-                {
-                    "name": "RTS",
-                    "tagid": 1676
-                }
-            ],
-            "app_to_run": 401760,
-            "coming_soon": false,
-            "early_access": false,
-            "no_main_cap": false,
-            "required_age": 0,
-            "support_vrhmd": false,
-            "support_vrhmd_only": false,
-            "creator_clan_ids": [
-                32942452
-            ],
-            "localized_langs": [
-                0,
-                1,
-                2,
-                3,
-                4,
-                5,
-                6,
-                7,
-                8,
-                10,
-                12,
-                21,
-                22
-            ]
-        },
-        {
-            "appid": 430210,
-            "type": "game",
-            "title": "Megaton Rainfall",
-            "capsule": "430210/header.jpg?t=1572861367",
-            "main_capsule": "430210/capsule_616x353.jpg?t=1572861367",
-            "tiny_capsule": "430210/capsule_sm_120.jpg?t=1572861367",
-            "subid": 89217,
-            "orig_price_in_cents": 1599,
-            "orig_price": "15,99€",
-            "price_in_cents": 591,
-            "price": "5,91€",
-            "is_free": false,
-            "library_asset": "430210/library_600x900.jpg?t=1572861367",
-            "discount_percent": 63,
-            "rt_release_date": 1510942087,
-            "release": "17 Nov, 2017",
-            "reviews_filtered": {
-                "num_reviews": 1161,
-                "num_positive": 837,
-                "score": 6,
-                "label": "Mostly Positive"
-            },
-            "reviews_unfiltered": {
-                "num_reviews": 1161,
-                "num_positive": 837,
-                "score": 6,
-                "label": "Mostly Positive"
+                "num_reviews": 27,
+                "num_positive": 25,
+                "score": 7,
+                "label": "Positive"
             },
             "content_descriptors": [
                 2,
@@ -989,26 +524,851 @@ GET https://store.steampowered.com/broadcast/ajaxgetbatchappcapsuleinfo?appids=2
             "available_mac": false,
             "available_linux": false,
             "screenshot_list": [
-                "430210/ss_dcd6e7de207b31ab2cd0239e753501a64607cc4a.jpg?t=1572861367",
-                "430210/ss_83265599639cae86366c989db13932e74d5f8826.jpg?t=1572861367",
-                "430210/ss_d9044df0aab447d2d54e8a0d5f44179d8ec4649e.jpg?t=1572861367",
-                "430210/ss_20781e960acfcaadafb532aa2c281f6fb82594a6.jpg?t=1572861367"
+                "1151680/ss_24d664b14b5ef8480dbc63de0aa5a7275c66a937.jpg?t=1644579864",
+                "1151680/ss_0d9e57982e83c41e6285de35f220b12bb56783bd.jpg?t=1644579864",
+                "1151680/ss_9a9972da644239b82103493e51c2500adb8b0579.jpg?t=1644579864",
+                "1151680/ss_d695624b82b386f647e37b653298bd1fe8e60d73.jpg?t=1644579864"
             ],
-            "microtrailer": "256692224/microtrailer.webm?t=1502322063",
-            "microtrailer_mp4": "256692224/microtrailer.mp4?t=1502322063",
+            "microtrailer": "https://cdn.akamai.steamstatic.com/steam/apps/256824699/microtrailer.webm?t=1614943655",
+            "microtrailer_mp4": "https://cdn.akamai.steamstatic.com/steam/apps/256824699/microtrailer.mp4?t=1614943655",
             "button_action": "Add to Cart",
             "tags": [
                 {
-                    "name": "Destruction",
-                    "tagid": 5363
+                    "name": "Action",
+                    "tagid": 19
                 },
                 {
-                    "name": "Superhero",
-                    "tagid": 1671
+                    "name": "VR",
+                    "tagid": 21978
+                },
+                {
+                    "name": "Space",
+                    "tagid": 1755
+                },
+                {
+                    "name": "FPS",
+                    "tagid": 1663
+                },
+                {
+                    "name": "Co-op",
+                    "tagid": 1685
+                },
+                {
+                    "name": "Co-op Campaign",
+                    "tagid": 4508
+                },
+                {
+                    "name": "Sci-fi",
+                    "tagid": 3942
+                },
+                {
+                    "name": "Indie",
+                    "tagid": 492
+                },
+                {
+                    "name": "Arcade",
+                    "tagid": 1773
+                },
+                {
+                    "name": "Futuristic",
+                    "tagid": 4295
+                }
+            ],
+            "app_to_run": 1151680,
+            "coming_soon": false,
+            "early_access": false,
+            "no_main_cap": false,
+            "required_age": 0,
+            "support_vrhmd": true,
+            "support_vrhmd_only": true,
+            "creator_clan_ids": [
+                39683704
+            ],
+            "localized_langs": [
+                0,
+                6,
+                8
+            ],
+            "deck_compatibility_category": 1
+        },
+        {
+            "appid": 1178830,
+            "type": "game",
+            "title": "Bright Memory: Infinite",
+            "capsule": "1178830/header.jpg?t=1644728665",
+            "main_capsule": "1178830/capsule_616x353.jpg?t=1644728665",
+            "tiny_capsule": "1178830/capsule_sm_120.jpg?t=1644728665",
+            "subid": 404909,
+            "orig_price_in_cents": 1679,
+            "orig_price": "",
+            "price_in_cents": 1679,
+            "price": "16,79€",
+            "is_free": false,
+            "free_weekend_label": "",
+            "library_asset": "1178830/library_600x900.jpg?t=1644728665",
+            "discount_percent": 0,
+            "rt_release_date": 1636678409,
+            "release": "12 Nov, 2021",
+            "reviews_filtered": {
+                "num_reviews": 24629,
+                "num_positive": 22908,
+                "score": 8,
+                "label": "Very Positive"
+            },
+            "reviews_unfiltered": {
+                "num_reviews": 24629,
+                "num_positive": 22908,
+                "score": 8,
+                "label": "Very Positive"
+            },
+            "content_descriptors": [
+                2,
+                5
+            ],
+            "available_windows": true,
+            "available_mac": false,
+            "available_linux": false,
+            "screenshot_list": [
+                "1178830/ss_b017cf633a1e6b16f6d98aa93c23a349ff0de6de.jpg?t=1644728665",
+                "1178830/ss_0e1e81e2320071530220c13de1568f30fb54e9b7.jpg?t=1644728665",
+                "1178830/ss_8012f15b18bbf952ba38826426f37d745a6a2dd0.jpg?t=1644728665",
+                "1178830/ss_7114b2a3f984dfb5a7e382e2a54e4e803267c820.jpg?t=1644728665"
+            ],
+            "microtrailer": "https://cdn.akamai.steamstatic.com/steam/apps/256857788/microtrailer.webm?t=1635429742",
+            "microtrailer_mp4": "https://cdn.akamai.steamstatic.com/steam/apps/256857788/microtrailer.mp4?t=1635429742",
+            "button_action": "Add to Cart",
+            "tags": [
+                {
+                    "name": "Action",
+                    "tagid": 19
+                },
+                {
+                    "name": "Female Protagonist",
+                    "tagid": 7208
+                },
+                {
+                    "name": "Indie",
+                    "tagid": 492
+                },
+                {
+                    "name": "Sexual Content",
+                    "tagid": 12095
+                },
+                {
+                    "name": "FPS",
+                    "tagid": 1663
+                },
+                {
+                    "name": "Singleplayer",
+                    "tagid": 4182
+                },
+                {
+                    "name": "Sci-fi",
+                    "tagid": 3942
+                },
+                {
+                    "name": "First-Person",
+                    "tagid": 3839
+                },
+                {
+                    "name": "Gore",
+                    "tagid": 4345
+                },
+                {
+                    "name": "Shooter",
+                    "tagid": 1774
+                }
+            ],
+            "app_to_run": 1178830,
+            "coming_soon": false,
+            "early_access": false,
+            "no_main_cap": false,
+            "required_age": 0,
+            "support_vrhmd": false,
+            "support_vrhmd_only": false,
+            "creator_clan_ids": [
+                8438467
+            ],
+            "localized_langs": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                10,
+                22,
+                27
+            ],
+            "deck_compatibility_category": 1
+        },
+        {
+            "appid": 1180380,
+            "type": "game",
+            "title": "Stay Out",
+            "capsule": "1180380/header.jpg?t=1640003164",
+            "main_capsule": "1180380/capsule_616x353.jpg?t=1640003164",
+            "tiny_capsule": "1180380/capsule_sm_120.jpg?t=1640003164",
+            "subid": "",
+            "orig_price_in_cents": null,
+            "orig_price": null,
+            "price_in_cents": null,
+            "price": "",
+            "is_free": true,
+            "free_weekend_label": "",
+            "library_asset": "1180380/library_600x900.jpg?t=1640003164",
+            "discount_percent": "",
+            "rt_release_date": 1574843040,
+            "release": "27 Nov, 2019",
+            "reviews_filtered": {
+                "num_reviews": 12669,
+                "num_positive": 6830,
+                "score": 5,
+                "label": "Mixed"
+            },
+            "reviews_unfiltered": {
+                "num_reviews": 12669,
+                "num_positive": 6830,
+                "score": 5,
+                "label": "Mixed"
+            },
+            "content_descriptors": [
+                2,
+                5
+            ],
+            "available_windows": true,
+            "available_mac": false,
+            "available_linux": false,
+            "screenshot_list": [
+                "1180380/ss_b1e89982377a4d8f2602fe5986169021d1f9364c.jpg?t=1640003164",
+                "1180380/ss_7851deb3127dc4e23afa20e5e66b61066c62d605.jpg?t=1640003164",
+                "1180380/ss_d2f84882f370b61ad85424aafb3e856c185fd96d.jpg?t=1640003164",
+                "1180380/ss_998deb4c5eadfa49a65e556bf6a1ae569d60427c.jpg?t=1640003164"
+            ],
+            "microtrailer": "256765374/microtrailer.webm?t=1572363200",
+            "microtrailer_mp4": "256765374/microtrailer.mp4?t=1572363200",
+            "button_action": "Play for Free!",
+            "tags": [
+                {
+                    "name": "Free to Play",
+                    "tagid": 113
+                },
+                {
+                    "name": "Survival",
+                    "tagid": 1662
+                },
+                {
+                    "name": "Multiplayer",
+                    "tagid": 3859
                 },
                 {
                     "name": "Open World",
                     "tagid": 1695
+                },
+                {
+                    "name": "Online Co-Op",
+                    "tagid": 3843
+                },
+                {
+                    "name": "Co-op",
+                    "tagid": 1685
+                },
+                {
+                    "name": "Massively Multiplayer",
+                    "tagid": 128
+                },
+                {
+                    "name": "Zombies",
+                    "tagid": 1659
+                },
+                {
+                    "name": "Horror",
+                    "tagid": 1667
+                },
+                {
+                    "name": "Action",
+                    "tagid": 19
+                }
+            ],
+            "app_to_run": 1180380,
+            "coming_soon": false,
+            "early_access": true,
+            "no_main_cap": false,
+            "required_age": 0,
+            "support_vrhmd": false,
+            "support_vrhmd_only": false,
+            "creator_clan_ids": [],
+            "localized_langs": [
+                0,
+                8
+            ],
+            "deck_compatibility_category": 1
+        },
+        {
+            "appid": 1194830,
+            "type": "game",
+            "title": "Master Bladesmith",
+            "capsule": "1194830/header.jpg?t=1624825867",
+            "main_capsule": "1194830/capsule_616x353.jpg?t=1624825867",
+            "tiny_capsule": "1194830/capsule_sm_120.jpg?t=1624825867",
+            "subid": 411490,
+            "orig_price_in_cents": 2499,
+            "orig_price": "",
+            "price_in_cents": 2499,
+            "price": "24,99€",
+            "is_free": false,
+            "free_weekend_label": "",
+            "library_asset": "1194830/library_600x900.jpg?t=1624825867",
+            "discount_percent": 0,
+            "rt_release_date": 1580756329,
+            "release": "3 Feb, 2020",
+            "reviews_filtered": {
+                "num_reviews": 275,
+                "num_positive": 245,
+                "score": 8,
+                "label": "Very Positive"
+            },
+            "reviews_unfiltered": {
+                "num_reviews": 275,
+                "num_positive": 245,
+                "score": 8,
+                "label": "Very Positive"
+            },
+            "content_descriptors": [],
+            "available_windows": true,
+            "available_mac": false,
+            "available_linux": false,
+            "screenshot_list": [
+                "1194830/ss_36e526652824a36d92507ae745657356ec4dfaea.jpg?t=1624825867",
+                "1194830/ss_352acfa230ca226dcdf50d2594da3bac39d4d477.jpg?t=1624825867",
+                "1194830/ss_b826d18943d1e1186b42cbb097cb849745eaa583.jpg?t=1624825867",
+                "1194830/ss_86b70adf564c9ac1e42ae3062be0cd4604b658d8.jpg?t=1624825867"
+            ],
+            "microtrailer": "https://cdn.akamai.steamstatic.com/steam/apps/256768264/microtrailer.webm?t=1575581490",
+            "microtrailer_mp4": "https://cdn.akamai.steamstatic.com/steam/apps/256768264/microtrailer.mp4?t=1575581490",
+            "button_action": "Add to Cart",
+            "tags": [
+                {
+                    "name": "Action",
+                    "tagid": 19
+                },
+                {
+                    "name": "RPG",
+                    "tagid": 122
+                },
+                {
+                    "name": "Simulation",
+                    "tagid": 599
+                },
+                {
+                    "name": "Early Access",
+                    "tagid": 493
+                },
+                {
+                    "name": "Indie",
+                    "tagid": 492
+                },
+                {
+                    "name": "VR",
+                    "tagid": 21978
+                },
+                {
+                    "name": "Singleplayer",
+                    "tagid": 4182
+                },
+                {
+                    "name": "Crafting",
+                    "tagid": 1702
+                }
+            ],
+            "app_to_run": 1194830,
+            "coming_soon": false,
+            "early_access": true,
+            "no_main_cap": false,
+            "required_age": 0,
+            "support_vrhmd": true,
+            "support_vrhmd_only": true,
+            "creator_clan_ids": [],
+            "localized_langs": [
+                0
+            ],
+            "deck_compatibility_category": 1
+        },
+        {
+            "appid": 1252600,
+            "type": "game",
+            "title": "ANOTHER EDEN",
+            "capsule": "1252600/header.jpg?t=1639451442",
+            "main_capsule": "1252600/capsule_616x353.jpg?t=1639451442",
+            "tiny_capsule": "1252600/capsule_sm_120.jpg?t=1639451442",
+            "subid": "",
+            "orig_price_in_cents": null,
+            "orig_price": null,
+            "price_in_cents": null,
+            "price": "",
+            "is_free": true,
+            "free_weekend_label": "",
+            "library_asset": "1252600/library_600x900.jpg?t=1639451442",
+            "discount_percent": "",
+            "rt_release_date": 1617163819,
+            "release": "31 Mar, 2021",
+            "reviews_filtered": {
+                "num_reviews": 1069,
+                "num_positive": 737,
+                "score": 5,
+                "label": "Mixed"
+            },
+            "reviews_unfiltered": {
+                "num_reviews": 1069,
+                "num_positive": 737,
+                "score": 5,
+                "label": "Mixed"
+            },
+            "content_descriptors": [],
+            "available_windows": true,
+            "available_mac": false,
+            "available_linux": false,
+            "screenshot_list": [
+                "1252600/ss_f999e7f4ed886c3f158ec1ff67b138387d90a2cc.jpg?t=1639451442",
+                "1252600/ss_1390874b50ab8011d4b95fbfa4737d23611ad76f.jpg?t=1639451442",
+                "1252600/ss_647d190eab07ba65f22e8f673648669d2f03721c.jpg?t=1639451442",
+                "1252600/ss_83e869d20e041ca89c28b84709f245dfdc39a065.jpg?t=1639451442"
+            ],
+            "microtrailer": "https://cdn.akamai.steamstatic.com/steam/apps/256864907/microtrailer.webm?t=1639451431",
+            "microtrailer_mp4": "https://cdn.akamai.steamstatic.com/steam/apps/256864907/microtrailer.mp4?t=1639451431",
+            "button_action": "Play for Free!",
+            "tags": [
+                {
+                    "name": "Free to Play",
+                    "tagid": 113
+                },
+                {
+                    "name": "JRPG",
+                    "tagid": 4434
+                },
+                {
+                    "name": "RPG",
+                    "tagid": 122
+                },
+                {
+                    "name": "Singleplayer",
+                    "tagid": 4182
+                },
+                {
+                    "name": "Time Travel",
+                    "tagid": 10679
+                },
+                {
+                    "name": "Fantasy",
+                    "tagid": 1684
+                },
+                {
+                    "name": "2.5D",
+                    "tagid": 4975
+                },
+                {
+                    "name": "Story Rich",
+                    "tagid": 1742
+                },
+                {
+                    "name": "Anime",
+                    "tagid": 4085
+                },
+                {
+                    "name": "Retro",
+                    "tagid": 4004
+                }
+            ],
+            "app_to_run": 1252600,
+            "coming_soon": false,
+            "early_access": false,
+            "no_main_cap": false,
+            "required_age": 0,
+            "support_vrhmd": false,
+            "support_vrhmd_only": false,
+            "creator_clan_ids": [],
+            "localized_langs": [
+                0,
+                4,
+                7,
+                10
+            ],
+            "deck_compatibility_category": 1
+        },
+        {
+            "appid": 1370130,
+            "type": "game",
+            "title": "Rezzil Index / Lite",
+            "capsule": "1370130/header.jpg?t=1627046480",
+            "main_capsule": "1370130/capsule_616x353.jpg?t=1627046480",
+            "tiny_capsule": "1370130/capsule_sm_120.jpg?t=1627046480",
+            "subid": "",
+            "orig_price_in_cents": null,
+            "orig_price": null,
+            "price_in_cents": null,
+            "price": "",
+            "is_free": true,
+            "free_weekend_label": "",
+            "library_asset": "1370130/library_600x900.jpg?t=1627046480",
+            "discount_percent": "",
+            "rt_release_date": 1611014445,
+            "release": "19 Jan, 2021",
+            "reviews_filtered": {
+                "num_reviews": 16,
+                "num_positive": 16,
+                "score": 7,
+                "label": "Positive"
+            },
+            "reviews_unfiltered": {
+                "num_reviews": 16,
+                "num_positive": 16,
+                "score": 7,
+                "label": "Positive"
+            },
+            "content_descriptors": [],
+            "available_windows": true,
+            "available_mac": false,
+            "available_linux": false,
+            "screenshot_list": [
+                "1370130/ss_b9a9cc719e1d05f376a8416737ae7c6db789333f.jpg?t=1627046480",
+                "1370130/ss_02655c08030b268aa68d7e7b69ec8700d1917598.jpg?t=1627046480",
+                "1370130/ss_d40a2c19cdc9b77290cf5fc4a6f869fa59866c9c.jpg?t=1627046480",
+                "1370130/ss_4cb50a1524d1f9552a80d2d58eebe849a43ffde2.jpg?t=1627046480"
+            ],
+            "microtrailer": "https://cdn.akamai.steamstatic.com/steam/apps/256804382/microtrailer.webm?t=1627046461",
+            "microtrailer_mp4": "https://cdn.akamai.steamstatic.com/steam/apps/256804382/microtrailer.mp4?t=1627046461",
+            "button_action": "Play for Free!",
+            "tags": [
+                {
+                    "name": "Sports",
+                    "tagid": 701
+                },
+                {
+                    "name": "VR",
+                    "tagid": 21978
+                },
+                {
+                    "name": "Arcade",
+                    "tagid": 1773
+                },
+                {
+                    "name": "eSports",
+                    "tagid": 5055
+                },
+                {
+                    "name": "Physics",
+                    "tagid": 3968
+                },
+                {
+                    "name": "Singleplayer",
+                    "tagid": 4182
+                },
+                {
+                    "name": "Asynchronous Multiplayer",
+                    "tagid": 17770
+                },
+                {
+                    "name": "Realistic",
+                    "tagid": 4175
+                },
+                {
+                    "name": "Free to Play",
+                    "tagid": 113
+                },
+                {
+                    "name": "3D",
+                    "tagid": 4191
+                }
+            ],
+            "app_to_run": 1370130,
+            "coming_soon": false,
+            "early_access": false,
+            "no_main_cap": false,
+            "required_age": 0,
+            "support_vrhmd": true,
+            "support_vrhmd_only": true,
+            "creator_clan_ids": [],
+            "localized_langs": [
+                0,
+                1,
+                4,
+                5,
+                6,
+                10,
+                27
+            ],
+            "deck_compatibility_category": 1
+        },
+        {
+            "appid": 1374200,
+            "type": "game",
+            "title": "Lockdown VR: Kidnapped",
+            "capsule": "1374200/header.jpg?t=1597920108",
+            "main_capsule": "1374200/capsule_616x353.jpg?t=1597920108",
+            "tiny_capsule": "1374200/capsule_sm_120.jpg?t=1597920108",
+            "subid": 481984,
+            "orig_price_in_cents": 819,
+            "orig_price": "",
+            "price_in_cents": 819,
+            "price": "8,19€",
+            "is_free": false,
+            "free_weekend_label": "",
+            "library_asset": "1374200/library_600x900.jpg?t=1597920108",
+            "discount_percent": 0,
+            "rt_release_date": 1597920113,
+            "release": "20 Aug, 2020",
+            "reviews_filtered": {
+                "num_reviews": 9,
+                "num_positive": 8,
+                "score": 0,
+                "label": "9 user reviews"
+            },
+            "reviews_unfiltered": {
+                "num_reviews": 9,
+                "num_positive": 8,
+                "score": 0,
+                "label": "9 user reviews"
+            },
+            "content_descriptors": [],
+            "available_windows": true,
+            "available_mac": false,
+            "available_linux": false,
+            "screenshot_list": [
+                "1374200/ss_5c899bcb2cbc3b3b8fdad7ab5f7fae704986bc82.jpg?t=1597920108",
+                "1374200/ss_cec9c8223160a88d012c79762bf555b6f8c01ed3.jpg?t=1597920108",
+                "1374200/ss_e12e14a921bc79a28c800136488afdab1f8431e3.jpg?t=1597920108",
+                "1374200/ss_1e474345744525b4da72d70c2962efc53cd9c789.jpg?t=1597920108"
+            ],
+            "microtrailer": "256792967/microtrailer.webm?t=1596313598",
+            "microtrailer_mp4": "256792967/microtrailer.mp4?t=1596313598",
+            "button_action": "Add to Cart",
+            "tags": [
+                {
+                    "name": "Puzzle",
+                    "tagid": 1664
+                },
+                {
+                    "name": "Investigation",
+                    "tagid": 8369
+                },
+                {
+                    "name": "Casual",
+                    "tagid": 597
+                },
+                {
+                    "name": "Puzzle Platformer",
+                    "tagid": 5537
+                },
+                {
+                    "name": "Mystery Dungeon",
+                    "tagid": 198631
+                },
+                {
+                    "name": "Exploration",
+                    "tagid": 3834
+                },
+                {
+                    "name": "First-Person",
+                    "tagid": 3839
+                },
+                {
+                    "name": "Arcade",
+                    "tagid": 1773
+                },
+                {
+                    "name": "VR",
+                    "tagid": 21978
+                },
+                {
+                    "name": "Funny",
+                    "tagid": 4136
+                }
+            ],
+            "app_to_run": 1374200,
+            "coming_soon": false,
+            "early_access": false,
+            "no_main_cap": false,
+            "required_age": 0,
+            "support_vrhmd": true,
+            "support_vrhmd_only": true,
+            "creator_clan_ids": [],
+            "localized_langs": [
+                0
+            ],
+            "deck_compatibility_category": 1
+        },
+        {
+            "appid": 1377580,
+            "type": "game",
+            "title": "Soulworker",
+            "capsule": "1377580/header.jpg?t=1645081525",
+            "main_capsule": "1377580/capsule_616x353.jpg?t=1645081525",
+            "tiny_capsule": "1377580/capsule_sm_120.jpg?t=1645081525",
+            "subid": "",
+            "orig_price_in_cents": null,
+            "orig_price": null,
+            "price_in_cents": null,
+            "price": "",
+            "is_free": true,
+            "free_weekend_label": "",
+            "library_asset": "1377580/library_600x900.jpg?t=1645081525",
+            "discount_percent": "",
+            "rt_release_date": 1620867360,
+            "release": "13 May, 2021",
+            "reviews_filtered": {
+                "num_reviews": 7624,
+                "num_positive": 5799,
+                "score": 6,
+                "label": "Mostly Positive"
+            },
+            "reviews_unfiltered": {
+                "num_reviews": 7624,
+                "num_positive": 5799,
+                "score": 6,
+                "label": "Mostly Positive"
+            },
+            "content_descriptors": [
+                1,
+                5
+            ],
+            "available_windows": true,
+            "available_mac": false,
+            "available_linux": false,
+            "screenshot_list": [
+                "1377580/ss_91b90dc6eefbb400ce90802503bce9d00fe825a2.jpg?t=1645081525"
+            ],
+            "microtrailer": "256850763/microtrailer.webm?t=1631156834",
+            "microtrailer_mp4": "256850763/microtrailer.mp4?t=1631156834",
+            "button_action": "Play for Free!",
+            "tags": [
+                {
+                    "name": "Anime",
+                    "tagid": 4085
+                },
+                {
+                    "name": "Free to Play",
+                    "tagid": 113
+                },
+                {
+                    "name": "Sexual Content",
+                    "tagid": 12095
+                },
+                {
+                    "name": "Nudity",
+                    "tagid": 6650
+                },
+                {
+                    "name": "RPG",
+                    "tagid": 122
+                },
+                {
+                    "name": "Action",
+                    "tagid": 19
+                },
+                {
+                    "name": "MMORPG",
+                    "tagid": 1754
+                },
+                {
+                    "name": "Action RPG",
+                    "tagid": 4231
+                },
+                {
+                    "name": "Hack and Slash",
+                    "tagid": 1646
+                },
+                {
+                    "name": "Multiplayer",
+                    "tagid": 3859
+                }
+            ],
+            "app_to_run": 1377580,
+            "coming_soon": false,
+            "early_access": false,
+            "no_main_cap": false,
+            "required_age": 0,
+            "support_vrhmd": false,
+            "support_vrhmd_only": false,
+            "creator_clan_ids": [],
+            "localized_langs": [
+                0,
+                7
+            ],
+            "deck_compatibility_category": 1
+        },
+        {
+            "appid": 967050,
+            "type": "game",
+            "title": "Pacify",
+            "capsule": "967050/header.jpg?t=1639171467",
+            "main_capsule": "967050/capsule_616x353.jpg?t=1639171467",
+            "tiny_capsule": "967050/capsule_sm_120.jpg?t=1639171467",
+            "subid": 316741,
+            "orig_price_in_cents": 399,
+            "orig_price": "",
+            "price_in_cents": 399,
+            "price": "3,99€",
+            "is_free": false,
+            "free_weekend_label": "",
+            "library_asset": "967050/library_600x900.jpg?t=1639171467",
+            "discount_percent": 0,
+            "rt_release_date": 1550865738,
+            "release": "22 Feb, 2019",
+            "reviews_filtered": {
+                "num_reviews": 23318,
+                "num_positive": 20678,
+                "score": 8,
+                "label": "Very Positive"
+            },
+            "reviews_unfiltered": {
+                "num_reviews": 23318,
+                "num_positive": 20678,
+                "score": 8,
+                "label": "Very Positive"
+            },
+            "content_descriptors": [],
+            "available_windows": true,
+            "available_mac": true,
+            "available_linux": false,
+            "screenshot_list": [
+                "967050/ss_cae7f7fdc93c2ac0cd52dfe86c587b7d98db4f6b.jpg?t=1639171467",
+                "967050/ss_1e49cd6687fc5de595f727e61e594004e7cb6c40.jpg?t=1639171467",
+                "967050/ss_11b6f6e646370dd236f175e2ac6bc054dc979c1b.jpg?t=1639171467",
+                "967050/ss_50ca1ab00c1f42df947876e0b66358e7a7e16623.jpg?t=1639171467"
+            ],
+            "microtrailer": "https://cdn.akamai.steamstatic.com/steam/apps/256740850/microtrailer.webm?t=1547910096",
+            "microtrailer_mp4": "https://cdn.akamai.steamstatic.com/steam/apps/256740850/microtrailer.mp4?t=1547910096",
+            "button_action": "Add to Cart",
+            "tags": [
+                {
+                    "name": "Horror",
+                    "tagid": 1667
+                },
+                {
+                    "name": "Multiplayer",
+                    "tagid": 3859
+                },
+                {
+                    "name": "Co-op",
+                    "tagid": 1685
+                },
+                {
+                    "name": "Survival Horror",
+                    "tagid": 3978
+                },
+                {
+                    "name": "Online Co-Op",
+                    "tagid": 3843
+                },
+                {
+                    "name": "Psychological Horror",
+                    "tagid": 1721
+                },
+                {
+                    "name": "Thriller",
+                    "tagid": 4064
                 },
                 {
                     "name": "Action",
@@ -1019,32 +1379,16 @@ GET https://store.steampowered.com/broadcast/ajaxgetbatchappcapsuleinfo?appids=2
                     "tagid": 492
                 },
                 {
-                    "name": "God Game",
-                    "tagid": 5300
-                },
-                {
-                    "name": "Violent",
-                    "tagid": 4667
-                },
-                {
-                    "name": "Space",
-                    "tagid": 1755
-                },
-                {
-                    "name": "VR",
-                    "tagid": 21978
-                },
-                {
-                    "name": "First-Person",
-                    "tagid": 3839
+                    "name": "Adventure",
+                    "tagid": 21
                 }
             ],
-            "app_to_run": 430210,
+            "app_to_run": 967050,
             "coming_soon": false,
             "early_access": false,
             "no_main_cap": false,
             "required_age": 0,
-            "support_vrhmd": true,
+            "support_vrhmd": false,
             "support_vrhmd_only": false,
             "creator_clan_ids": [],
             "localized_langs": [
@@ -1057,209 +1401,15 @@ GET https://store.steampowered.com/broadcast/ajaxgetbatchappcapsuleinfo?appids=2
                 6,
                 7,
                 8,
+                9,
                 10,
-                22
-            ]
-        },
-        {
-            "appid": 609150,
-            "type": "game",
-            "title": "STAR OCEAN™ - THE LAST HOPE -™ 4K & Full HD Remaster",
-            "capsule": "609150/header.jpg?t=1549382904",
-            "main_capsule": "609150/capsule_616x353.jpg?t=1549382904",
-            "tiny_capsule": "609150/capsule_sm_120.jpg?t=1549382904",
-            "subid": 216135,
-            "orig_price_in_cents": 2099,
-            "orig_price": "20,99€",
-            "price_in_cents": 1049,
-            "price": "10,49€",
-            "is_free": false,
-            "library_asset": "609150/library_600x900.jpg?t=1549382904",
-            "discount_percent": 50,
-            "rt_release_date": 1511887860,
-            "release": "28 Nov, 2017",
-            "reviews_filtered": {
-                "num_reviews": 976,
-                "num_positive": 688,
-                "score": 6,
-                "label": "Mostly Positive"
-            },
-            "reviews_unfiltered": {
-                "num_reviews": 976,
-                "num_positive": 688,
-                "score": 6,
-                "label": "Mostly Positive"
-            },
-            "content_descriptors": [],
-            "available_windows": true,
-            "available_mac": false,
-            "available_linux": false,
-            "screenshot_list": [
-                "609150/ss_728e3de828eff72fc3f6e4761102298bac62ed12.jpg?t=1549382904",
-                "609150/ss_647de7a7917aa1687d8a6c25aa5b6a2d8116c101.jpg?t=1549382904",
-                "609150/ss_20d70b0167a1fcd8e211baa1586e81c328bf6371.jpg?t=1549382904",
-                "609150/ss_1ec2864de5c94e49fd753932ecf98ebfeaeec7a2.jpg?t=1549382904"
+                11,
+                12,
+                21,
+                22,
+                27
             ],
-            "microtrailer": "https://cdn.cloudflare.steamstatic.com/steam/apps/256698189/microtrailer.webm?t=1511886929",
-            "microtrailer_mp4": "https://cdn.cloudflare.steamstatic.com/steam/apps/256698189/microtrailer.mp4?t=1511886929",
-            "button_action": "Add to Cart",
-            "tags": [
-                {
-                    "name": "RPG",
-                    "tagid": 122
-                },
-                {
-                    "name": "Action",
-                    "tagid": 19
-                },
-                {
-                    "name": "JRPG",
-                    "tagid": 4434
-                },
-                {
-                    "name": "Anime",
-                    "tagid": 4085
-                },
-                {
-                    "name": "Sci-fi",
-                    "tagid": 3942
-                },
-                {
-                    "name": "Singleplayer",
-                    "tagid": 4182
-                },
-                {
-                    "name": "Great Soundtrack",
-                    "tagid": 1756
-                },
-                {
-                    "name": "Story Rich",
-                    "tagid": 1742
-                },
-                {
-                    "name": "Open World",
-                    "tagid": 1695
-                },
-                {
-                    "name": "Space",
-                    "tagid": 1755
-                }
-            ],
-            "app_to_run": 609150,
-            "coming_soon": false,
-            "early_access": false,
-            "no_main_cap": false,
-            "required_age": "12",
-            "support_vrhmd": false,
-            "support_vrhmd_only": false,
-            "creator_clan_ids": [
-                1012195
-            ],
-            "localized_langs": [
-                0,
-                1,
-                2,
-                3,
-                5,
-                10
-            ]
-        },
-        {
-            "appid": 647590,
-            "type": "game",
-            "title": "Space Junkies™",
-            "capsule": "647590/header.jpg?t=1560331673",
-            "main_capsule": "647590/capsule_616x353.jpg?t=1560331673",
-            "tiny_capsule": "647590/capsule_sm_120.jpg?t=1560331673",
-            "subid": 182036,
-            "orig_price_in_cents": 1999,
-            "orig_price": "19,99€",
-            "price_in_cents": 499,
-            "price": "4,99€",
-            "is_free": false,
-            "library_asset": "647590/library_600x900.jpg?t=1560331673",
-            "discount_percent": 75,
-            "rt_release_date": 1553619600,
-            "release": "26 Mar, 2019",
-            "reviews_filtered": {
-                "num_reviews": 289,
-                "num_positive": 191,
-                "score": 5,
-                "label": "Mixed"
-            },
-            "reviews_unfiltered": {
-                "num_reviews": 289,
-                "num_positive": 191,
-                "score": 5,
-                "label": "Mixed"
-            },
-            "content_descriptors": [],
-            "available_windows": true,
-            "available_mac": false,
-            "available_linux": false,
-            "screenshot_list": [
-                "647590/ss_ec437d708b9a0af62954e507b48ac997cde9eee0.jpg?t=1560331673",
-                "647590/ss_550aea7eeb6f2501c8163bd087186deeea3a6ae2.jpg?t=1560331673",
-                "647590/ss_265178d0448082eef5f3b2e51b54b5d18acb60ee.jpg?t=1560331673",
-                "647590/ss_cd92c1769e3e4ef6bd4ad10e31c0f7c3974c2041.jpg?t=1560331673"
-            ],
-            "microtrailer": "https://cdn.cloudflare.steamstatic.com/steam/apps/256743611/microtrailer.webm?t=1550765484",
-            "microtrailer_mp4": "https://cdn.cloudflare.steamstatic.com/steam/apps/256743611/microtrailer.mp4?t=1550765484",
-            "button_action": "Add to Cart",
-            "tags": [
-                {
-                    "name": "Shooter",
-                    "tagid": 1774
-                },
-                {
-                    "name": "Arcade",
-                    "tagid": 1773
-                },
-                {
-                    "name": "Action",
-                    "tagid": 19
-                },
-                {
-                    "name": "VR",
-                    "tagid": 21978
-                },
-                {
-                    "name": "Multiplayer",
-                    "tagid": 3859
-                },
-                {
-                    "name": "Sports",
-                    "tagid": 701
-                },
-                {
-                    "name": "Space",
-                    "tagid": 1755
-                },
-                {
-                    "name": "FPS",
-                    "tagid": 1663
-                }
-            ],
-            "app_to_run": 647590,
-            "coming_soon": false,
-            "early_access": false,
-            "no_main_cap": false,
-            "required_age": 0,
-            "support_vrhmd": true,
-            "support_vrhmd_only": true,
-            "creator_clan_ids": [
-                33075774
-            ],
-            "localized_langs": [
-                0,
-                1,
-                2,
-                4,
-                5,
-                6,
-                7,
-                10
-            ]
+            "deck_compatibility_category": 1
         }
     ],
     "success": 1
