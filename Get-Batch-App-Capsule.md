@@ -1,8 +1,10 @@
 # GET /broadcast/ajaxgetbatchappcapsuleinfo
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
