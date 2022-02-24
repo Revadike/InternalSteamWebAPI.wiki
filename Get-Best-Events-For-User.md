@@ -15,11 +15,10 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `l` | string | `TODO` | `TODO` |
+> | `l` | string | `TODO` | Language |
 > | `include_steam_blog` | string | `TODO` | `TODO` |
 > | `filter_to_played_within_days` | string | `TODO` | `TODO` |
 > | `include_only_game_updates` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
@@ -93,7 +92,6 @@
 > | `events[].bPossibleTakeOver` | number | `TODO` |
 > | `events[].nAppPriority` | number | `TODO` |
 > | `skipped` | number | `TODO` |
-
 
 ## Example
 ```

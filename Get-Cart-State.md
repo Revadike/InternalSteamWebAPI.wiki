@@ -1,6 +1,8 @@
 # GET /cart/getcartstate
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: `TODO`
 > 
@@ -9,10 +11,6 @@
 > **Host**: `store.steampowered.com`
 > 
 > **Path**: `/cart/getcartstate`
-> 
-> **Query Parameters**:
-> | **Name** | **Type** | **Required** | **Description** |
-> |:---|:---|:---|:---|
 
 ## Response
 > ### 200 OK

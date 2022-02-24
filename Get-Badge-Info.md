@@ -11,11 +11,6 @@
 > **Host**: `steamcommunity.com`
 > 
 > **Path**: `/profiles/:steamid/ajaxgetbadgeinfo/:appid`
-> 
-> **Query Parameters**:
-> | **Name** | **Type** | **Required** | **Description** |
-> |:---|:---|:---|:---|
-
 
 ## Response
 > ### 200 OK
@@ -41,7 +36,6 @@
 > | `badgedata.rgCards[].arturl` | string | `TODO` |
 > | `badgedata.rgCards[].owned` | number | `TODO` |
 > | `badgedata.rgCards[].markethash` | string | `TODO` |
-
 
 ## Example
 ```

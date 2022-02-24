@@ -23,7 +23,7 @@
 > | `date_range_type` | string | `TODO` | `TODO` |
 > | `filter` | string | `TODO` | `TODO` |
 > | `language` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
+> | `l` | string | `TODO` | Language |
 > | `review_type` | string | `TODO` | `TODO` |
 > | `purchase_type` | string | `TODO` | `TODO` |
 > | `playtime_filter_min` | string | `TODO` | `TODO` |
@@ -31,7 +31,6 @@
 > | `filter_offtopic_activity` | string | `TODO` | `TODO` |
 > | `summary_num_positive_reviews` | string | `TODO` | `TODO` |
 > | `summary_num_reviews` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
@@ -68,7 +67,6 @@
 > | `reviews[].received_for_free` | boolean | `TODO` |
 > | `reviews[].written_during_early_access` | boolean | `TODO` |
 > | `cursor` | string | `TODO` |
-
 
 ## Example
 ```

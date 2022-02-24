@@ -1,6 +1,8 @@
 # GET /api/appuserdetails
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: Yes
 > 
@@ -19,7 +21,7 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `:appid` | object | The requested Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `:appid` | object | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 > | `:appid.success` | boolean | `true` if successful, else `false` |
 > | `:appid.data` | object | Information about apps & users in the context of the Steam account logged in to storefront. |
 > | `:appid.data.friendswant[]` | array | Array of friends who want it, and their playtimes. |

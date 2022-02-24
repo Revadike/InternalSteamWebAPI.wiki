@@ -1,4 +1,4 @@
-# GET /userreviews/ajaxgetvotes/
+# GET /userreviews/ajaxgetvotes
 
 ## Rate limits
 > *No known rate limit*
@@ -17,7 +17,6 @@
 > |:---|:---|:---|:---|
 > | `recommendationids[0]` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
@@ -29,7 +28,6 @@
 > | `votes[].voted_down` | number | `TODO` |
 > | `votes[].reported` | number | `TODO` |
 > | `votes[].voted_funny` | number | `TODO` |
-
 
 ## Example
 ```

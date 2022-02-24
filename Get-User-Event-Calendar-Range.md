@@ -1,4 +1,4 @@
-# GET /events/ajaxgetusereventcalendarrange/
+# GET /events/ajaxgetusereventcalendarrange
 
 ## Rate limits
 > *No known rate limit*
@@ -114,7 +114,6 @@
 > | `metadatainfo` | object | `TODO` |
 > | `metadatainfo.clanid` | number | `TODO` |
 > | `metadatainfo.clan_event_gid` | string | `TODO` |
-
 
 ## Example
 ```

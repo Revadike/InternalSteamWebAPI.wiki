@@ -1,4 +1,4 @@
-# GET /api/dlcforapp/
+# GET /api/dlcforapp
 
 ## Rate limits
 > *No known rate limit*
@@ -15,10 +15,9 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `appid` | string | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
-
+> | `appid` | number | `TODO` | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 
 ## Response
 > ### 200 OK
@@ -44,7 +43,6 @@
 > | `dlc[].release_date.steam` | string | `TODO` |
 > | `dlc[].release_date.mac` | string | `TODO` |
 > | `dlc[].release_date.linux` | string | `TODO` |
-
 
 ## Example
 ```

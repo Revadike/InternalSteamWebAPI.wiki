@@ -1,4 +1,4 @@
-# GET /curators/ajaxgetcurators/
+# GET /curators/ajaxgetcurators
 
 ## Rate limits
 > *No known rate limit*
@@ -20,8 +20,7 @@
 > | `count` | string | `TODO` | `TODO` |
 > | `dynamic_data` | string | `TODO` | `TODO` |
 > | `filter` | string | `TODO` | `TODO` |
-> | `appid` | string | `TODO` | `TODO` |
-
+> | `appid` | number | `TODO` | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 
 ## Response
 > ### 200 OK
@@ -32,7 +31,6 @@
 > | `total_count` | number | `TODO` |
 > | `start` | number | `TODO` |
 > | `results_html` | string | `TODO` |
-
 
 ## Example
 ```

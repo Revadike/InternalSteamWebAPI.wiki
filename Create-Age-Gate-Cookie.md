@@ -19,14 +19,12 @@
 > | `day` | string | `TODO` | `TODO` |
 > | `year` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `success` | boolean | `TODO` |
 > | `cookie` | string | `TODO` |
-
 
 ## Example
 ```

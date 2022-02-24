@@ -1,6 +1,8 @@
 # GET /tagdata/populartags/:language
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: No
 > 
@@ -14,7 +16,6 @@
 > | **Name** | **Type**  | **Description** |
 > |:---|:---|:---|
 > | `:language` | string | The language (e.g. `english`) |
-
 
 ## Response
 > ### 200 OK

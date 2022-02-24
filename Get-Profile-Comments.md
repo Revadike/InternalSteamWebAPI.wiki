@@ -1,6 +1,8 @@
 # GET /comment/Profile/render/:steamid
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: No
 > 

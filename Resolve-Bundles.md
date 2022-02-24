@@ -1,6 +1,8 @@
 # GET /actions/ajaxresolvebundles
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: No
 > 
@@ -14,9 +16,9 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `bundleids` | string | Yes | `TODO` |
-> | `cc` | string | Yes | `TODO` |
-> | `l` | string | Yes | `TODO` |
-> | `origin` | string | No | `TODO` |
+> | `cc` | string | Yes | Country code |
+> | `l` | string | Yes | Language |
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 
 ## Response
 > ### 200 OK

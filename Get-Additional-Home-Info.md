@@ -1,4 +1,4 @@
-# GET /default/home_additional/
+# GET /default/home_additional
 
 ## Rate limits
 > *No known rate limit*
@@ -16,7 +16,6 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `bNeedRecommendedCurators` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
@@ -2478,7 +2477,6 @@
 > | `account_data[].name` | string | `TODO` |
 > | `account_data[].url` | string | `TODO` |
 > | `account_data[].avatar` | string | `TODO` |
-
 
 ## Example
 ```

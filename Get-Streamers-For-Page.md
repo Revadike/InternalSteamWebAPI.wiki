@@ -15,13 +15,13 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `appid` | string | `TODO` | `TODO` |
+> | `appid` | number | `TODO` | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 > | `promotionName` | string | `TODO` | `TODO` |
 > | `clanid` | number | `TODO` | `TODO` |
 > | `eventid` | number | `TODO` | `TODO` |
 > | `test` | boolean | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 
 ## Response
 > ### 200 OK
@@ -54,7 +54,6 @@
 > | `broadcast_chat_visibility` | string | `TODO` |
 > | `total_count` | number | `TODO` |
 > | `err_msg` | string | `TODO` |
-
 
 ## Example
 ```

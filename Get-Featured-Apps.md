@@ -1,6 +1,8 @@
 # GET /api/featured
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: `TODO`
 > 

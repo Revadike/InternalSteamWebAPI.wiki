@@ -1,6 +1,8 @@
 # GET /sharedfiles/ajaxgetmaturecontentwarningdialog
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: No
 > 
@@ -13,9 +15,9 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `appid` | string | `TODO` | `TODO` |
+> | `appid` | number | `TODO` | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 > | `publishedfileid` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
+> | `l` | string | `TODO` | Language |
 
 ## Response
 > ### 200 OK

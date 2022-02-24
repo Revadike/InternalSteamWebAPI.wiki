@@ -20,7 +20,6 @@
 > | `count` | string | `TODO` | `TODO` |
 > | `query` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
@@ -58,7 +57,6 @@
 > | `results[].asset_description.market_hash_name` | string | `TODO` |
 > | `results[].asset_description.commodity` | number | `TODO` |
 > | `results[].sale_price_text` | string | `TODO` |
-
 
 ## Example
 ```

@@ -1,4 +1,5 @@
 # GET /appreviewhistogram/431240
+
 ## Rate limits
 > *No known rate limit*
 
@@ -14,9 +15,8 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `l` | string | `TODO` | `TODO` |
+> | `l` | string | `TODO` | Language |
 > | `review_score_preference` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
@@ -38,7 +38,6 @@
 > | `results.recent[].recommendations_down` | number | `TODO` |
 > | `count_all_reviews` | boolean | `TODO` |
 > | `expand_graph` | boolean | `TODO` |
-
 
 ## Example
 ```

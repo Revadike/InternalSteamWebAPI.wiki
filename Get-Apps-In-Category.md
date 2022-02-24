@@ -1,4 +1,4 @@
-# GET /api/getappsincategory/
+# GET /api/getappsincategory
 
 ## Rate limits
 > *No known rate limit*
@@ -16,9 +16,8 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `category` | string | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
-
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 
 ## Response
 > ### 200 OK
@@ -58,7 +57,6 @@
 > | `tabs.dlc.items[].type` | number | `TODO` |
 > | `tabs.dlc.items[].id` | number | `TODO` |
 > | `status` | number | `TODO` |
-
 
 ## Example
 ```

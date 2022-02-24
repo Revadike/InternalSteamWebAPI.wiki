@@ -1,4 +1,5 @@
 # GET /api/appdetails
+
 ## Rate limits
 > This API is now rate limited to 200 requests per 5 minutes, and multiple appids no longer work in a single request without filters. 
 > 
@@ -136,7 +137,6 @@
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `null` | object | Returns `null` on HTTP status 400 (e.g. when `appids` parameter is missing) |
-
 
 ## Example
 ```

@@ -21,7 +21,6 @@
 > | `item_nameid` | string | `TODO` | `TODO` |
 > | `two_factor` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
@@ -29,7 +28,6 @@
 > | `success` | number | `TODO` |
 > | `activity[]` | array | `TODO` |
 > | `timestamp` | number | `TODO` |
-
 
 ## Example
 ```

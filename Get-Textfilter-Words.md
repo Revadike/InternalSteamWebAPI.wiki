@@ -11,11 +11,6 @@
 > **Host**: `steamcommunity.com`
 > 
 > **Path**: `/textfilter/ajaxgettextfiltercustomwords`
-> 
-> **Query Parameters**:
-> | **Name** | **Type** | **Required** | **Description** |
-> |:---|:---|:---|:---|
-
 
 ## Response
 > ### 200 OK
@@ -35,7 +30,6 @@
 > | `words.text_filter_custom_clean_words[].7` | string | `TODO` |
 > | `words.text_filter_custom_clean_words[].8` | string | `TODO` |
 > | `words.text_filter_words_revision` | number | `TODO` |
-
 
 ## Example
 ```

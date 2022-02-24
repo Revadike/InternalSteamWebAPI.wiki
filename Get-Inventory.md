@@ -15,7 +15,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `l` | string | `TODO` | `TODO` |
+> | `l` | string | `TODO` | Language |
 > | `count` | string | `TODO` | `TODO` |
 > | `start_assetid` | string | `TODO` | `TODO` |
 

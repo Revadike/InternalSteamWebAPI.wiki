@@ -15,9 +15,8 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `l` | string | `TODO` | `TODO` |
-> | `origin` | string | `TODO` | `TODO` |
-
+> | `l` | string | `TODO` | Language |
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 
 ## Response
 > ### 200 OK
@@ -26,7 +25,6 @@
 > | `appid` | number | `TODO` |
 > | `app_name` | string | `TODO` |
 > | `url` | string | `TODO` |
-
 
 ## Example
 ```

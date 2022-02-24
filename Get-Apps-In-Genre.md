@@ -1,4 +1,4 @@
-# GET /api/getappsingenre/
+# GET /api/getappsingenre
 
 ## Rate limits
 > *No known rate limit*
@@ -16,9 +16,8 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `genre` | string | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
-
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 
 ## Response
 > ### 200 OK
@@ -58,7 +57,6 @@
 > | `tabs.specials.items[]` | array | `TODO` |
 > | `tabs.specials.items[].type` | number | `TODO` |
 > | `tabs.specials.items[].id` | number | `TODO` |
-
 
 ## Example
 ```

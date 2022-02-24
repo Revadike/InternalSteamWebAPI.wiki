@@ -11,11 +11,6 @@
 > **Host**: `steamcommunity.com`
 > 
 > **Path**: `/textfilter/ajaxgetcommunitypreferences`
-> 
-> **Query Parameters**:
-> | **Name** | **Type** | **Required** | **Description** |
-> |:---|:---|:---|:---|
-
 
 ## Response
 > ### 200 OK
@@ -30,7 +25,6 @@
 > | `preferences.text_filter_ignore_friends` | number | `TODO` |
 > | `preferences.text_filter_words_revision` | number | `TODO` |
 > | `preferences.timestamp_updated` | number | `TODO` |
-
 
 ## Example
 ```

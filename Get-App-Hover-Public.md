@@ -20,7 +20,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `l` | string | `TODO` | Language |
+> | `l` | string | No | Language |
 > | `json` | string | `TODO` | `TODO` |
 > | `full` | number | No | If `1`, it will return `strFullDescription` |
 
@@ -46,7 +46,6 @@
 > | `ReviewSummary.cRecommendationsPositive` | number | `TODO` |
 > | `ReviewSummary.cRecommendationsNegative` | number | `TODO` |
 > | `ReviewSummary.nReviewScore` | number | `TODO` |
-
 
 ## Example
 ```

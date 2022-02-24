@@ -1,6 +1,8 @@
 # GET /saleaction/ajaxgetdemoevents
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: No
 > 
@@ -14,8 +16,8 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `appids[]` | array | Yes | `TODO` |
-> | `cc` | string | No | `TODO` |
-> | `origin` | string | No | `TODO` |
+> | `cc` | string | No | Country code |
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 
 ## Response
 > ### 200 OK

@@ -20,7 +20,6 @@
 > | `currency` | string | `TODO` | `TODO` |
 > | `norender` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
@@ -641,7 +640,6 @@
 > | `app_data.1658760.link` | string | `TODO` |
 > | `last_time` | number | `TODO` |
 > | `last_listing` | string | `TODO` |
-
 
 ## Example
 ```

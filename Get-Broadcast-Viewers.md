@@ -1,4 +1,4 @@
-# GET /broadcast/getbroadcastviewers/
+# GET /broadcast/getbroadcastviewers
 
 ## Rate limits
 > *No known rate limit*
@@ -19,13 +19,11 @@
 > | `sessionid` | string | `TODO` | `TODO` |
 > | `count` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `success` | number | `TODO` |
-
 
 ## Example
 ```

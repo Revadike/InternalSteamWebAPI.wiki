@@ -1,4 +1,4 @@
-# GET /library/appcommunityfeed/440
+# GET /library/appcommunityfeed/:appid
 
 ## Rate limits
 > *No known rate limit*
@@ -10,7 +10,7 @@
 > 
 > **Host**: `steamcommunity.com`
 > 
-> **Path**: `/library/appcommunityfeed/440`
+> **Path**: `/library/appcommunityfeed/:appid`
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
@@ -20,7 +20,6 @@
 > | `filterLanguage` | string | `TODO` | `TODO` |
 > | `languageTag` | string | `TODO` | `TODO` |
 > | `nMaxInappropriateScore` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
@@ -49,7 +48,6 @@
 > | `hub[].creator.avatar` | string | `TODO` |
 > | `hub[].creator.online_state` | number | `TODO` |
 > | `hub[].reactions[]` | array | `TODO` |
-
 
 ## Example
 ```

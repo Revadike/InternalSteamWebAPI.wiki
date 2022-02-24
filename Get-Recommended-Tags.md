@@ -1,6 +1,8 @@
 # GET /tagdata/recommendedtags
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: Yes
 > 
@@ -9,10 +11,6 @@
 > **Host**: `store.steampowered.com`
 > 
 > **Path**: `/tagdata/recommendedtags`
-> 
-> **Query Parameters**:
-> | **Name** | **Type** | **Required** | **Description** |
-> |:---|:---|:---|:---|
 
 ## Response
 > ### 200 OK

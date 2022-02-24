@@ -1,4 +1,4 @@
-# GET /api/checkoutcountrydata2/
+# GET /api/checkoutcountrydata2
 
 ## Rate limits
 > *No known rate limit*
@@ -15,9 +15,8 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
-
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 
 ## Response
 > ### 200 OK
@@ -29,7 +28,6 @@
 > | `countries[]` | array | `TODO` |
 > | `countries[].code` | string | `TODO` |
 > | `countries[].label` | string | `TODO` |
-
 
 ## Example
 ```

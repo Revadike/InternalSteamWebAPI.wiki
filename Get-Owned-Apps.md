@@ -1,4 +1,5 @@
 # GET /actions/GetOwnedApps
+
 ## Rate limits
 > *No known rate limit*
 

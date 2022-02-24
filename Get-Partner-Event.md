@@ -20,9 +20,8 @@
 > | `event_gid` | string | `TODO` | `TODO` |
 > | `lang_list` | string | `TODO` | `TODO` |
 > | `last_modified_time` | string | `TODO` | `TODO` |
-> | `origin` | string | `TODO` | `TODO` |
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 > | `for_edit` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
@@ -93,7 +92,6 @@
 > | `event.gidfeature` | string | `TODO` |
 > | `event.gidfeature2` | string | `TODO` |
 > | `event.clan_steamid_original` | string | `TODO` |
-
 
 ## Example
 ```

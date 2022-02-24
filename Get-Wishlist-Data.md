@@ -1,6 +1,8 @@
 # GET /wishlist/profiles/:steamid/wishlistdata
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: No
 > 

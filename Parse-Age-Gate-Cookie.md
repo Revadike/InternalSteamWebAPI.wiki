@@ -1,4 +1,4 @@
-# GET /api/parseagegatecookie/
+# GET /api/parseagegatecookie
 
 ## Rate limits
 > *No known rate limit*
@@ -17,7 +17,6 @@
 > |:---|:---|:---|:---|
 > | `cookie` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
@@ -26,7 +25,6 @@
 > | `month` | number | `TODO` |
 > | `day` | string | `TODO` |
 > | `year` | string | `TODO` |
-
 
 ## Example
 ```

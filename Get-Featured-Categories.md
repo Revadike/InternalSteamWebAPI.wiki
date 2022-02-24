@@ -1,6 +1,8 @@
 # GET /api/featuredcategories
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: `TODO`
 > 

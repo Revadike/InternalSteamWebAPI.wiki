@@ -1,6 +1,8 @@
 # GET /actions/GetNotificationCounts
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: `TODO`
 > 
@@ -9,10 +11,6 @@
 > **Host**: `steamcommunity.com`
 > 
 > **Path**: `/actions/GetNotificationCounts`
-> 
-> **Query Parameters**:
-> | **Name** | **Type** | **Required** | **Description** |
-> |:---|:---|:---|:---|
 
 ## Response
 > ### 200 OK

@@ -1,6 +1,8 @@
 # GET /tagdata/myfrequenttags
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: Yes
 > 

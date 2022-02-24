@@ -27,7 +27,6 @@
 > | `[]cityid` | number | `TODO` |
 > | `[]cityname` | string | `TODO` |
 
-
 ## Example
 ```
 GET https://steamcommunity.com/actions/QueryLocations/US/AK

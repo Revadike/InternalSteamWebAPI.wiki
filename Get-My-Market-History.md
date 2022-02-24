@@ -19,7 +19,6 @@
 > | `start` | string | `TODO` | `TODO` |
 > | `count` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
@@ -7558,7 +7557,6 @@
 > | `listings.3450299232711152938.asset.id` | string | `TODO` |
 > | `listings.3450299232711152938.asset.amount` | string | `TODO` |
 > | `listings.3450299232711152938.original_price` | number | `TODO` |
-
 
 ## Example
 ```

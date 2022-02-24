@@ -1,4 +1,4 @@
-# GET /api/getgenrelist/
+# GET /api/getgenrelist
 
 ## Rate limits
 > *No known rate limit*
@@ -15,9 +15,8 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
-
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 
 ## Response
 > ### 200 OK
@@ -30,7 +29,6 @@
 > | `genres[].items[].type` | number | `TODO` |
 > | `genres[].items[].id` | number | `TODO` |
 > | `status` | number | `TODO` |
-
 
 ## Example
 ```

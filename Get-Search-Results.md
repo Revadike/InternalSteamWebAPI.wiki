@@ -1,4 +1,4 @@
-# GET /search/results/
+# GET /search/results
 
 ## Rate limits
 > *No known rate limit*
@@ -23,7 +23,6 @@
 > | `sort_by` | string | No | Determine the ordering. |
 > | `json` | number | No | Determines whether returned JSON data is an HTML string or JSON. Either `0` (default), or `1`. |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
@@ -32,7 +31,6 @@
 > | `items[]` | array | `TODO` |
 > | `items[].name` | string | `TODO` |
 > | `items[].logo` | string | `TODO` |
-
 
 ## Example
 ```

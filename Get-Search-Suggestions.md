@@ -15,10 +15,10 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 > | `realm` | string | `TODO` | `TODO` |
-> | `origin` | string | `TODO` | `TODO` |
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 > | `f` | string | `TODO` | `TODO` |
 > | `term` | string | `TODO` | `TODO` |
 > | `require_type` | string | `TODO` | `TODO` |

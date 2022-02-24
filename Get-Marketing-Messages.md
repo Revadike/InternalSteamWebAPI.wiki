@@ -1,4 +1,4 @@
-# GET /api/messages/
+# GET /api/messages
 
 ## Rate limits
 > *No known rate limit*
@@ -15,10 +15,9 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 > | `gids` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
@@ -37,7 +36,6 @@
 > | `[]mac` | boolean | `TODO` |
 > | `[]linux` | boolean | `TODO` |
 > | `[]full_gamepad` | boolean | `TODO` |
-
 
 ## Example
 ```

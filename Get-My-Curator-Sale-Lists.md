@@ -17,16 +17,14 @@
 > |:---|:---|:---|:---|
 > | `clan_account_id` | string | `TODO` | `TODO` |
 > | `clan_event_gid` | string | `TODO` | `TODO` |
-> | `origin` | string | `TODO` | `TODO` |
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 > | `curator_clan_account_followed` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `success` | number | `TODO` |
-
 
 ## Example
 ```

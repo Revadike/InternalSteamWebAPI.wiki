@@ -1,4 +1,4 @@
-# GET /api/gettransactionprice/
+# GET /api/gettransactionprice
 
 ## Rate limits
 > *No known rate limit*
@@ -15,10 +15,9 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 > | `transid` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
@@ -27,7 +26,6 @@
 > | `success` | number | `TODO` |
 > | `purchaseresultdetail` | number | `TODO` |
 > | `ssa_last_updated` | string | `TODO` |
-
 
 ## Example
 ```

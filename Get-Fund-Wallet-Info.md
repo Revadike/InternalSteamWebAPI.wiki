@@ -1,4 +1,4 @@
-# GET /api/getfundwalletinfo/
+# GET /api/getfundwalletinfo
 
 ## Rate limits
 > *No known rate limit*
@@ -15,9 +15,8 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
-
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 
 ## Response
 > ### 200 OK
@@ -33,7 +32,6 @@
 > | `user_wallet` | object | `TODO` |
 > | `user_wallet.amount` | string | `TODO` |
 > | `user_wallet.currency` | string | `TODO` |
-
 
 ## Example
 ```

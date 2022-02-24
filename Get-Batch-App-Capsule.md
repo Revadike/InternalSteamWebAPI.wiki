@@ -16,9 +16,9 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `appids` | string | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
-> | `origin` | string | `TODO` | `TODO` |
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 
 ## Response
 > ### 200 OK

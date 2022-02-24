@@ -1,4 +1,4 @@
-# GET /events/ajaxgetadjacentpartnerevents/
+# GET /events/ajaxgetadjacentpartnerevents
 
 ## Rate limits
 > *No known rate limit*
@@ -16,8 +16,7 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `clan_accountid` | string | `TODO` | `TODO` |
-> | `appid` | string | `TODO` | `TODO` |
-
+> | `appid` | number | `TODO` | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 
 ## Response
 > ### 200 OK
@@ -87,7 +86,6 @@
 > | `events[].comment_type` | string | `TODO` |
 > | `events[].gidfeature` | string | `TODO` |
 > | `events[].gidfeature2` | string | `TODO` |
-
 
 ## Example
 ```

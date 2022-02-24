@@ -1,4 +1,4 @@
-# GET /api/getcart/
+# GET /api/getcart
 
 ## Rate limits
 > *No known rate limit*
@@ -15,10 +15,9 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 > | `cart` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
@@ -38,7 +37,6 @@
 > | `cart.enable_self_purchase` | boolean | `TODO` |
 > | `cart.enable_gift_purchase` | boolean | `TODO` |
 > | `success` | boolean | `TODO` |
-
 
 ## Example
 ```

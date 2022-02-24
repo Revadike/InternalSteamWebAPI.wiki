@@ -1,6 +1,8 @@
 # GET /profiles/:steamid/ajaxgetappagegatesbypassed
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: Yes
 > 

@@ -1,4 +1,4 @@
-# GET /api/gettransactionstatus/
+# GET /api/gettransactionstatus
 
 ## Rate limits
 > *No known rate limit*
@@ -15,10 +15,9 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 > | `transid` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
@@ -31,7 +30,6 @@
 > | `total.final` | number | `TODO` |
 > | `total.initial` | number | `TODO` |
 > | `payment_method` | number | `TODO` |
-
 
 ## Example
 ```

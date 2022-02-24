@@ -22,14 +22,12 @@
 > | `start` | string | `TODO` | `TODO` |
 > | `count` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `stop` | boolean | `TODO` |
 > | `success` | boolean | `TODO` |
-
 
 ## Example
 ```

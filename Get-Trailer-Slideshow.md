@@ -1,4 +1,4 @@
-# GET /api/trailerslideshow/
+# GET /api/trailerslideshow
 
 ## Rate limits
 > *No known rate limit*
@@ -15,9 +15,8 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
-
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 
 ## Response
 > ### 200 OK
@@ -46,7 +45,6 @@
 > | `movies[].target.linux_available` | boolean | `TODO` |
 > | `movies[].target.streamingvideo_available` | boolean | `TODO` |
 > | `movies[].target.header_image` | string | `TODO` |
-
 
 ## Example
 ```

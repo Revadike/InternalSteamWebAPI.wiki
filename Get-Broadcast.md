@@ -1,4 +1,4 @@
-# GET /broadcast/getbroadcastinfo/
+# GET /broadcast/getbroadcastinfo
 
 ## Rate limits
 > *No known rate limit*
@@ -19,7 +19,6 @@
 > | `broadcastid` | string | `TODO` | `TODO` |
 > | `location` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
@@ -37,7 +36,6 @@
 > | `update_interval` | number | `TODO` |
 > | `is_online` | boolean | `TODO` |
 > | `is_replay` | number | `TODO` |
-
 
 ## Example
 ```

@@ -1,4 +1,4 @@
-# GET /curator/:clanid/ajaxgetfilteredrecommendations/
+# GET /curator/:clanid/ajaxgetfilteredrecommendations
 
 ## Rate limits
 > *No known rate limit*
@@ -25,7 +25,6 @@
 > | `curations` | string | `TODO` | `TODO` |
 > | `reset` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
@@ -38,7 +37,6 @@
 > | `rgFacets` | string | `TODO` |
 > | `bFiltering` | boolean | `TODO` |
 > | `apptypeoverride` | string | `TODO` |
-
 
 ## Example
 ```

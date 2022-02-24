@@ -17,8 +17,7 @@
 > |:---|:---|:---|:---|
 > | `broadcastaccountid` | string | `TODO` | `TODO` |
 > | `viewer_token` | string | `TODO` | `TODO` |
-> | `origin` | string | `TODO` | `TODO` |
-
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 
 ## Response
 > ### 200 OK
@@ -29,7 +28,6 @@
 > | `ipaslong` | number | `TODO` |
 > | `viewer_token` | string | `TODO` |
 > | `cdn_auth_url_parameters` | object | `TODO` |
-
 
 ## Example
 ```

@@ -11,11 +11,6 @@
 > **Host**: `steamcommunity.com`
 > 
 > **Path**: `/textfilter/ajaxgetfriendslist`
-> 
-> **Query Parameters**:
-> | **Name** | **Type** | **Required** | **Description** |
-> |:---|:---|:---|:---|
-
 
 ## Response
 > ### 200 OK
@@ -27,7 +22,6 @@
 > | `friendslist.friends[]` | array | `TODO` |
 > | `friendslist.friends[].ulfriendid` | string | `TODO` |
 > | `friendslist.friends[].efriendrelationship` | number | `TODO` |
-
 
 ## Example
 ```

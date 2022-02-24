@@ -1,4 +1,4 @@
-# GET /contenthub/querypaginated/tags/TopRated/render/
+# GET /contenthub/querypaginated/tags/TopRated/render
 
 ## Rate limits
 > *No known rate limit*
@@ -18,12 +18,11 @@
 > | `query` | string | `TODO` | `TODO` |
 > | `start` | string | `TODO` | `TODO` |
 > | `count` | string | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 > | `v` | string | `TODO` | `TODO` |
 > | `tag` | string | `TODO` | `TODO` |
 > | `tagid` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
@@ -231,7 +230,6 @@
 > | `rgSolrFacetCounts.1084988` | string | `TODO` |
 > | `rgSolrFacetCounts.1091588` | string | `TODO` |
 > | `results_html` | string | `TODO` |
-
 
 ## Example
 ```

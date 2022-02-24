@@ -1,6 +1,8 @@
 # GET /saleaction/ajaxgetsaledynamicappquery
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: `TODO`
 > 
@@ -13,8 +15,8 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
 > | `clanAccountID` | number | `TODO` | `TODO` |
 > | `clanAnnouncementGID` | number | `TODO` | `TODO` |
 > | `flavor` | string | `TODO` | `TODO` |
@@ -23,7 +25,7 @@
 > | `count` | number | `TODO` | `TODO` |
 > | `tabuniqueid` | number | `TODO` | `TODO` |
 > | `return_capsules` | boolean | `TODO` | `TODO` |
-> | `origin` | string | `TODO` | `TODO` |
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 > | `bForceUseSaleTag` | boolean | `TODO` | `TODO` |
 > | `strContentHub` | string | `TODO` | `TODO` |
 > | `bRequestFacetCounts` | boolean | `TODO` | `TODO` |

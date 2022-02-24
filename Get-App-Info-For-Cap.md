@@ -15,18 +15,17 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `appid` | string | `TODO` | `TODO` |
+> | `appid` | number | `TODO` | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 > | `feature` | string | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
-> | `origin` | string | `TODO` | `TODO` |
-
+> | `cc` | string | `TODO` | Country code |
+> | `l` | string | `TODO` | Language |
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `appid` | number | `TODO` |
+> | `appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 > | `capsule` | string | `TODO` |
 > | `main_capsule` | string | `TODO` |
 > | `tiny_capsule` | string | `TODO` |
@@ -202,7 +201,6 @@
 > | `creator_list[].clan_account_id` | number | `TODO` |
 > | `creator_list[].type` | string | `TODO` |
 > | `creator_list[].hidden` | boolean | `TODO` |
-
 
 ## Example
 ```

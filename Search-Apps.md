@@ -1,6 +1,8 @@
 # GET /actions/SearchApps/:query
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: No
 > 

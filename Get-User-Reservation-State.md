@@ -18,7 +18,6 @@
 > | `rgReservationPackageIDs` | string | `TODO` | `TODO` |
 > | `rgDepositPackageIDs` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
@@ -43,7 +42,6 @@
 > | `rgDepositPackageInfo[].strLocalizedMessage` | string | `TODO` |
 > | `unReserveAppID` | number | `TODO` |
 > | `success` | number | `TODO` |
-
 
 ## Example
 ```

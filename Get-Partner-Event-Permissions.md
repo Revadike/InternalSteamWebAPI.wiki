@@ -1,6 +1,8 @@
 # GET /gid/:gid/ajaxgetpartnereventpermissions/
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: Yes
 > 
@@ -14,10 +16,6 @@
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | :gid | `TODO` | `TODO` |
-> 
-> **Query Parameters**:
-> | **Name** | **Type** | **Required** | **Description** |
-> |:---|:---|:---|:---|
 
 ## Response
 > ### 200 OK

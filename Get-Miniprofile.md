@@ -1,6 +1,8 @@
 # GET /miniprofile/:accountid/json/
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: No
 > 

@@ -1,4 +1,4 @@
-# GET /broadcast/ajaxgetpopularpartnerbroadcasts/
+# GET /broadcast/ajaxgetpopularpartnerbroadcasts
 
 ## Rate limits
 > *No known rate limit*
@@ -20,7 +20,6 @@
 > | `genreid` | string | `TODO` | `TODO` |
 > | `categoryid` | string | `TODO` | `TODO` |
 > | `maxbroadcasts` | string | `TODO` | `TODO` |
-
 
 ## Response
 > ### 200 OK
@@ -326,7 +325,6 @@
 > | `rgAppData.1592110.has_live_broadcast` | boolean | `TODO` |
 > | `rgAppData.1592110.coming_soon` | boolean | `TODO` |
 > | `rgAppData.1592110.localized` | boolean | `TODO` |
-
 
 ## Example
 ```

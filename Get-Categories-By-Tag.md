@@ -11,11 +11,6 @@
 > **Host**: `steamcommunity.com`
 > 
 > **Path**: `/sale/ajaxgetcategoriesbytag`
-> 
-> **Query Parameters**:
-> | **Name** | **Type** | **Required** | **Description** |
-> |:---|:---|:---|:---|
-
 
 ## Response
 > ### 200 OK
@@ -24,7 +19,6 @@
 > | `rgCategoriesByTag` | object | `TODO` |
 > | `rgCategoriesByTag.:tagid[]` | array | `TODO` |
 > | `success` | number | `TODO` |
-
 
 ## Example
 ```

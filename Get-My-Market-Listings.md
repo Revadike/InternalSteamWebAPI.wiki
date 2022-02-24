@@ -17,7 +17,6 @@
 > |:---|:---|:---|:---|
 > | `norender` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
@@ -419,7 +418,6 @@
 > | `listings_on_hold[]` | array | `TODO` |
 > | `listings_to_confirm[]` | array | `TODO` |
 > | `buy_orders[]` | array | `TODO` |
-
 
 ## Example
 ```

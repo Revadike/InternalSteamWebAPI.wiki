@@ -1,6 +1,8 @@
 # GET /actions/GameAvatars/
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: No
 > 

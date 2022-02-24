@@ -1,6 +1,8 @@
 # GET /textfilter/gettextfilterdictionary
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
 > **Authenticated**: `TODO`
 > 
@@ -16,7 +18,7 @@
 > | `type` | string | `TODO` | `TODO` |
 > | `language` | string | `TODO` | `TODO` |
 > | `v` | string | `TODO` | `TODO` |
-> | `origin` | string | `TODO` | `TODO` |
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 
 ## Response
 > ### 200 OK

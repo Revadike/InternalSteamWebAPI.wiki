@@ -18,7 +18,6 @@
 > | `select_primary` | string | `TODO` | `TODO` |
 > | `json` | string | `TODO` | `TODO` |
 
-
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
@@ -26,7 +25,6 @@
 > | `[]steamid` | string | `TODO` |
 > | `[]name` | string | `TODO` |
 > | `[]avatarHash` | string | `TODO` |
-
 
 ## Example
 ```

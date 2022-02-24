@@ -1,4 +1,4 @@
-# GET /api/storesearch/
+# GET /api/storesearch
 
 ## Rate limits
 > *No known rate limit*
@@ -16,9 +16,8 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `term` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | `TODO` |
-
+> | `l` | string | `TODO` | Language |
+> | `cc` | string | `TODO` | Country code |
 
 ## Response
 > ### 200 OK
@@ -40,7 +39,6 @@
 > | `items[].platforms.mac` | boolean | `TODO` |
 > | `items[].platforms.linux` | boolean | `TODO` |
 > | `items[].streamingvideo` | boolean | `TODO` |
-
 
 ## Example
 ```
