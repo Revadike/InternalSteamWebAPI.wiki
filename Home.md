@@ -14,7 +14,7 @@ ajaxgetmycuratorsalelists
  * GET [/actions/ajaxgetstorecategories](/Revadike/InternalSteamWebAPI/wiki/Get-Store-Categories)
  * GET [/actions/ajaxgetstoretags](/Revadike/InternalSteamWebAPI/wiki/Get-Store-Tags)
  * GET /actions/ajaxgetwatchvodtoken
- * GET /actions/ajaxlistfriends
+ * GET [/actions/ajaxlistfriends](/Revadike/InternalSteamWebAPI/wiki/List-Friends) ([*](#documentation))
  * GET [/actions/ajaxresolvebundles](/Revadike/InternalSteamWebAPI/wiki/Resolve-Bundles)
  * GET [/actions/ajaxresolvepackages](/Revadike/InternalSteamWebAPI/wiki/Resolve-Packages)
  * GET /actions/ajaxresolvesubscriptions
