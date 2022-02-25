@@ -1,18 +1,16 @@
 # GET /saleaction/ajaxgetuserdeckcompatcounts
+
 ## Rate limits
 > *No known rate limit*
+
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
 > **Host**: `store.steampowered.com`
 > 
 > **Path**: `/saleaction/ajaxgetuserdeckcompatcounts`
-> 
-> **Query Parameters**:
-> | **Name** | **Type** | **Required** | **Description** |
-> |:---|:---|:---|:---|
 
 ## Response
 > ### 200 OK
