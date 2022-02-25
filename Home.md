@@ -151,7 +151,7 @@ ajaxgetmycuratorsalelists
  * GET /saleaction/ajaxgetsaletags
  * GET /saleaction/ajaxgetsaletagsrecommendation
  * GET /saleaction/ajaxgetsoundtracksonsale
- * GET /saleaction/ajaxgetuserdeckcompatcounts
+ * GET [/saleaction/ajaxgetuserdeckcompatcounts](/Revadike/InternalSteamWebAPI/wiki/Get-Deck-Compatibility-Counts)
  * GET /saleaction/ajaxgetuserdeckcompatlist
  * GET /saleaction/ajaxgetwishlistonsale
  * GET /saleaction/ajaxrecenttaggedsaleevents
