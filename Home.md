@@ -7,7 +7,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
 # Documentation
 
 *Requires session to be authenticated / logged in to Steam
-
+ajaxgetmycuratorsalelists
  * GET [/about/stats](/Revadike/InternalSteamWebAPI/wiki/Get-About-Stats)
  * GET /actions/ajaxgetdiscounts
  * GET /actions/ajaxgetgoldenprofiledata
@@ -57,6 +57,9 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/broadcast/ajaxgetbatchappcapsuleinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Batch-App-Capsule)
  * GET [/broadcast/ajaxgetpopularpartnerbroadcasts](/Revadike/InternalSteamWebAPI/wiki/Get-Popular-Partner-Broadcasts)
  * GET [/broadcast/ajaxgetstreamersforpage](/Revadike/InternalSteamWebAPI/wiki/Get-Streamers-For-Page)
+ * GET /broadcast/ajaxgetstreamersforpreview
+ * GET /broadcast/ajaxgettopntagsforappbatch
+ * GET /broadcast/ajaxgetuserbroadcastpreferences
  * GET [/broadcast/getbroadcastinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast)
  * GET [/broadcast/getbroadcastmpd](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Status) ([*](#documentation))
  * GET [/broadcast/getbroadcastviewers](/Revadike/InternalSteamWebAPI/wiki/Get-Broadcast-Viewers)
@@ -87,10 +90,12 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /comment/Recommendation/hideandreport/:steamid/:appid
  * GET /comment/Recommendation/post/:steamid/:appid
  * GET /comment/Recommendation/render/:steamid/:appid
+ * GET /contenthub/ajaxgetcategoryimages
  * GET /contenthub/ajaxgetcontenthubdata
  * GET [/contenthub/querypaginated/tags/:tab/render](/Revadike/InternalSteamWebAPI/wiki/Get-Content-Hub-Page)
  * GET /curator/:clanid/ajaxgetcreatorhomeinfo
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](/Revadike/InternalSteamWebAPI/wiki/Get-Filtered-Recommendations)
+ * GET /curators/ajaxfindcuratorlists
  * GET [/curators/ajaxgetcurators](/Revadike/InternalSteamWebAPI/wiki/Get-Curators)
  * GET [/curators/ajaxgetmycuratorsalelists](/Revadike/InternalSteamWebAPI/wiki/Get-My-Curator-Sale-Lists)
  * GET [/default/home_additional](/Revadike/InternalSteamWebAPI/wiki/Get-Additional-Home-Info)
