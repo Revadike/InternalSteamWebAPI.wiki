@@ -9,10 +9,15 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
 *Requires session to be authenticated / logged in to Steam
 
  * GET [/about/stats](/Revadike/InternalSteamWebAPI/wiki/Get-About-Stats)
+ * GET /actions/ajaxgetdiscounts
+ * GET /actions/ajaxgetgoldenprofiledata
  * GET [/actions/ajaxgetstorecategories](/Revadike/InternalSteamWebAPI/wiki/Get-Store-Categories)
  * GET [/actions/ajaxgetstoretags](/Revadike/InternalSteamWebAPI/wiki/Get-Store-Tags)
+ * GET /actions/ajaxgetwatchvodtoken
+ * GET /actions/ajaxlistfriends
  * GET [/actions/ajaxresolvebundles](/Revadike/InternalSteamWebAPI/wiki/Resolve-Bundles)
  * GET [/actions/ajaxresolvepackages](/Revadike/InternalSteamWebAPI/wiki/Resolve-Packages)
+ * GET /actions/ajaxresolvesubscriptions
  * GET [/actions/ajaxresolveusers](/Revadike/InternalSteamWebAPI/wiki/Resolve-Users)
  * GET [/actions/EmoticonData](/Revadike/InternalSteamWebAPI/wiki/Get-Emoticon-Data)
  * GET [/actions/GameAvatars](/Revadike/InternalSteamWebAPI/wiki/Get-Game-Avatars)
@@ -92,10 +97,18 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/dynamicstore/userdata](/Revadike/InternalSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#documentation))
  * GET [/economy/emoticonhoverjson/:emoticon_name](/Revadike/InternalSteamWebAPI/wiki/Get-Emoticon-Details)
  * GET [/events/ajaxgetadjacentpartnerevents](/Revadike/InternalSteamWebAPI/wiki/Get-Adjacent-Partner-Events)
+ * GET /events/ajaxgetbatchedpartnerevent
  * GET [/events/ajaxgetbesteventsforuser](/Revadike/InternalSteamWebAPI/wiki/Get-Best-Events-For-User) ([*](#documentation))
+ * GET /events/ajaxgetcreatorhomeidforapp
+ * GET /events/ajaxgetdynamiceventmetadata
  * GET [/events/ajaxgeteventdetails](/Revadike/InternalSteamWebAPI/wiki/Get-Event-Details)
+ * GET /events/ajaxgetnewscurators
  * GET [/events/ajaxgetpartnerevent](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event)
+ * GET /events/ajaxgetpartnereventspageable
+ * GET /events/ajaxgetrepostedevent
+ * GET /events/ajaxgettodayboundedevents
  * GET [/events/ajaxgetusereventcalendarrange](/Revadike/InternalSteamWebAPI/wiki/Get-User-Event-Calendar-Range)
+ * GET /events/ajaxrequestlocalization
  * GET /forum/:owner/General/gettopicdestinations
  * GET /forum/:owner/General/render/:gidfeature
  * GET [/gid/:groupid/ajaxgetpartnereventpermissions](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event-Permissions) ([*](#documentation))
@@ -120,9 +133,22 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/profiles/:steamid/ajaxgetusernews](/Revadike/InternalSteamWebAPI/wiki/Get-Friend-Activity) ([*](#documentation))
  * GET [/reservation/ajaxgetuserstate](/Revadike/InternalSteamWebAPI/wiki/Get-User-Reservation-State) ([*](#documentation))
  * GET [/sale/ajaxgetcategoriesbytag](/Revadike/InternalSteamWebAPI/wiki/Get-Categories-By-Tag)
+ * GET /saleaction/ajaxgetallitemsforsale
  * GET [/saleaction/ajaxgetdeckappcompatibilityreport](/Revadike/InternalSteamWebAPI/wiki/Get-Deck-Compatibility-Report)
  * GET [/saleaction/ajaxgetdemoevents](/Revadike/InternalSteamWebAPI/wiki/Get-Demo-Events)
+ * GET /saleaction/ajaxgetdlconsale
+ * GET /saleaction/ajaxgetdynamicreveals
+ * GET /saleaction/ajaxgetdynamicrevealspreview
+ * GET /saleaction/ajaxgetironsale
  * GET /saleaction/ajaxgetitemsincontenthub
+ * GET /saleaction/ajaxgetopendoor
+ * GET /saleaction/ajaxgetpricestops
+ * GET /saleaction/ajaxgetsaletags
+ * GET /saleaction/ajaxgetsaletagsrecommendation
+ * GET /saleaction/ajaxgetsoundtracksonsale
+ * GET /saleaction/ajaxgetuserdeckcompatcounts
+ * GET /saleaction/ajaxgetuserdeckcompatlist
+ * GET /saleaction/ajaxgetwishlistonsale
  * GET /saleaction/ajaxrecenttaggedsaleevents
  * GET [/saleaction/ajaxgetsaledynamicappquery](/Revadike/InternalSteamWebAPI/wiki/Get-Sale-Dynamic-App-Query)
  * GET [/search/results](/Revadike/InternalSteamWebAPI/wiki/Get-Search-Results)
@@ -150,6 +176,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * POST /api/removefromwishlist ([*](#documentation))
  * POST [/ajaxrequestplaytestaccess/:appid](/Revadike/InternalSteamWebAPI/wiki/Request-Playtest-Access) ([*](#documentation))
  * POST /checkout/inittransaction ([*](#documentation))
+ * POST /explore/followgame ([*](#documentation))
  * POST /friends/recommendgame ([*](#documentation))
  * POST [/checkout/addfreebundle/:bundleid](/Revadike/InternalSteamWebAPI/wiki/Request-Free-Bundle) ([*](#documentation))
  * POST [/checkout/addfreelicense/:packageid](/Revadike/InternalSteamWebAPI/wiki/Request-Free-Package) ([*](#documentation))
