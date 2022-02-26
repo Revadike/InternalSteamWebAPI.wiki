@@ -20,9 +20,10 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `appids` | string | Yes | CSV of Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) to return details of (max 100). |
+> | `client` | `TODO` | No | `TODO` |
 > | `filters` | string | No | CSV list of keys to return, e.g. `name,platforms,price_overview`.<br>The filter `basic` returns the following keys:<br><ul><li>`type`<li>`name`<li>`steam_appid`<li>`required_age`<li>`dlc`<li>`detailed_description`<li>`about_the_game`<li>`supported_languages`<li>`detailed_description`<li>`supported_languages`<li>`header_image`<li>`website`<li>`pc_requirements`<li>`mac_requirements`<li>`linux_requirements`</ul>Any key names except those listed under basic are acceptable as filter values.|
 > | `cc` | string | No | Country code |
-> | `l` | string | No | Language |
+> | `l`/`language` | string | No | Language |
 
 ## Response
 > ### 200 OK
