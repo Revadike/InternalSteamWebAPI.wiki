@@ -92,6 +92,8 @@ ajaxgetmycuratorsalelists
  * GET /comment/Recommendation/render/:steamid/:appid
  * GET /contenthub/ajaxgetcategoryimages
  * GET /contenthub/ajaxgetcontenthubdata
+ * GET /contenthub/ajaxgetcontenthubs
+ * GET /contenthub/ajaxgetcontenthubsections
  * GET [/contenthub/querypaginated/tags/:tab/render](/Revadike/InternalSteamWebAPI/wiki/Get-Content-Hub-Page)
  * GET /curator/:clanid/ajaxgetcreatorhomeinfo
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](/Revadike/InternalSteamWebAPI/wiki/Get-Filtered-Recommendations)
