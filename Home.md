@@ -160,6 +160,7 @@ ajaxgetmycuratorsalelists
  * GET /saleaction/ajaxgetwishlistonsale
  * GET /saleaction/ajaxrecenttaggedsaleevents
  * GET [/saleaction/ajaxgetsaledynamicappquery](/Revadike/InternalSteamWebAPI/wiki/Get-Sale-Dynamic-App-Query)
+ * GET /search/SearchCommunityAjax ([*](#documentation))
  * GET [/search/results](/Revadike/InternalSteamWebAPI/wiki/Get-Search-Results)
  * GET [/search/suggest](/Revadike/InternalSteamWebAPI/wiki/Get-Search-Suggestions)
  * GET [/sharedfiles/ajaxgetmaturecontentwarningdialog](/Revadike/InternalSteamWebAPI/wiki/Get-Mature-Content-Warning-Dialog)
