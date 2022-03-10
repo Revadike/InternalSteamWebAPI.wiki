@@ -11,6 +11,13 @@
 > **Host**: `steamcommunity.com`
 > 
 > **Path**: `/inventory/:steamid/:appid/:contextid`
+>
+> **Variables**:
+> | **Name** | **Type**  | **Description** |
+> |:---|:---|:---|
+> | `:steamid` | `TODO` | `TODO` |
+> | `:appid` | `TODO` | `TODO` |
+> | `:contextid` | `TODO` | `TODO` |
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
