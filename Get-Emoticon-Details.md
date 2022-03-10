@@ -15,7 +15,7 @@
 > **Variables**:
 > | **Name** | **Type**  | **Description** |
 > |:---|:---|:---|
-> | `:emoticon_name` | number | The name of the emoticon (without the colons) |
+> | `:emoticon_name` | string | The name of the emoticon (without the colons) |
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
