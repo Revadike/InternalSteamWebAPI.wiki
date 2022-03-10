@@ -1,4 +1,4 @@
-# GET /economy/emoticonhoverjson/steamthumbsdown
+# GET /economy/emoticonhoverjson/:emoticon_name
 
 ## Rate limits
 > *No known rate limit*
@@ -8,9 +8,14 @@
 > 
 > **Method**: `GET`
 > 
-> **Host**: `community.akamai.steamstatic.com`
+> **Host**: `steamcommunity.com` or `community.akamai.steamstatic.com`
 > 
-> **Path**: `/economy/emoticonhoverjson/steamthumbsdown`
+> **Path**: `/economy/emoticonhoverjson/:emoticon_name`
+> 
+> **Variables**:
+> | **Name** | **Type**  | **Description** |
+> |:---|:---|:---|
+> | `:emoticon_name` | number | The name of the emoticon (without the colons) |
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
