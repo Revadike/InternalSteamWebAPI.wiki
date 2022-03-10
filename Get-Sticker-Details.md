@@ -15,7 +15,7 @@
 > **Variables**:
 > | **Name** | **Type**  | **Description** |
 > |:---|:---|:---|
-> | `:sticker_name` | number | The name of the sticker |
+> | `:sticker_name` | string | The name of the sticker |
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
