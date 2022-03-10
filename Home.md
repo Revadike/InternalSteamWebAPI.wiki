@@ -105,6 +105,7 @@ ajaxgetmycuratorsalelists
  * GET [/dlc/:appid/ajaxgetdlclist](/Revadike/InternalSteamWebAPI/wiki/Get-DLC-List)
  * GET [/dynamicstore/userdata](/Revadike/InternalSteamWebAPI/wiki/Get-Dynamic-Store-User-Data) ([*](#documentation))
  * GET [/economy/emoticonhoverjson/:emoticon_name](/Revadike/InternalSteamWebAPI/wiki/Get-Emoticon-Details)
+ * GET [/economy/stickerjson/:sticker_name](/Revadike/InternalSteamWebAPI/wiki/Get-Sticker-Details)
  * GET [/events/ajaxgetadjacentpartnerevents](/Revadike/InternalSteamWebAPI/wiki/Get-Adjacent-Partner-Events)
  * GET /events/ajaxgetbatchedpartnerevent
  * GET [/events/ajaxgetbesteventsforuser](/Revadike/InternalSteamWebAPI/wiki/Get-Best-Events-For-User) ([*](#documentation))
