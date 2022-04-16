@@ -15,10 +15,10 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `packageids` | string | `TODO` | max 200 |
-> | `cc` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | `TODO` |
-> | `origin` | string | `TODO` | `TODO` |
+> | `packageids` | string | Yes | CSV of package ids (max 200) |
+> | `cc` | string | Yes | Country code |
+> | `l` | string | Yes | Language |
+> | `origin` | string | No | `TODO` |
 
 ## Response
 > ### 200 OK
