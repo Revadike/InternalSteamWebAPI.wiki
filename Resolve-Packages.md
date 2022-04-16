@@ -15,7 +15,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `packageids` | string | `TODO` | `TODO` |
+> | `packageids` | string | `TODO` | max 200 |
 > | `cc` | string | `TODO` | `TODO` |
 > | `l` | string | `TODO` | `TODO` |
 > | `origin` | string | `TODO` | `TODO` |
