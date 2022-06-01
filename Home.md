@@ -7,7 +7,6 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
 # Documentation
 
 *Requires session to be authenticated / logged in to Steam
-ajaxgetmycuratorsalelists
  * GET [/about/stats](/Revadike/InternalSteamWebAPI/wiki/Get-About-Stats)
  * GET /actions/ajaxgetdiscounts
  * GET /actions/ajaxgetgoldenprofiledata
