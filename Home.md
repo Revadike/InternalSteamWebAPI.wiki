@@ -142,6 +142,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/profiles/:steamid/ajaxgetbadgeinfo/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-Badge-Info) ([*](#documentation))
  * GET [/profiles/:steamid/ajaxgroupinvite](/Revadike/InternalSteamWebAPI/wiki/Get-Groups) ([*](#documentation))
  * GET [/profiles/:steamid/ajaxgetusernews](/Revadike/InternalSteamWebAPI/wiki/Get-Friend-Activity) ([*](#documentation))
+ * GET [/profiles/:steamid/inventory/json/:appid/:contextid](/Revadike/InternalSteamWebAPI/wiki/Get-Inventory-(Old))
  * GET [/reservation/ajaxgetuserstate](/Revadike/InternalSteamWebAPI/wiki/Get-User-Reservation-State) ([*](#documentation))
  * GET [/sale/ajaxgetcategoriesbytag](/Revadike/InternalSteamWebAPI/wiki/Get-Categories-By-Tag)
  * GET /saleaction/ajaxgetallitemsforsale
