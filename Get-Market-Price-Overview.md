@@ -1,8 +1,7 @@
 # GET /market/priceoverview
 
 ## Rate limits
-> *No known rate limit*
-
+> 20 / Per minute
 ## Request
 > **Authenticated**: No
 > 
