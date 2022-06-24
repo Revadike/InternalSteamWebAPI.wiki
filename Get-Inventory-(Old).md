@@ -22,6 +22,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
+> | `l` | string | No | Language |
 
 ## Response
 > ### 200 OK
@@ -29,50 +30,50 @@
 > |:---|:---|:---|
 > | `success` | boolean | `TODO` |
 > | `rgInventory` | object | `TODO` |
-> | `rgInventory[assetid].id` | string | `TODO` |
-> | `rgInventory[assetid].classid` | string | `TODO` |
-> | `rgInventory[assetid].instanceid` | string | `TODO` |
-> | `rgInventory[assetid].amount` | string | `TODO` |
-> | `rgInventory[assetid].hide_in_china` | number | `TODO` |
-> | `rgInventory[assetid].pos` | number | `TODO` |
+> | `rgInventory.:assetid.id` | string | `TODO` |
+> | `rgInventory.:assetid.classid` | string | `TODO` |
+> | `rgInventory.:assetid.instanceid` | string | `TODO` |
+> | `rgInventory.:assetid.amount` | string | `TODO` |
+> | `rgInventory.:assetid.hide_in_china` | number | `TODO` |
+> | `rgInventory.:assetid.pos` | number | `TODO` |
 > | `rgCurrency[]` | array | `TODO` |
 > | `rgDescriptions` | array | `TODO` |
 > | `rgDescriptions` | object | `TODO` |
-> | `rgDescriptions[assetid_instanceid].appid` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].classid` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].instanceid` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].icon_url` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].icon_url_large` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].icon_drag_url` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].name` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].market_hash_name` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].market_name` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].name_color` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].background_color` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].type` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].tradable` | number | `TODO` |
-> | `rgDescriptions[assetid_instanceid].marketable` | number | `TODO` |
-> | `rgDescriptions[assetid_instanceid].commodity` | number | `TODO` |
-> | `rgDescriptions[assetid_instanceid].market_tradable_restriction` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].descriptions[]` | array | `TODO` |
-> | `rgDescriptions[assetid_instanceid].descriptions[].type` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].descriptions[].value` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].descriptions[].color` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].descriptions[].app_data` | object | `TODO` |
-> | `rgDescriptions[assetid_instanceid].descriptions[].app_data.def_index` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].owner_descriptions` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].actions[]` | array | `TODO` |
-> | `rgDescriptions[assetid_instanceid].actions[].name` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].actions[].link` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].market_actions[]` | array | `TODO` |
-> | `rgDescriptions[assetid_instanceid].market_actions[].name` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].market_actions[].link` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].tags[]` | array | `TODO` |
-> | `rgDescriptions[assetid_instanceid].tags[].internal_name` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].tags[].name` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].tags[].category` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].tags[].category_name` | string | `TODO` |
-> | `rgDescriptions[assetid_instanceid].tags[].color` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.appid` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.classid` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.instanceid` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.icon_url` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.icon_url_large` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.icon_drag_url` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.name` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.market_hash_name` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.market_name` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.name_color` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.background_color` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.type` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.tradable` | number | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.marketable` | number | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.commodity` | number | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.market_tradable_restriction` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.descriptions[]` | array | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.descriptions[].type` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.descriptions[].value` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.descriptions[].color` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.descriptions[].app_data` | object | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.descriptions[].app_data.def_index` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.owner_descriptions` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.actions[]` | array | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.actions[].name` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.actions[].link` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.market_actions[]` | array | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.market_actions[].name` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.market_actions[].link` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.tags[]` | array | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.tags[].internal_name` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.tags[].name` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.tags[].category` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.tags[].category_name` | string | `TODO` |
+> | `rgDescriptions.:assetid_instanceid.tags[].color` | string | `TODO` |
 > | `more` | boolean | `TODO` |
 > | `more_start` | number | `TODO` |
 
