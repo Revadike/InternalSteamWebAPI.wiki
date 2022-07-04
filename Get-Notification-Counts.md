@@ -16,17 +16,17 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `notifications` | object | `Related to` |
-> | `notifications.1` | number | `Trade offers` |
-> | `notifications.2` | number | `Games notification (turns waiting)` |
-> | `notifications.3` | number | `Community messages` |
-> | `notifications.4` | number | `New comments` |
-> | `notifications.5` | number | `Inventory` |
-> | `notifications.6` | number | `Invites` |
-> | `notifications.8` | number | `Gifts` |
-> | `notifications.9` | number | `Chat messages` |
-> | `notifications.10` | number | `Replies from Steam Support` |
-> | `notifications.11` | number | `Account warning or alert` |
+> | `notifications` | object | `N/A` |
+> | `notifications.1` | number | Trade offers |
+> | `notifications.2` | number | Games notification (turns waiting) |
+> | `notifications.3` | number | Community messages |
+> | `notifications.4` | number | New comments |
+> | `notifications.5` | number | Inventory |
+> | `notifications.6` | number | Invites |
+> | `notifications.8` | number | Gifts |
+> | `notifications.9` | number | Chat messages |
+> | `notifications.10` | number | Replies from Steam Support |
+> | `notifications.11` | number | Account warning or alert |
 
 ## Example
 ```
