@@ -118,6 +118,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /events/ajaxgettodayboundedevents
  * GET [/events/ajaxgetusereventcalendarrange](/Revadike/InternalSteamWebAPI/wiki/Get-User-Event-Calendar-Range)
  * GET /events/ajaxrequestlocalization
+ * GET [/explore/ajaxgetstorerelevancedata](/Revadike/InternalSteamWebAPI/wiki/Get-Store-Relevancy-Data) ([*](#documentation))
  * GET /forum/:owner/General/gettopicdestinations
  * GET /forum/:owner/General/render/:gidfeature
  * GET /friends/frienddata ([*](#documentation))
