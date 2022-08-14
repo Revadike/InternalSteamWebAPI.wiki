@@ -17,6 +17,8 @@
 > |:---|:---|:---|:---|
 > | `uniqueid_list` | string | true | A comma delimited list of the event IDs to fetch |
 > | `clanid_list` | string | true | The 32 bit IDs of the clans that that the events are in |
+> | `lang_list` | string | false | TODO |
+> | `origin` | string | false | TODO |
 
 ## Response
 > ### 200 OK
