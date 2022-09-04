@@ -121,7 +121,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/explore/ajaxgetstorerelevancedata](/Revadike/InternalSteamWebAPI/wiki/Get-Store-Relevancy-Data) ([*](#documentation))
  * GET /forum/:owner/General/gettopicdestinations
  * GET /forum/:owner/General/render/:gidfeature
- * GET /friends/frienddata ([*](#documentation))
+ * GET [/friends/frienddata](/Revadike/InternalSteamWebAPI/wiki/Get-Friend-Data) ([*](#documentation))
  * GET [/gid/:groupid/ajaxgetpartnereventpermissions](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event-Permissions) ([*](#documentation))
  * GET [/gid/:groupid/ajaxgetvanityandclanid](/Revadike/InternalSteamWebAPI/wiki/Get-Vanity-And-Clanid)
  * GET [/inventory/:steamid/:appid/:contextid](/Revadike/InternalSteamWebAPI/wiki/Get-Inventory)
