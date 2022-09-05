@@ -15,16 +15,17 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
+> | `u` | number | No | Steam account ID |
 
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `number[]` | array | `TODO` |
-> | `number[].steamid` | string | `TODO` |
-> | `number[].minutes_played` | number | `TODO` |
-> | `number[].type` | number | `TODO` |
+> | `:appid[]` | array | `TODO` |
+> | `:appid[].steamid` | string | `TODO` |
+> | `:appid[].minutes_played` | number | `TODO` |
+> | `:appid[].type` | number | `TODO` |
 
 ## Example
 ```
