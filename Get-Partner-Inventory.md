@@ -14,7 +14,7 @@
 >
 > **Headers**:
 > | **Name** | **Required** | **Description** |
-> |:---|:---|:---|:---|
+> |:---|:---|:---|
 > | `referer` | Yes | Use `https://steamcommunity.com/tradeoffer/new/` as value (mandatory) |
 > 
 > **Query Parameters**:
