@@ -69,6 +69,12 @@
 > | `more` | boolean | `TODO` |
 > | `more_start` | boolean | `TODO` |
 
+> ### 401 Unauthorized
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `success` | boolean | `TODO` |
+> | `error` | string | `TODO` |
+
 ## Example
 ```
 GET https://steamcommunity.com/tradeoffer/new/partnerinventory?sessionid=a0b1c2d3e4f5g6h7i8j9klmn&appid=753&partner=76561198042965266&start=0&contextid=1
