@@ -8,8 +8,10 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
 
 *Requires session to be authenticated / logged in to Steam
  * GET [/about/stats](/Revadike/InternalSteamWebAPI/wiki/Get-About-Stats)
+ * GET /actions/ajaxgetbadgeinfo
  * GET /actions/ajaxgetdiscounts
  * GET /actions/ajaxgetgoldenprofiledata
+ * GET /actions/ajaxgetmyannouncementvote
  * GET [/actions/ajaxgetstorecategories](/Revadike/InternalSteamWebAPI/wiki/Get-Store-Categories)
  * GET [/actions/ajaxgetstoretags](/Revadike/InternalSteamWebAPI/wiki/Get-Store-Tags)
  * GET /actions/ajaxgetwatchvodtoken
@@ -93,6 +95,8 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /contenthub/ajaxgetcontenthubdata
  * GET /contenthub/ajaxgetcontenthubs
  * GET /contenthub/ajaxgetcontenthubsections
+ * GET /contenthub/ajaxgetcontenthubspecials
+ * GET /contenthub/ajaxgetsalepagediscountsummary
  * GET [/contenthub/querypaginated/tags/:tab/render](/Revadike/InternalSteamWebAPI/wiki/Get-Content-Hub-Page)
  * GET /curator/:clanid/ajaxgetcreatorhomeinfo
  * GET [/curator/:clanid/ajaxgetfilteredrecommendations](/Revadike/InternalSteamWebAPI/wiki/Get-Filtered-Recommendations)
@@ -122,6 +126,8 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /forum/:owner/General/gettopicdestinations
  * GET /forum/:owner/General/render/:gidfeature
  * GET [/friends/frienddata](/Revadike/InternalSteamWebAPI/wiki/Get-Friend-Data) ([*](#documentation))
+ * GET /gid/:groupid/ajaxgetappbranches
+ * GET /gid/:groupid/ajaxgetappvisibilityrounds
  * GET [/gid/:groupid/ajaxgetpartnereventpermissions](/Revadike/InternalSteamWebAPI/wiki/Get-Partner-Event-Permissions) ([*](#documentation))
  * GET [/gid/:groupid/ajaxgetvanityandclanid](/Revadike/InternalSteamWebAPI/wiki/Get-Vanity-And-Clanid)
  * GET [/inventory/:steamid/:appid/:contextid](/Revadike/InternalSteamWebAPI/wiki/Get-Inventory)
@@ -137,6 +143,11 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/market/recent](/Revadike/InternalSteamWebAPI/wiki/Get-Recent-Market-Listings)
  * GET [/market/search/render](/Revadike/InternalSteamWebAPI/wiki/Search-Market)
  * GET [/miniprofile/:accountid/json](/Revadike/InternalSteamWebAPI/wiki/Get-miniprofile)
+ * GET /mobileconf/ajaxop
+ * GET /mobileconf/detailspage
+ * GET /mobileconf/getlist
+ * GET /mobileconf/multiajaxop
+ * GET /points/ajaxgeteventdetails
  * GET [/points/heroimage](/Revadike/InternalSteamWebAPI/wiki/Get-Hero-Image)
  * GET [/pointssummary/ajaxgetasyncconfig](/Revadike/InternalSteamWebAPI/wiki/Get-Points-Summary-Config) ([*](#documentation))
  * GET [/profiles/:steamid/ajaxgetappagegatesbypassed](/Revadike/InternalSteamWebAPI/wiki/Get-App-Age-Gates-Bypassed) ([*](#documentation))
@@ -146,6 +157,8 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/profiles/:steamid/inventory/json/:appid/:contextid](/Revadike/InternalSteamWebAPI/wiki/Get-Inventory-(Old))
  * GET [/reservation/ajaxgetuserstate](/Revadike/InternalSteamWebAPI/wiki/Get-User-Reservation-State) ([*](#documentation))
  * GET [/sale/ajaxgetcategoriesbytag](/Revadike/InternalSteamWebAPI/wiki/Get-Categories-By-Tag)
+ * GET /sale/ajaxgetcommunityitemsfordrops
+ * GET /sale/ajaxoptinsummary
  * GET /saleaction/ajaxgetallitemsforsale
  * GET [/saleaction/ajaxgetdeckappcompatibilityreport](/Revadike/InternalSteamWebAPI/wiki/Get-Deck-Compatibility-Report)
  * GET [/saleaction/ajaxgetdemoevents](/Revadike/InternalSteamWebAPI/wiki/Get-Demo-Events)
@@ -200,6 +213,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * POST [/wizard/AjaxDoPackageRestore](/Revadike/InternalSteamWebAPI/wiki/Restore-Package) ([*](#documentation))
  * `TODO` /api/addwalletcredittocart
  * `TODO` /api/begincheckout
+ * `TODO` /api/bpeventbackground
  * `TODO` /api/initializetransaction
  * `TODO` /api/finalizetransaction
  * `TODO` /api/removefromcart
