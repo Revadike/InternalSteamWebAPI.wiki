@@ -8,7 +8,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
 
 *Requires session to be authenticated / logged in to Steam
  * GET [/about/stats](/Revadike/InternalSteamWebAPI/wiki/Get-About-Stats)
- * GET /actions/ajaxgetbadgeinfo
+ * GET [/actions/ajaxgetbadgeinfo](/Revadike/InternalSteamWebAPI/wiki/Get-Badge-Info)  ([*](#documentation))
  * GET /actions/ajaxgetdiscounts
  * GET /actions/ajaxgetgoldenprofiledata
  * GET /actions/ajaxgetmyannouncementvote
