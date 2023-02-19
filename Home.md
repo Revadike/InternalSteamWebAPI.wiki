@@ -96,6 +96,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET /contenthub/ajaxgetcontenthubs
  * GET /contenthub/ajaxgetcontenthubsections
  * GET /contenthub/ajaxgetcontenthubspecials
+ * GET [/contenthub/ajaxgetdlcstatsforuser](/Revadike/InternalSteamWebAPI/wiki/Get-DLC-Stats-For-User)
  * GET /contenthub/ajaxgetsalepagediscountsummary
  * GET [/contenthub/querypaginated/tags/:tab/render](/Revadike/InternalSteamWebAPI/wiki/Get-Content-Hub-Page)
  * GET /curator/:clanid/ajaxgetcreatorhomeinfo
