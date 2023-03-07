@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: `NO`
 > 
 > **Method**: `GET`
 > 
@@ -16,9 +16,9 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `norender` | string | `TODO` | `TODO` |
-> | `start` | string | `TODO` | `TODO` |
-> | `count` | string | `TODO` | `TODO` |
-> | `query` | string | `TODO` | `TODO` |
+> | `start` | string | `YES` | `First item displayed` |
+> | `count` | string | `YES` | `Number of Items displayed` |
+> | `query` | string | `YES` | `TODO` |
 
 ## Response
 > ### 200 OK
