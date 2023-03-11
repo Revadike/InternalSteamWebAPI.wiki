@@ -15,10 +15,10 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `country` | string | `TODO` | `TODO` |
-> | `language` | string | `TODO` | `TODO` |
-> | `currency` | string | `TODO` | `TODO` |
-> | `norender` | string | `TODO` | `TODO` |
+> | `country ` | string |   YES  | `TODO` |
+> | `language` | string |   YES  | The language in which the response will be displayed |
+> | `currency` | string |   YES  | The currency in which the response will be displayed |
+> | `norender` | string |   NO   | `TODO` |
 
 ## Response
 > ### 200 OK
