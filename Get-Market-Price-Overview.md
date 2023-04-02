@@ -16,15 +16,15 @@
 > |:---|:---|:---|:---|
 > | `country` | string | No | Country code |
 > | `currency` | string | No | Currency (default: $) |
-> | `appid` | string | Yes | `TODO` |
-> | `market_hash_name` | string | Yes | `TODO` |
+> | `appid` | string | Yes | Steam App ID |
+> | `market_hash_name` | string | Yes | Item Name |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | boolean | `TODO` |
-> | `lowest_price` | string | `TODO` |
+> | `success` | boolean | Weather or not the request was successful |
+> | `lowest_price` | string | The current lowest price at which the item is listed |
 > | `volume` | string | `TODO` |
 > | `median_price` | string | `TODO` |
 
