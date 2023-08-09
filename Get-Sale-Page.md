@@ -30,7 +30,7 @@
 > | `items[]` | array | Array of apps in the sale. |
 > | `items[].id` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 > | `items[].name` | string | Name of app |
-> | `items[].type` | number | Type of app, usually seen as string but represented as an int here; enum structure not known. E.g. `0` is game. |
+> | `items[].type` | number | Type of app, usually seen as string but represented as an int here; enum structure not known. E.g. `0` is game. `2` is bundle |
 
 ## Example
 ```
