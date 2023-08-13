@@ -17,12 +17,21 @@
 > |:---|:---|:---|:---|
 > | `filter` | string | No | `TODO` |
 > | `ignore_preferences` | string | No | `TODO` |
-> | `category1` | string | No | `TODO` |
+> | `category1` | string | No | `998` for games, `994` for software, `21` for dlcs, `10` for demos, `990` for soundtracks, `989` for playtests, `997` for mods, `993` for hardware, `996` for bundles. Can be any combination of them joined by (%2C) `,` |
 > | `descids[]` | string | No | `TODO` |
 > | `list_of_subs` | string | No | CSV of Steam SubIDs to return apps of. |
-> | `sort_by` | string | No | Determine the ordering. |
+> | `sort_by` | string | No | Determine the ordering.  |
 > | `json` | number | No | Determines whether returned JSON data is an HTML string or JSON. Either `0` (default), or `1`. |
 > | `term` | string | No | Search term. |
+> | `supportedlang` | string | No | Language the app needs to support e.g english%2Cgerman |
+> | `os` | string | No | Either `win`, `mac`, `linux` |
+> | `tags` | string | No | Tags to narrow down search e.g 19 for action |
+> | `specials` | number | No | Show specials only. Either `0` (default), or `1`. |
+> | `hidef2p` | number | No | Hide Free to Play apps. Either `0` (default), or `1`. |
+> | `maxprice` | number | No | Filter app by max price |
+
+
+
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
