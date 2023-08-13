@@ -22,7 +22,7 @@
 > | `list_of_subs` | string | No | CSV of Steam SubIDs to return apps of. |
 > | `sort_by` | string | No | Determine the ordering. |
 > | `json` | number | No | Determines whether returned JSON data is an HTML string or JSON. Either `0` (default), or `1`. |
-
+> | `term` | string | No | Search term. |
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
