@@ -25,7 +25,7 @@
 > |:---|:---|:---|
 > | `success` | boolean | Weather or not the request was successful |
 > | `lowest_price` | string | The current lowest price at which the item is listed |
-> | `volume` | string | `TODO` |
+> | `volume` | string | The number of items that has been sold in the last 24 hours (does not exist if `volume` = 0) |
 > | `median_price` | string | `TODO` |
 
 ## Example
