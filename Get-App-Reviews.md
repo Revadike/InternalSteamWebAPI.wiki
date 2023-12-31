@@ -21,11 +21,11 @@
 > | `start_date` | string | `TODO` | `TODO` |
 > | `end_date` | string | `TODO` | `TODO` |
 > | `date_range_type` | string | `TODO` | `TODO` |
-> | `filter` | string | `TODO` | recent – sorted by creation time\nupdated – sorted by last updated time\nall – (default) sorted by helpfulness, with sliding windows based on day_range parameter, will always find results to return.\n\nIf paging through the reviews with cursor then choose either the recent option or the updated option to eventually receive an empty response list. |
+> | `filter` | string | `TODO` | recent – sorted by creation time<br>updated – sorted by last updated time<br>all – (default) sorted by helpfulness, with sliding windows based on day_range parameter, will always find results to return.<br><br>If paging through the reviews with cursor then choose either the recent option or the updated option to eventually receive an empty response list. |
 > | `language` | string | `TODO` | see https://partner.steamgames.com/documentation/languages (and use the API language code list) or pass “all” for all reviews |
 > | `l` | string | `TODO` | Language |
-> | `review_type` | string | `TODO` | all – all reviews (default)\npositive – only positive reviews\nnegative – only negative reviews |
-> | `purchase_type` | string | `TODO` | all – all reviews\nnon_steam_purchase – reviews written by users who did not pay for the product on Steam\nsteam – reviews written by users who paid for the product on Steam (default) |
+> | `review_type` | string | `TODO` | all – all reviews (default)<br>positive – only positive reviews<br>negative – only negative reviews |
+> | `purchase_type` | string | `TODO` | all – all reviews<br>non_steam_purchase – reviews written by users who did not pay for the product on Steam<br>steam – reviews written by users who paid for the product on Steam (default) |
 > | `playtime_filter_min` | string | `TODO` | `TODO` |
 > | `playtime_filter_max` | string | `TODO` | `TODO` |
 > | `filter_offtopic_activity` | string | `TODO` | by default, off-topic reviews (aka "Review Bombs") are filtered out and are not returned in this API. Pass 0 to include them. |
