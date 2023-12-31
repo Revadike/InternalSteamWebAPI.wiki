@@ -15,22 +15,23 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cursor` | string | `TODO` | `TODO` |
+> | `cursor` | string | `TODO` | reviews are returned in batches of 20, so pass "*" for the first set, then the value of "cursor" that was returned in the response for the next set, etc. Note that cursor values may contain characters that need to be URLEncoded for use in the querystring. |
 > | `json` | string | `TODO` | `TODO` |
-> | `day_range` | string | `TODO` | `TODO` |
+> | `day_range` | string | `TODO` | range from now to n days ago to look for helpful reviews. Only applicable for the “all” filter. Maximum value is 365. |
 > | `start_date` | string | `TODO` | `TODO` |
 > | `end_date` | string | `TODO` | `TODO` |
 > | `date_range_type` | string | `TODO` | `TODO` |
-> | `filter` | string | `TODO` | `TODO` |
-> | `language` | string | `TODO` | `TODO` |
+> | `filter` | string | `TODO` | recent – sorted by creation time\nupdated – sorted by last updated time\nall – (default) sorted by helpfulness, with sliding windows based on day_range parameter, will always find results to return.\n\nIf paging through the reviews with cursor then choose either the recent option or the updated option to eventually receive an empty response list. |
+> | `language` | string | `TODO` | see https://partner.steamgames.com/documentation/languages (and use the API language code list) or pass “all” for all reviews |
 > | `l` | string | `TODO` | Language |
-> | `review_type` | string | `TODO` | `TODO` |
-> | `purchase_type` | string | `TODO` | `TODO` |
+> | `review_type` | string | `TODO` | all – all reviews (default)\npositive – only positive reviews\nnegative – only negative reviews |
+> | `purchase_type` | string | `TODO` | all – all reviews\nnon_steam_purchase – reviews written by users who did not pay for the product on Steam\nsteam – reviews written by users who paid for the product on Steam (default) |
 > | `playtime_filter_min` | string | `TODO` | `TODO` |
 > | `playtime_filter_max` | string | `TODO` | `TODO` |
-> | `filter_offtopic_activity` | string | `TODO` | `TODO` |
+> | `filter_offtopic_activity` | string | `TODO` | by default, off-topic reviews (aka "Review Bombs") are filtered out and are not returned in this API. Pass 0 to include them. |
 > | `summary_num_positive_reviews` | string | `TODO` | `TODO` |
 > | `summary_num_reviews` | string | `TODO` | `TODO` |
+> | `num_per_page` | string | `TODO` | by default, up to 20 reviews will be returned. More reviews can be returned based on this parameter (with a maximum of 100 reviews) |
 
 ## Response
 > ### 200 OK
