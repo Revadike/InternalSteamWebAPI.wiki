@@ -2,6 +2,7 @@
 
 ## Rate limits
 > 20 / Per minute
+>
 > 1000 / Per day
 ## Request
 > **Authenticated**: No
