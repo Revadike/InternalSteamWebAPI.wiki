@@ -1,7 +1,7 @@
 # GET /market/search/render
 
 ## Rate limits
-> *No known rate limit*
+> 20 per minute
 
 ## Request
 > **Authenticated**: `NO`
@@ -15,10 +15,14 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `norender` | string | `TODO` | `TODO` |
-> | `start` | string | `YES` | `First item displayed` |
-> | `count` | string | `YES` | `Number of Items displayed` |
-> | `query` | string | `YES` | `TODO` |
+> | `norender` | string | `NO` (default `0`) | `If 0, returns html content, otherwise returns json below` |
+> | `start` | number | `NO` (default `0`) | `First item displayed` |
+> | `count` | number | `NO` (default `10`) | `Number of items displayed. Maximum is 100` |
+> | `query` | string | `NO` | `Search string` |
+> | `appid` | number | `YES` | `App id of the game` |
+> | `sort_column` | enum (`name`/`price`/`quantity`) | `NO` | `Column to sort the response by` |
+> | `sort_dir` | enum (`asc`/`desc`) | `NO` | `Direction of sorting if sort_column was provided` |
+> | `search_descriptions` | `TODO` | `NO` | `TODO` |
 
 ## Response
 > ### 200 OK
