@@ -1,7 +1,7 @@
 # GET /market/itemordershistogram
 
 ## Rate limits
-> *No known rate limit*
+> 10 items query per hour
 
 ## Request
 > **Authenticated**: `TODO`
@@ -15,7 +15,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `norender` | string | `TODO` | `TODO` |
+> | `norender` | string | false | the request returns JSON only if set to 1 |
 > | `country` | string | `TODO` | `TODO` |
 > | `language` | string | `TODO` | `TODO` |
 > | `currency` | string | `TODO` | `TODO` |
