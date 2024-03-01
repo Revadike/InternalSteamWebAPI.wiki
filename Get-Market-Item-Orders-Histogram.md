@@ -19,7 +19,7 @@
 > | `country` | string | `TODO` | `TODO` |
 > | `language` | string | `TODO` | `TODO` |
 > | `currency` | string | `TODO` | `TODO` |
-> | `item_nameid` | string | `TODO` | `TODO` |
+> | `item_nameid` | string | true | numeric ID of the item queried |
 > | `two_factor` | string | `TODO` | `TODO` |
 
 ## Response
