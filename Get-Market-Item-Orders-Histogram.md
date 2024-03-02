@@ -1,7 +1,7 @@
 # GET /market/itemordershistogram
 
 ## Rate limits
-> 10 items query per hour
+> 10 unique items query per hour (can query the same 10 items more that)
 
 ## Request
 > **Authenticated**: `TODO`
