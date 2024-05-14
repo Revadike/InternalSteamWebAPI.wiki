@@ -15,59 +15,59 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cursor` | string | `TODO` | reviews are returned in batches of 20, so pass "*" for the first set, then the value of "cursor" that was returned in the response for the next set, etc. Note that cursor values may contain characters that need to be URLEncoded for use in the querystring. |
-> | `json` | string | `TODO` | `TODO` |
-> | `day_range` | string | `TODO` | range from now to n days ago to look for helpful reviews. Only applicable for the “all” filter. Maximum value is 365. |
-> | `start_date` | string | `TODO` | `TODO` |
-> | `end_date` | string | `TODO` | `TODO` |
-> | `date_range_type` | string | `TODO` | `TODO` |
-> | `filter` | string | `TODO` | recent – sorted by creation time<br>updated – sorted by last updated time<br>all – (default) sorted by helpfulness, with sliding windows based on day_range parameter, will always find results to return.<br><br>If paging through the reviews with cursor then choose either the recent option or the updated option to eventually receive an empty response list. |
-> | `language` | string | `TODO` | see https://partner.steamgames.com/documentation/languages (and use the API language code list) or pass “all” for all reviews |
-> | `l` | string | `TODO` | Language |
-> | `review_type` | string | `TODO` | all – all reviews (default)<br>positive – only positive reviews<br>negative – only negative reviews |
-> | `purchase_type` | string | `TODO` | all – all reviews<br>non_steam_purchase – reviews written by users who did not pay for the product on Steam<br>steam – reviews written by users who paid for the product on Steam (default) |
-> | `playtime_filter_min` | string | `TODO` | `TODO` |
-> | `playtime_filter_max` | string | `TODO` | `TODO` |
-> | `filter_offtopic_activity` | string | `TODO` | by default, off-topic reviews (aka "Review Bombs") are filtered out and are not returned in this API. Pass 0 to include them. |
-> | `summary_num_positive_reviews` | string | `TODO` | `TODO` |
-> | `summary_num_reviews` | string | `TODO` | `TODO` |
-> | `num_per_page` | string | `TODO` | by default, up to 20 reviews will be returned. More reviews can be returned based on this parameter (with a maximum of 100 reviews) |
+> | `cursor` | string | No | reviews are returned in batches of 20, so pass "*" for the first set, then the value of "cursor" that was returned in the response for the next set, etc. Note that cursor values may contain characters that need to be URLEncoded for use in the querystring. |
+> | `json` | string | No | 1 – true, returns the response in the JSON format<br>0 – false, returns the response as JSON with HTML fields. |
+> | `day_range` | string | No | range from now to n days ago to look for helpful reviews. Only applicable for the “all” filter. Maximum value is 365. |
+> | `start_date` | string | No | unix timestamp marking the earliest time to include or exclude reviews. See `date_range_type`. |
+> | `end_date` | string | No | unix timestamp marking the latest time to include or exclude reviews. See `date_range_type`. |
+> | `date_range_type` | string | No | include – include only reviews between `start_date` and `end_date`<br>exclude – exclude all reviews between `start_date` and `end_date`<br>all – (default) include all reviews irrespective of time. Ignores `start_date` and `end_date`. |
+> | `filter` | string | No | recent – sorted by creation time<br>updated – sorted by last updated time<br>all – sorted by helpfulness, with sliding windows based on day_range parameter, will always find results to return.<br>summary – (default) sorted by helpfulness, strictly returns 10 reviews without paging (ignores `num_per_page`), represents the summary score by including reviews based on the proportion of positive to negative votes (see the corresponding [blog article](https://steamcommunity.com/games/593110/announcements/detail/2666556941788470579))<br><br>If paging through the reviews with cursor then choose either the recent option or the updated option to eventually receive an empty response list. |
+> | `language` | string | No | Comma-seperated list of review languages. Reviews written in a different language will be filted out. See https://partner.steamgames.com/documentation/languages (and use the API language code list) or pass “all” for all reviews |
+> | `l` | string | No | Language. If specified, it will return language data for the requested language. Does not change the language filter for reviews, but changes the language of language data provided by Steam. |
+> | `review_type` | string | No | all – all reviews (default)<br>positive – only positive reviews<br>negative – only negative reviews |
+> | `purchase_type` | string | No | all – all reviews<br>non_steam_purchase – reviews written by users who did not pay for the product on Steam<br>steam – reviews written by users who paid for the product on Steam (default) |
+> | `playtime_filter_min` | string | No | minimum number of hours of time that reviewers need to have played a game, otherwise they are filtered out and are not returned in this API. Pass 0 to ignore minimum playtime. |
+> | `playtime_filter_max` | string | No | maximum number of hours of time that reviewers need to have played a game, otherwise they are filtered out and are not returned in this API. Pass 0 to ignore maximum playtime. |
+> | `filter_offtopic_activity` | string | No | by default, off-topic reviews (aka "Review Bombs") are filtered out and are not returned in this API. Pass 0 to include them. |
+> | `summary_num_positive_reviews` | string | No | `TODO` |
+> | `summary_num_reviews` | string | No | `TODO` |
+> | `num_per_page` | string | No | by default, up to 20 reviews will be returned. More reviews can be returned based on this parameter (with a maximum of 100 reviews) |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `query_summary` | object | `TODO` |
-> | `query_summary.num_reviews` | number | `TODO` |
-> | `query_summary.review_score` | number | `TODO` |
-> | `query_summary.review_score_desc` | string | `TODO` |
-> | `query_summary.total_positive` | number | `TODO` |
-> | `query_summary.total_negative` | number | `TODO` |
-> | `query_summary.total_reviews` | number | `TODO` |
-> | `reviews[]` | array | `TODO` |
-> | `reviews[].recommendationid` | string | `TODO` |
-> | `reviews[].author` | object | `TODO` |
-> | `reviews[].author.steamid` | string | `TODO` |
-> | `reviews[].author.num_games_owned` | number | `TODO` |
-> | `reviews[].author.num_reviews` | number | `TODO` |
-> | `reviews[].author.playtime_forever` | number | `TODO` |
-> | `reviews[].author.playtime_last_two_weeks` | number | `TODO` |
-> | `reviews[].author.playtime_at_review` | number | `TODO` |
-> | `reviews[].author.last_played` | number | `TODO` |
-> | `reviews[].language` | string | `TODO` |
-> | `reviews[].review` | string | `TODO` |
-> | `reviews[].timestamp_created` | number | `TODO` |
-> | `reviews[].timestamp_updated` | number | `TODO` |
-> | `reviews[].voted_up` | boolean | `TODO` |
-> | `reviews[].votes_up` | number | `TODO` |
-> | `reviews[].votes_funny` | number | `TODO` |
-> | `reviews[].weighted_vote_score` | string | `TODO` |
-> | `reviews[].comment_count` | number | `TODO` |
-> | `reviews[].steam_purchase` | boolean | `TODO` |
-> | `reviews[].received_for_free` | boolean | `TODO` |
-> | `reviews[].written_during_early_access` | boolean | `TODO` |
-> | `cursor` | string | `TODO` |
+> | `success` | number | Query status code<br>1 – Successful<br>2 – Not successful |
+> | `query_summary` | object | Summary information on all reviews on the given appid |
+> | `query_summary.num_reviews` | number | Number of reviews returned in the response |
+> | `query_summary.review_score` | number | Aggregate review score |
+> | `query_summary.review_score_desc` | string | Aggregate review score description |
+> | `query_summary.total_positive` | number | Total number of positive reviews |
+> | `query_summary.total_negative` | number | Total number of negative reviews |
+> | `query_summary.total_reviews` | number | Total number of all reviews |
+> | `reviews[]` | array | Data on the review |
+> | `reviews[].recommendationid` | string | Recommendation ID |
+> | `reviews[].author` | object | Data on the review author |
+> | `reviews[].author.steamid` | string | Steam ID64 of the review author |
+> | `reviews[].author.num_games_owned` | number | Number of owned games of the review author |
+> | `reviews[].author.num_reviews` | number | Number of published reviews by the review author |
+> | `reviews[].author.playtime_forever` | number | Total playtime of the review author |
+> | `reviews[].author.playtime_last_two_weeks` | number | Playtime of the review author in the last two weeks |
+> | `reviews[].author.playtime_at_review` | number | Playtime of the review author at the time of the review |
+> | `reviews[].author.last_played` | number | Unix timestamp of the last time the review author has started the reviewed game |
+> | `reviews[].language` | string | Language of the review |
+> | `reviews[].review` | string | Review text |
+> | `reviews[].timestamp_created` | number | Unix timestamp of the review creation |
+> | `reviews[].timestamp_updated` | number | Unix timestamp of the review update |
+> | `reviews[].voted_up` | boolean | Whether the review has given the reviewed game an upvote |
+> | `reviews[].votes_up` | number | Number of upvotes for the review |
+> | `reviews[].votes_funny` | number | Number of funny votes for the review |
+> | `reviews[].weighted_vote_score` | string | Helpfulness score as a percentage weight where scores closer to one are deemed more helpful and scores closer to 0 less helpful, see the corresponding [blog article](https://steamcommunity.com/games/593110/announcements/detail/2666556941788470579) |
+> | `reviews[].comment_count` | number | Number of comments on the review |
+> | `reviews[].steam_purchase` | boolean | Whether the reviewer bought the game on Steam |
+> | `reviews[].received_for_free` | boolean | Whether the reviewer received the game for free |
+> | `reviews[].written_during_early_access` | boolean | Whether the review was written during Early Access |
+> | `cursor` | string | Identifier of a review page. Pass this to the `cursor` argument of the query to retrieve the next page. Useful for iterating through reviews if the demanded number of reviews exceeds `num_per_page`. If `filter` is "summary", this value is always `*`. |
 
 ## Example
 ```
