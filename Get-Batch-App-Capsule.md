@@ -1,5 +1,8 @@
 # GET /broadcast/ajaxgetbatchappcapsuleinfo
 
+## Important note
+This endpoint was deactivated at May 4, 2023
+
 ## Rate limits
 > *No known rate limit*
 
