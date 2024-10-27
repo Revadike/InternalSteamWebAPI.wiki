@@ -16,7 +16,7 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `appid` | number | Yes | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
-> | `market_hash_name` | string | Yes | Item name on Steam Market e.g. `AWP | Dragon Lore (Factory New)`. Dont forget to URL Encode the item name if you wish to access this endpoint in you browser search bar (view `Example` section below)|
+> | `market_hash_name` | string | Yes | Item name on Steam Market e.g. `AWP \| Dragon Lore (Factory New)`. Dont forget to URL Encode the item name if you wish to access this endpoint in you browser search bar (view `Example` section below)|
 
 ## Response
 > ### 200 OK
