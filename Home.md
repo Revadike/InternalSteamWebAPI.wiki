@@ -136,6 +136,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * GET [/library/appcommunityfeed/:appid](/Revadike/InternalSteamWebAPI/wiki/Get-App-Community-Feed)
  * GET [/market/itemordersactivity](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Item-Orders-Activity)
  * GET [/market/itemordershistogram](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Item-Orders-Histogram)
+ * GET [/market/listings](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Listing)
  * GET [/market/myhistory](/Revadike/InternalSteamWebAPI/wiki/Get-My-Market-History)
  * GET [/market/mylistings](/Revadike/InternalSteamWebAPI/wiki/Get-My-Market-Listings)
  * GET [/market/popular](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Popular)
