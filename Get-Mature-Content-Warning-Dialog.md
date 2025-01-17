@@ -1,5 +1,8 @@
 # GET /sharedfiles/ajaxgetmaturecontentwarningdialog
 
+## Important Note
+> This endpoint appears to be deactivated
+
 ## Rate limits
 > *No known rate limit*
 
