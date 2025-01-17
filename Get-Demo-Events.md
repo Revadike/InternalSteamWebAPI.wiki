@@ -1,6 +1,7 @@
 # GET /saleaction/ajaxgetdemoevents
+
 ## Important Note
-> Endpoint seems to be deactivated
+> Endpoint appears to be deactivated
 
 ## Rate limits
 > *No known rate limit*
