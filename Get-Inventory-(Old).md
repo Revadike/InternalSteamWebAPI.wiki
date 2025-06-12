@@ -15,14 +15,15 @@
 > **Variables**:
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `:steamid` | `TODO` | `TODO` |
-> | `:appid` | `TODO` | `TODO` |
-> | `:contextid` | `TODO` | `TODO` |
+> | `:steamid` | number | SteamID64 of the user to fetch the inventory for, must match the authenticated session user.  |
+> | `:appid` | number | AppID of the game to fetch the inventory of |
+> | `:contextid` | number | [Context](https://dev.doctormckay.com/topic/332-identifying-steam-items/) of the inventory |
 >
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `l` | string | No | Language |
+> | `start` | number | No | Offset at which to start returning items, can be used in conjunction with the `more_start` parameter for pagination |
 
 ## Response
 > ### 200 OK
@@ -74,8 +75,8 @@
 > | `rgDescriptions.:assetid_instanceid.tags[].category` | string | `TODO` |
 > | `rgDescriptions.:assetid_instanceid.tags[].category_name` | string | `TODO` |
 > | `rgDescriptions.:assetid_instanceid.tags[].color` | string | `TODO` |
-> | `more` | boolean | `TODO` |
-> | `more_start` | number | `TODO` |
+> | `more` | boolean | True if inventory hasn't been fully loaded yet and pagination must be used to load the complete inventory |
+> | `more_start` | number | Offset for `start` parameter to use for pagination |
 
 ## Example
 ```
