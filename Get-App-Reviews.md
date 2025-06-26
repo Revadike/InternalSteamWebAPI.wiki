@@ -32,6 +32,7 @@
 > | `summary_num_positive_reviews` | string | No | `TODO` |
 > | `summary_num_reviews` | string | No | `TODO` |
 > | `num_per_page` | string | No | by default, up to 20 reviews will be returned. More reviews can be returned based on this parameter (with a maximum of 100 reviews) |
+> | `use_review_quality` | string | No | by default, not informative reviews are filtered out by the [New Helpfulness System](https://store.steampowered.com/news/app/593110/view/4326355263805583415). Pass 0 to include them. |
 
 ## Response
 > ### 200 OK
