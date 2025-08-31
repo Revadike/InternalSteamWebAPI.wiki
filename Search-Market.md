@@ -22,7 +22,7 @@
 > | `appid` | number | `YES` | `App id of the game` |
 > | `sort_column` | enum (`name`/`price`/`quantity`) | `NO` | `Column to sort the response by` |
 > | `sort_dir` | enum (`asc`/`desc`) | `NO` | `Direction of sorting if sort_column was provided` |
-> | `search_descriptions` | `TODO` | `NO` | `TODO` |
+> | `search_descriptions` | `number` | `NO` | `If 1, applies the query to the descriptions of listings instead of just querying their title` |
 
 ## Response
 > ### 200 OK
