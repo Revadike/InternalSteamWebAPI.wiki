@@ -20,9 +20,11 @@
 > | `count` | number | `NO` (default `10`) | `The number of items displayed. Always returns 10 items, regardless of the value provided.` |
 > | `query` | string | `NO` | `Search string` |
 > | `appid` | number | `YES` | `App id of the game` |
-> | `sort_column` | enum (`name`/`price`/`quantity`) | `NO` | `Column to sort the response by` |
+> | `sort_column` | enum (`name`/`price`/`quantity`/`popular`) | `NO` | `Column to sort the response by` |
 > | `sort_dir` | enum (`asc`/`desc`) | `NO` | `Direction of sorting if sort_column was provided` |
 > | `search_descriptions` | `number` | `NO` | `If 1, applies the query to the descriptions of listings instead of just querying their title` |
+> | `price_min` | `number` | `NO` | `TODO` |
+> | `price_max` | `number` | `NO` | `TODO` |
 
 ## Response
 > ### 200 OK
