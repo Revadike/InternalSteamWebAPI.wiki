@@ -1,5 +1,7 @@
 # GET /market/search/render
 
+This endpoint lets you search/query the steam market just like you would when opening the html page and entering a search term but returns a JSON response when you pass the option norender=1 (see description below)
+
 ## Rate limits
 > 20 per minute
 
@@ -66,8 +68,9 @@
 
 ## Example
 ```
-GET https://steamcommunity.com/market/search/render?norender=1&start=0&count=99&query=test
+https://steamcommunity.com/market/search/render?norender=1&start=0&count=99&query=test
 ```
+
 ```json
 {
   "success": true,
