@@ -15,7 +15,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `term` | string | No | `TODO` |
+> | `term` | string | No | The Search Term |
 > | `l` | string | No | Language |
 > | `cc` | string | Yes | Country code |
 
