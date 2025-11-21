@@ -15,9 +15,9 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `term` | string | `TODO` | `TODO` |
-> | `l` | string | `TODO` | Language |
-> | `cc` | string | `TODO` | Country code |
+> | `term` | string | No | `TODO` |
+> | `l` | string | No | Language |
+> | `cc` | string | Yes | Country code |
 
 ## Response
 > ### 200 OK
