@@ -1,1 +1,1 @@
-[![logo](https://github.com/Revadike/UnofficialSteamWebAPI/raw/master/logo.png)](https://github.com/Revadike/UnofficialSteamWebAPI)
+[![logo](https://github.com/Revadike/UnofficialSteamWebAPI/raw/master/logo.png)](https://github.com/Revadike/)
