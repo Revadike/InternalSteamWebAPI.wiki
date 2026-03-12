@@ -6,7 +6,7 @@ This endpoint lets you search/query the steam market just like you would when op
 > 20 per minute
 
 ## Request
-> **Authenticated**: `NO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -17,16 +17,16 @@ This endpoint lets you search/query the steam market just like you would when op
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `norender` | string | `NO` (default `0`) | `If 0, returns html content, otherwise returns json below` |
-> | `start` | number | `NO` (default `0`) | `First item displayed` |
-> | `count` | number | `NO` (default `10`) | `The number of items displayed. Always returns 10 items, regardless of the value provided.` |
-> | `query` | string | `NO` | `Search string` |
-> | `appid` | number | `YES` | `App id of the game` |
-> | `sort_column` | enum (`name`/`price`/`quantity`/`popular`) | `NO` | `Column to sort the response by` |
-> | `sort_dir` | enum (`asc`/`desc`) | `NO` | `Direction of sorting if sort_column was provided` |
-> | `search_descriptions` | `number` | `NO` | `If 1, applies the query to the descriptions of listings instead of just querying their title` |
-> | `price_min` | `number` | `NO` | `TODO` |
-> | `price_max` | `number` | `NO` | `TODO` |
+> | `norender` | string | No (default `0`) | If 0, returns html content, otherwise returns json below |
+> | `start` | number | No (default `0`) | First item displayed |
+> | `count` | number | No (default `10`) | The number of items displayed. Always returns 10 items, regardless of the value provided. |
+> | `query` | string | No | Search string |
+> | `appid` | number | Yes | App ID of the game |
+> | `sort_column` | enum (`name`/`price`/`quantity`/`popular`) | No | Column to sort the response by |
+> | `sort_dir` | enum (`asc`/`desc`) | No | Direction of sorting if sort_column was provided |
+> | `search_descriptions` | `number` | No | If 1, applies the query to the descriptions of listings instead of just querying their title |
+> | `price_min` | `number` | No | `TODO` |
+> | `price_max` | `number` | No | `TODO` |
 
 ## Response
 > ### 200 OK
