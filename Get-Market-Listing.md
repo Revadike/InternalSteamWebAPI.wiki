@@ -1,29 +1,73 @@
-GET https://steamcommunity.com/market/listings/APPID/MARKET_HASH_NAME/render?currency=CURRENCY_ID&start=FIRST_LISTING
+# GET /market/listings/:appid/:hashname/render
 
-***
+## Rate limits
+
+> *No known rate limit*
+
 ## Request
-> **Authenticated**: `NO`
-> 
+
+> **Authenticated**: No
+>
 > **Method**: `GET`
-> 
+>
 > **Host**: `steamcommunity.com`
-
-## Example
-
-AppId: 730 for Counter-Strike 2 
-
-Market Hash Name: M249 | System Lock (Factory New) 
-
-CurrencyId: 3 for EUR ( USD Id is 1 ) 
-
-Start: 0 to start on the first/cheapest listing (always responds with 10 listings if there are at least 10 available) 
-
-https://steamcommunity.com/market/listings/730/M249%20%7C%20System%20Lock%20%28Factory%20New%29/render?currency=3&start=0
+>
+> **Path**: `/market/listings/:appid/:hashname/render`
+>
+> **Query Parameters**:
+>
+> | **Name**   | **Type** | **Required** | **Description**                                                                                                                                                    |
+> | :--------- | :------- | :----------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+> | `currency` | number   | No           | Currency ID used for listing prices. Example: `1` – USD, `3` – EUR.                                                                                                |
+> | `start`    | number   | No           | Index of the first listing to return. Use `0` to start on the first (cheapest) listing. The endpoint responds with 10 listings if there are at least 10 available. |
 
 ## Response
 
-The response will begin with the html for the listings page:
-``` json
+> ### 200 OK
+>
+> | **Name**                                                  | **Type** | **Description**                                      |
+> | :-------------------------------------------------------- | :------- | :--------------------------------------------------- |
+> | `success`                                                 | boolean  | Whether the request was successful.                  |
+> | `start`                                                   | number   | Index of the first listing returned.                 |
+> | `pagesize`                                                | number   | Number of listings returned in the response.         |
+> | `total_count`                                             | number   | Total number of listings available for the item.     |
+> | `results_html`                                            | string   | HTML markup for the listings page.                   |
+> | `listinginfo`                                             | object   | Collection of listing objects keyed by `:listingid`. |
+> | `listinginfo.:listingid`                                  | object   | Data about a specific listing.                       |
+> | `listinginfo.:listingid.listingid`                        | string   | Listing ID.                                          |
+> | `listinginfo.:listingid.price`                            | number   | Listing price.                                       |
+> | `listinginfo.:listingid.fee`                              | number   | Total fee applied to the listing.                    |
+> | `listinginfo.:listingid.publisher_fee_app`                | number   | App ID associated with the publisher fee.            |
+> | `listinginfo.:listingid.publisher_fee_percent`            | string   | Publisher fee percentage.                            |
+> | `listinginfo.:listingid.currencyid`                       | number   | Currency ID of the listing price.                    |
+> | `listinginfo.:listingid.steam_fee`                        | number   | Steam fee amount.                                    |
+> | `listinginfo.:listingid.publisher_fee`                    | number   | Publisher fee amount.                                |
+> | `listinginfo.:listingid.converted_price`                  | number   | Price converted to the requested currency.           |
+> | `listinginfo.:listingid.converted_fee`                    | number   | Converted total fee.                                 |
+> | `listinginfo.:listingid.converted_currencyid`             | number   | Currency ID for converted values.                    |
+> | `listinginfo.:listingid.converted_steam_fee`              | number   | Converted Steam fee.                                 |
+> | `listinginfo.:listingid.converted_publisher_fee`          | number   | Converted publisher fee.                             |
+> | `listinginfo.:listingid.converted_price_per_unit`         | number   | Converted price per unit.                            |
+> | `listinginfo.:listingid.converted_fee_per_unit`           | number   | Converted fee per unit.                              |
+> | `listinginfo.:listingid.converted_steam_fee_per_unit`     | number   | Converted Steam fee per unit.                        |
+> | `listinginfo.:listingid.converted_publisher_fee_per_unit` | number   | Converted publisher fee per unit.                    |
+> | `listinginfo.:listingid.asset`                            | object   | Asset information for the listing.                   |
+> | `listinginfo.:listingid.asset.currency`                   | number   | TODO                                                 |
+> | `listinginfo.:listingid.asset.appid`                      | number   | App ID of the asset.                                 |
+> | `listinginfo.:listingid.asset.contextid`                  | string   | TODO                                                 |
+> | `listinginfo.:listingid.asset.id`                         | string   | Asset ID of the item being sold.                     |
+> | `listinginfo.:listingid.asset.amount`                     | string   | Quantity of the asset in the listing.                |
+> | `listinginfo.:listingid.asset.market_actions`             | array    | Available market actions for the item.               |
+> | `listinginfo.:listingid.asset.market_actions[].link`      | string   | Action link (for example, inspect in-game).          |
+> | `listinginfo.:listingid.asset.market_actions[].name`      | string   | Name of the action.                                  |
+
+## Example
+
+```
+GET https://steamcommunity.com/market/listings/730/M249%20%7C%20System%20Lock%20%28Factory%20New%29/render?currency=3&start=0
+```
+
+```json
 {
   "success": true,
   "start": 0,
