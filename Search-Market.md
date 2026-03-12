@@ -68,7 +68,7 @@ This endpoint lets you search/query the steam market just like you would when op
 
 ## Example
 ```
-https://steamcommunity.com/market/search/render?norender=1&start=0&count=99&query=test
+GET https://steamcommunity.com/market/search/render?norender=1&start=0&count=99&query=test
 ```
 
 ```json
