@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: Yes
 > 
 > **Method**: `GET`
 > 
@@ -17,14 +17,14 @@
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `emoticons[]` | array | `TODO` |
-> | `emoticons[].name` | string | `TODO` |
-> | `emoticons[].count` | number | `TODO` |
-> | `emoticons[].time_last_used` | number | `TODO` |
-> | `emoticons[].use_count` | number | `TODO` |
-> | `emoticons[].time_received` | number | `TODO` |
-> | `emoticons[].appid` | number | `TODO` |
-> | `success` | number | `TODO` |
-> | `rwgrsn` | number | `TODO` |
+> | `emoticons[].name` | string | The name |
+> | `emoticons[].count` | number | The number of items |
+> | `emoticons[].time_last_used` | number | Unix timestamp when last used |
+> | `emoticons[].use_count` | number | The number of times used |
+> | `emoticons[].time_received` | number | Unix timestamp when received |
+> | `emoticons[].appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `success` | number | Whether the request was successful |
+> | `rwgrsn` | number | The revision number (internal) |
 
 ## Example
 ```
@@ -36,48 +36,56 @@ GET https://steamcommunity.com/actions/EmoticonData
         {
             "name": ":sadrandy:",
             "count": 1,
-            "time_last_used": 1610560199,
-            "use_count": 7,
+            "time_last_used": 1670440451,
+            "use_count": 8,
             "time_received": 1478101022,
             "appid": 385200
         },
         {
             "name": ":osher:",
             "count": 1,
-            "time_last_used": 1618321206,
-            "use_count": 24,
+            "time_last_used": 1722443274,
+            "use_count": 31,
             "time_received": 1481734515,
             "appid": 291030
         },
         {
             "name": ":bsskull:",
             "count": 1,
-            "time_last_used": 1570148910,
-            "use_count": 3,
+            "time_last_used": 1657843101,
+            "use_count": 4,
             "time_received": 1477315165,
             "appid": 263060
         },
         {
             "name": ":hatanon:",
             "count": 1,
-            "time_last_used": null,
-            "use_count": null,
+            "time_last_used": 1665105724,
+            "use_count": 6,
             "time_received": 1593176394,
             "appid": 348020
         },
         {
             "name": ":bandit:",
             "count": 1,
-            "time_last_used": 1624321667,
-            "use_count": 22,
+            "time_last_used": 1714790447,
+            "use_count": 25,
             "time_received": 1606432186,
             "appid": 49520
         },
         {
+            "name": ":fingerscrossed:",
+            "count": 1,
+            "time_last_used": 1737983172,
+            "use_count": 5,
+            "time_received": 1641910541,
+            "appid": 265550
+        },
+        {
             "name": ":emofdr:",
             "count": 1,
-            "time_last_used": 1624803008,
-            "use_count": 42,
+            "time_last_used": 1667245041,
+            "use_count": 48,
             "time_received": 1507281606,
             "appid": 70000
         },
@@ -86,15 +94,7 @@ GET https://steamcommunity.com/actions/EmoticonData
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1611516331,
-            "appid": 1524940
-        },
-        {
-            "name": ":ts2021dbbr648:",
-            "count": 1,
-            "time_last_used": null,
-            "use_count": null,
-            "time_received": 1611516331,
+            "time_received": 1774028009,
             "appid": 1524940
         },
         {
@@ -102,38 +102,78 @@ GET https://steamcommunity.com/actions/EmoticonData
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1611516331,
+            "time_received": 1774028007,
             "appid": 1524940
         },
         {
-            "name": ":tsw21972:",
+            "name": ":tsw2br377:",
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1611261267,
-            "appid": 1524940
+            "time_received": 1774028005,
+            "appid": 1877660
         },
         {
-            "name": ":tsw2ac4400:",
+            "name": ":tsw2dbbr422:",
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1611261267,
-            "appid": 1524940
+            "time_received": 1774028003,
+            "appid": 1877660
         },
         {
-            "name": ":tsw2ice3m:",
+            "name": ":TSClass390:",
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1611261267,
-            "appid": 1524940
+            "time_received": 1774027999,
+            "appid": 2294820
+        },
+        {
+            "name": ":TSIceT:",
+            "count": 1,
+            "time_last_used": null,
+            "use_count": null,
+            "time_received": 1774027998,
+            "appid": 2294820
+        },
+        {
+            "name": ":TSW3ICE1:",
+            "count": 1,
+            "time_last_used": null,
+            "use_count": null,
+            "time_received": 1774027994,
+            "appid": 2294820
+        },
+        {
+            "name": ":TSW3Javelin:",
+            "count": 1,
+            "time_last_used": null,
+            "use_count": null,
+            "time_received": 1774027992,
+            "appid": 2294820
+        },
+        {
+            "name": ":TSW3es44c4:",
+            "count": 1,
+            "time_last_used": null,
+            "use_count": null,
+            "time_received": 1774027996,
+            "appid": 2294820
+        },
+        {
+            "name": ":TSac4400cw:",
+            "count": 1,
+            "time_last_used": null,
+            "use_count": null,
+            "time_received": 1774028001,
+            "appid": 2294820
         },
         {
             "name": ":gr_pease:",
             "count": 1,
-            "time_last_used": 1618175811,
-            "use_count": 15,
+            "time_last_used": 1771526000,
+            "use_count": 22,
             "time_received": 1488300645,
             "appid": 346210
         },
@@ -142,7 +182,7 @@ GET https://steamcommunity.com/actions/EmoticonData
             "count": 1,
             "time_last_used": 1562325838,
             "use_count": 1,
-            "time_received": 1477314929,
+            "time_received": 1774027967,
             "appid": 507390
         },
         {
@@ -150,23 +190,7 @@ GET https://steamcommunity.com/actions/EmoticonData
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1573959542,
-            "appid": 1195760
-        },
-        {
-            "name": ":hrx_junglerole:",
-            "count": 1,
-            "time_last_used": null,
-            "use_count": null,
-            "time_received": 1573959246,
-            "appid": 1195760
-        },
-        {
-            "name": ":hrx_midrole:",
-            "count": 1,
-            "time_last_used": null,
-            "use_count": null,
-            "time_received": 1573958631,
+            "time_received": 1774028024,
             "appid": 1195760
         },
         {
@@ -174,7 +198,7 @@ GET https://steamcommunity.com/actions/EmoticonData
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1573960155,
+            "time_received": 1774028020,
             "appid": 1195760
         },
         {
@@ -182,8 +206,16 @@ GET https://steamcommunity.com/actions/EmoticonData
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1573958331,
+            "time_received": 1774028022,
             "appid": 1195760
+        },
+        {
+            "name": ":lunar2025snakeinablanket:",
+            "count": 1,
+            "time_last_used": null,
+            "use_count": null,
+            "time_received": 1739919169,
+            "appid": 3472480
         },
         {
             "name": ":lunar2019coolpig:",
@@ -212,8 +244,8 @@ GET https://steamcommunity.com/actions/EmoticonData
         {
             "name": ":lunar2019grinningpig:",
             "count": 1,
-            "time_last_used": 1585940712,
-            "use_count": 3,
+            "time_last_used": 1722108116,
+            "use_count": 5,
             "time_received": 1549886397,
             "appid": 1017190
         },
@@ -252,16 +284,16 @@ GET https://steamcommunity.com/actions/EmoticonData
         {
             "name": ":lunar2019shockedpig:",
             "count": 1,
-            "time_last_used": 1585596922,
-            "use_count": 9,
+            "time_last_used": 1761031647,
+            "use_count": 10,
             "time_received": 1560792782,
             "appid": 1017190
         },
         {
             "name": ":lunar2019sleepingpig:",
             "count": 1,
-            "time_last_used": null,
-            "use_count": null,
+            "time_last_used": 1702577490,
+            "use_count": 1,
             "time_received": 1560792795,
             "appid": 1017190
         },
@@ -286,7 +318,7 @@ GET https://steamcommunity.com/actions/EmoticonData
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1561581225,
+            "time_received": 1774027964,
             "appid": 343360
         },
         {
@@ -298,34 +330,10 @@ GET https://steamcommunity.com/actions/EmoticonData
             "appid": 620
         },
         {
-            "name": ":magicnumber:",
-            "count": 1,
-            "time_last_used": null,
-            "use_count": null,
-            "time_received": 1596906501,
-            "appid": 1388210
-        },
-        {
-            "name": ":transtargourmand:",
-            "count": 1,
-            "time_last_used": null,
-            "use_count": null,
-            "time_received": 1596906501,
-            "appid": 1388210
-        },
-        {
-            "name": ":handsup:",
-            "count": 1,
-            "time_last_used": null,
-            "use_count": null,
-            "time_received": 1477314920,
-            "appid": 356040
-        },
-        {
             "name": ":cleancake:",
             "count": 1,
-            "time_last_used": 1623005355,
-            "use_count": 2,
+            "time_last_used": 1654187967,
+            "use_count": 4,
             "time_received": 1559053478,
             "appid": 1083560
         },
@@ -334,7 +342,7 @@ GET https://steamcommunity.com/actions/EmoticonData
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1558804610,
+            "time_received": 1774028027,
             "appid": 1083560
         },
         {
@@ -342,7 +350,7 @@ GET https://steamcommunity.com/actions/EmoticonData
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1561581223,
+            "time_received": 1774028026,
             "appid": 1083560
         },
         {
@@ -350,7 +358,7 @@ GET https://steamcommunity.com/actions/EmoticonData
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1527184043,
+            "time_received": 1774028029,
             "appid": 866860
         },
         {
@@ -366,7 +374,7 @@ GET https://steamcommunity.com/actions/EmoticonData
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1561581220,
+            "time_received": 1774028031,
             "appid": 866860
         },
         {
@@ -374,23 +382,31 @@ GET https://steamcommunity.com/actions/EmoticonData
             "count": 1,
             "time_last_used": 1533758366,
             "use_count": 1,
-            "time_received": 1527184043,
+            "time_received": 1774028033,
             "appid": 866860
         },
         {
-            "name": ":goldfeatherduster:",
+            "name": ":love_seagull:",
             "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1561581218,
-            "appid": 866860
+            "time_received": 1722679449,
+            "appid": 2861690
+        },
+        {
+            "name": ":poop:",
+            "count": 1,
+            "time_last_used": null,
+            "use_count": null,
+            "time_received": 1722679301,
+            "appid": 113200
         },
         {
             "name": ":tga_drop:",
-            "count": 2,
+            "count": 1,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1576107856,
+            "time_received": 1774028018,
             "appid": 1205490
         },
         {
@@ -398,14 +414,14 @@ GET https://steamcommunity.com/actions/EmoticonData
             "count": 2,
             "time_last_used": null,
             "use_count": null,
-            "time_received": 1576107856,
+            "time_received": 1774028014,
             "appid": 1205490
         },
         {
             "name": ":cozybethesda:",
             "count": 1,
-            "time_last_used": 1625511755,
-            "use_count": 173,
+            "time_last_used": 1761161189,
+            "use_count": 489,
             "time_received": 1545765258,
             "appid": 991980
         },
@@ -420,8 +436,8 @@ GET https://steamcommunity.com/actions/EmoticonData
         {
             "name": ":cozyspaceengineersb:",
             "count": 1,
-            "time_last_used": 1624233443,
-            "use_count": 13,
+            "time_last_used": 1725044910,
+            "use_count": 36,
             "time_received": 1546399452,
             "appid": 991980
         },
@@ -444,10 +460,50 @@ GET https://steamcommunity.com/actions/EmoticonData
         {
             "name": ":luv:",
             "count": 1,
-            "time_last_used": 1625421085,
-            "use_count": 5,
+            "time_last_used": 1783008628,
+            "use_count": 27,
             "time_received": 1600278888,
             "appid": 431960
+        },
+        {
+            "name": ":BlitzLOL:",
+            "count": 1,
+            "time_last_used": null,
+            "use_count": null,
+            "time_received": 1774027983,
+            "appid": 2306810
+        },
+        {
+            "name": ":BlitzNoBro:",
+            "count": 1,
+            "time_last_used": null,
+            "use_count": null,
+            "time_received": 1774027988,
+            "appid": 2306810
+        },
+        {
+            "name": ":BlitzOnMyWay:",
+            "count": 1,
+            "time_last_used": null,
+            "use_count": null,
+            "time_received": 1774027990,
+            "appid": 2306810
+        },
+        {
+            "name": ":BlitzRoasted:",
+            "count": 1,
+            "time_last_used": null,
+            "use_count": null,
+            "time_received": 1774027981,
+            "appid": 2306810
+        },
+        {
+            "name": ":BlitzWeHaveAProblem:",
+            "count": 1,
+            "time_last_used": null,
+            "use_count": null,
+            "time_received": 1774027986,
+            "appid": 2306810
         },
         {
             "name": ":steambored:",
@@ -460,16 +516,16 @@ GET https://steamcommunity.com/actions/EmoticonData
         {
             "name": ":steamfacepalm:",
             "count": 1,
-            "time_last_used": 1571492976,
-            "use_count": 1,
+            "time_last_used": 1744570192,
+            "use_count": 5,
             "time_received": 0,
             "appid": 0
         },
         {
             "name": ":steamhappy:",
             "count": 1,
-            "time_last_used": 1617265299,
-            "use_count": 15,
+            "time_last_used": 1770497293,
+            "use_count": 20,
             "time_received": 0,
             "appid": 0
         },
@@ -508,16 +564,16 @@ GET https://steamcommunity.com/actions/EmoticonData
         {
             "name": ":steamthumbsdown:",
             "count": 1,
-            "time_last_used": null,
-            "use_count": null,
+            "time_last_used": 1707072804,
+            "use_count": 4,
             "time_received": 1608055200,
             "appid": 0
         },
         {
             "name": ":steamthumbsup:",
             "count": 1,
-            "time_last_used": null,
-            "use_count": null,
+            "time_last_used": 1788274331,
+            "use_count": 37,
             "time_received": 1608055200,
             "appid": 0
         }

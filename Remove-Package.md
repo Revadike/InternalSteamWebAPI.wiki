@@ -18,7 +18,7 @@
 > | `appid` | number | No | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 > | `packageid` | number | Yes | The Steam PackageID |
 > | `sessionid` | string | Yes | The value of the `sessionid` cookie |
-> | `wizard_ajax` | number \| boolean | No | `TODO` |
+> | `wizard_ajax` | number \| boolean | No | Set to `1`/`true` when the request is made via the wizard AJAX handler |
 
 ## Response
 > ### 200 OK
@@ -26,6 +26,11 @@
 > |:---|:---|:---|
 > | `hash` | string | The next wizard page |
 > | `success` | boolean | `true` if successful, `false` otherwise |
+
+> ### 403 Forbidden
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `success` | number | Whether the request was successful |
 
 ## Example
 ```

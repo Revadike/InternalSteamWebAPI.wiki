@@ -15,16 +15,16 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `origin` | string | `TODO` | `TODO` |
+> | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `games_owned` | number | `TODO` |
-> | `dlc_owned` | number | `TODO` |
-> | `dlc_not_owned` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `games_owned` | number | The number of games owned |
+> | `dlc_owned` | number | The number of DLC owned |
+> | `dlc_not_owned` | number | The number of DLC not owned |
 
 ## Example
 ```
@@ -33,8 +33,8 @@ GET https://store.steampowered.com/contenthub/ajaxgetdlcstatsforuser?origin=http
 ```json
 {
     "success": 1,
-    "games_owned": 13593,
-    "dlc_owned": 2276,
-    "dlc_not_owned": 18636
+    "games_owned": 15044,
+    "dlc_owned": 2872,
+    "dlc_not_owned": 29650
 }
 ```

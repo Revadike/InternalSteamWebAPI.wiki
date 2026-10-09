@@ -15,19 +15,25 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | boolean | `TODO` |
-> | `usstates[]` | array | `TODO` |
-> | `shippableusstates[]` | array | `TODO` |
-> | `countries[]` | array | `TODO` |
-> | `countries[].code` | string | `TODO` |
-> | `countries[].label` | string | `TODO` |
+> | `success` | boolean | Whether the request was successful |
+> | `usstates[]` | array | The US states |
+> | `shippableusstates[]` | array | The US states that can be shipped to |
+> | `countries[]` | array | The countries |
+> | `countries[].code` | string | The code |
+> | `countries[].label` | string | The label |
+
+> ### 403 Forbidden
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `success` | boolean | Whether the request was successful |
+> | `error` | string | The error message |
 
 ## Example
 ```

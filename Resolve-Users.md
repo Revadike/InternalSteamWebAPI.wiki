@@ -34,6 +34,9 @@
 > | []is_friend | boolean | If authenticated, whether this is a steam friend, else `false`. Omitted, if multiple steamids were provided. |
 > | []friends_in_common | number | If authenticated, how many friends in common, else `0`. Omitted, if multiple steamids were provided. |
 
+> ### 429 Too Many Requests
+> The response body is `null`.
+
 ## Example
 ```
 GET https://steamcommunity.com/actions/ajaxresolveusers?steamids=76561198034957967,76561198042965266

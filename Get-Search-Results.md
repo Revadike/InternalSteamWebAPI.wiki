@@ -15,10 +15,10 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `filter` | string | No | `TODO` |
+> | `filter` | string | No | The filter |
 > | `ignore_preferences` | string | No | `TODO` |
 > | `category1` | string | No | `998` for games, `994` for software, `21` for dlcs, `10` for demos, `990` for soundtracks, `989` for playtests, `997` for mods, `993` for hardware, `996` for bundles. Can be any combination of them joined by (%2C) `,` |
-> | `descids[]` | string | No | `TODO` |
+> | `descids[]` | string | No | Array of description IDs |
 > | `list_of_subs` | string | No | CSV of Steam SubIDs to return apps of. |
 > | `sort_by` | string | No | Determine the ordering.  |
 > | `json` | number | No | Determines whether returned JSON data is an HTML string or JSON. Either `0` (default), or `1`. |
@@ -37,9 +37,9 @@
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `desc` | string | `TODO` |
-> | `items[]` | array | `TODO` |
-> | `items[].name` | string | `TODO` |
-> | `items[].logo` | string | `TODO` |
+> | `items[]` | array | The items |
+> | `items[].name` | string | The name |
+> | `items[].logo` | string | URL of the logo |
 
 ## Example
 ```
@@ -50,204 +50,204 @@ GET https://store.steampowered.com/search/results/?filter=globaltopsellers&ignor
     "desc": "",
     "items": [
         {
-            "name": "コイカツ！ / Koikatsu Party",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1073440/capsule_sm_120.jpg?t=1617946786"
+            "name": "Stranded &amp; Naked",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3155980/2a3c2b32a947504016006d8c0068901995bbd828/capsule_sm_120.jpg?t=1791555944"
         },
         {
-            "name": "Lust Theory Season 1",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1607130/capsule_sm_120.jpg?t=1629976181"
+            "name": "Much Bigger Than my Boyfriend",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4718490/3f26693f1bcd8eaae0c28d0555582ebe005fe4b5/capsule_sm_120.jpg?t=1791538580"
         },
         {
-            "name": "Claire's Quest: GOLD",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1418760/capsule_sm_120.jpg?t=1630033599"
+            "name": "Isekai: Waifu Overlord",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3850550/026eb679d36b5bdfe93d156d3ed3121b45a49752/capsule_sm_120_alt_assets_3.jpg?t=1791194710"
         },
         {
-            "name": "She Will Punish Them",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1213740/capsule_sm_120.jpg?t=1629449988"
+            "name": "LoveCraft",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2692440/7a2322e1fdb60d17cdfcbf0c6ed612748ac7ca51/capsule_sm_120.jpg?t=1784221940"
         },
         {
-            "name": "Carnal Instinct",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1495320/capsule_sm_120.jpg?t=1624557009"
+            "name": "MalO On Camera Deluxxx",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4321030/37287cfaafdc31851289141dbff4ebd806fea400/capsule_sm_120.jpg?t=1791518760"
         },
         {
-            "name": "Cloud Meadow",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1223750/capsule_sm_120.jpg?t=1623866572"
+            "name": "Lust Goddess",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2808930/f5397798b257db65e1b97a3c7d20fb2e54953918/capsule_sm_120.jpg?t=1785489797"
+        },
+        {
+            "name": "Sex, Secrets &amp; Used Tech",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3576350/a65b8d42121106c09d5264c025bf751c7a003c27/capsule_sm_120.jpg?t=1790694689"
+        },
+        {
+            "name": "Drag'n Wash",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4739660/bc50d239d78353955d8afdd241ceccaeb92e93d2/capsule_sm_120.jpg?t=1789341978"
+        },
+        {
+            "name": "Ark Re:Code",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3587140/dab7d2957258d7a7afe57d6767093bb344148fdc/capsule_sm_120.jpg?t=1790580056"
         },
         {
             "name": "Being a DIK - Season 1",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1126320/capsule_sm_120.jpg?t=1620489521"
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1126320/e714c1b5cde88d0113abfe7e1bfff4b3ff282904/capsule_sm_120.jpg?t=1788193057"
         },
         {
-            "name": "HuniePop 2: Double Date",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/930210/capsule_sm_120.jpg?t=1617259121"
+            "name": "Lifeguard Holic",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4090260/509f94dc6e4e136a92f19bdc6524fd2cef03e227/capsule_sm_120.jpg?t=1790126933"
         },
         {
-            "name": "Subverse",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1034140/capsule_sm_120.jpg?t=1617793402"
+            "name": "Reclaiming the Lost",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3112280/6f1df5183ada5bb5e5d94addc6afe6d2da3462c5/capsule_sm_120.jpg?t=1790020482"
         },
         {
-            "name": "Succubus Cafe",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1520500/capsule_sm_120.jpg?t=1629380729"
+            "name": "Train45",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3711590/ba866dee75da0e5121e7518c35791bd09f28f2a3/capsule_sm_120.jpg?t=1783375187"
         },
         {
-            "name": "College Kings - Act I",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1463120/capsule_sm_120.jpg?t=1622832584"
+            "name": "Aeons Echo",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2832330/e85786b6188e9b7d30e7e4e9fcf983b966aa7bf4/capsule_sm_120.jpg?t=1790580033"
         },
         {
-            "name": "Sweet Shine",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1636420/capsule_sm_120.jpg?t=1629967847"
+            "name": "Room 404: Erotic Massage",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4110220/a3c2052c8cd379fc8592bdee4f41865ee58b5a66/capsule_sm_120.jpg?t=1789619164"
         },
         {
-            "name": "Robolife-Days with Aino",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1477810/capsule_sm_120.jpg?t=1626685143"
+            "name": "Anomalous Coffee Machine",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3173560/fe92aec71948ecfb813a01d0d98821d370c35c21/capsule_sm_120.jpg?t=1772704558"
         },
         {
-            "name": "Man of the House",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1148150/capsule_sm_120.jpg?t=1582237044"
+            "name": "Rise of Eros",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2346550/capsule_sm_120.jpg?t=1785386776"
         },
         {
-            "name": "Booty Calls",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/823550/capsule_sm_120.jpg?t=1628680223"
+            "name": "コイカツ！ / Koikatsu Party",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1073440/capsule_sm_120.jpg?t=1779379786"
         },
         {
-            "name": "VR HOT",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1571340/capsule_sm_120.jpg?t=1624526361"
+            "name": "TACOS - The Adventurous Couple's Original Story Season 1",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3962840/77f4697e4c0de0fa3fc743a384d4a1801e7348f9/capsule_sm_120.jpg?t=1789490949"
         },
         {
-            "name": "Living together with Fox Demon",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1528560/capsule_sm_120.jpg?t=1628943593"
+            "name": "Stripjong - Super Real Mahjong Venus Returns",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3718190/43a0eb04bf1b304cad6639ceee775fe99ba61086/capsule_sm_120.jpg?t=1788231586"
         },
         {
-            "name": "Acting Lessons",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1045520/capsule_sm_120.jpg?t=1595330837"
+            "name": "Throne of Desire",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496710/3b175fbd8183a2e072e54b9b9d0933df1f80015a/capsule_sm_120.jpg?t=1790298962"
         },
         {
-            "name": "BoneTown: The Second Coming Edition",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/288080/capsule_sm_120.jpg?t=1629753086"
+            "name": "Rebirth Pub",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3236900/5d38818459b11f1effd1859537a715894dbbad03/capsule_sm_120.jpg?t=1786804921"
         },
         {
-            "name": "City of Broken Dreamers: Book One",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1358250/capsule_sm_120.jpg?t=1596799493"
+            "name": "Everlusting Life",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3218710/9af78de80ff92cc51163e269b8b40b1d2bdd6355/capsule_sm_120_alt_assets_2.jpg?t=1791566902"
         },
         {
-            "name": "Meltys Quest",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/723090/capsule_sm_120.jpg?t=1620056789"
+            "name": "DARK HUNTER KURO",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150170/bc0e2bf3b9ab12b6c519895e7df02a383c63962e/capsule_sm_120.jpg?t=1790580737"
         },
         {
-            "name": "BustyBiz",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1443820/capsule_sm_120.jpg?t=1620818714"
+            "name": "FEMBOY FUTA HOUSE",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3602290/b3d0983c45feef3b160e53c96311220d13da3554/capsule_sm_120.jpg?t=1787152759"
         },
         {
-            "name": "Taimanin Collection: Battle Arena",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1330250/capsule_sm_120.jpg?t=1597997592"
+            "name": "Aquilon: Lust Guild",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4529700/e101311f156ad17c53a4c5df8e9b8a4b92d201a5/capsule_sm_120.jpg?t=1791558017"
         },
         {
-            "name": "Fake Lay",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1191420/capsule_sm_120.jpg?t=1629191123"
+            "name": "My Sweet Waifu Konko",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3099780/8b1ba3d3853c368c0d3be5c4c10e2bd1158ee280/capsule_sm_120.jpg?t=1791432331"
         },
         {
-            "name": "S.H.E.L.T.E.R. - An Apocalyptic Tale",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1394100/capsule_sm_120.jpg?t=1624555248"
+            "name": "Secret Glory Hole",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3192650/36198bd73225b4ef1f7ca4aab56256e5f0ffb1b1/capsule_sm_120.jpg?t=1791051373"
         },
         {
-            "name": "Project Venus.RP",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1678710/capsule_sm_120.jpg?t=1630070569"
+            "name": "The Censor DX Edition",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2755480/61ba93b8e6c43b81b94e9575a3d1250f9cbfd8cc/capsule_sm_120.jpg?t=1780026620"
         },
         {
-            "name": "PerfectLover",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1181140/capsule_sm_120.jpg?t=1629380730"
+            "name": "SPITE: Taking the Boss's Wife, Sister and Mother",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4242290/eecd72b3f3ad30dce54b5ed93e3af836bccb34b3/capsule_sm_120.jpg?t=1788746594"
         },
         {
-            "name": "VR Paradise",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/896890/capsule_sm_120.jpg?t=1622120888"
+            "name": "Summer Clover",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2458860/capsule_sm_120.jpg?t=1787936457"
         },
         {
-            "name": "Princess &amp; Conquest",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1083880/capsule_sm_120.jpg?t=1624343861"
+            "name": "Anthro Heat",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2236060/c00edd03bd5c2e9e9c15a51934b70f2b432940e0/capsule_sm_120.jpg?t=1782407016"
         },
         {
-            "name": "ISEKAI QUEST",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1268110/capsule_sm_120.jpg?t=1628565384"
+            "name": "Desert Stalker",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2899050/6adfa5289aaeb4b1796a032746d10f9e6042b272/capsule_sm_120.jpg?t=1766504818"
         },
         {
-            "name": "SWORD x HIME",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1384630/capsule_sm_120.jpg?t=1620461910"
+            "name": "Sin Spire",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3221770/6fda7078e177b91ddd8f9057a39a4aaedbae2610/capsule_sm_120.jpg?t=1769446868"
         },
         {
-            "name": "Summer with Mia Season 1",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1571170/capsule_sm_120.jpg?t=1627570356"
+            "name": "WebCam: Behind The Screen",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4341260/6b9176115776de8aa6ad38d49f72e93cbfa143bc/capsule_sm_120.jpg?t=1787819002"
         },
         {
-            "name": "Third Crisis",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1260820/capsule_sm_120.jpg?t=1627825516"
+            "name": "Prince of Suburbia - Part 1",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1896170/capsule_sm_120.jpg?t=1790322555"
         },
         {
-            "name": "Negligee: Spring Clean",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/511280/capsule_sm_120.jpg?t=1629496600"
+            "name": "Passion Industry",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3738950/e02f9d1670a4ebc88c8276b6556ed38ae6335971/capsule_sm_120_alt_assets_7.jpg?t=1791349345"
         },
         {
-            "name": "Love &amp; Sex: Second Base",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1264710/capsule_sm_120.jpg?t=1628842164"
+            "name": "Moka Love Relive♪",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4033150/1c5c9fbdfa7713cb0a7195fce43d1f40c8aa0e06/capsule_sm_120.jpg?t=1790737130"
         },
         {
-            "name": "Hunt and Snare",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/944330/capsule_sm_120.jpg?t=1623280354"
+            "name": "With the Devilish Her…",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4321510/52697aa74f2d1431aa4f4590352634d89b825425/capsule_sm_120.jpg?t=1788165264"
         },
         {
-            "name": "Lust from Beyond",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1035120/capsule_sm_120.jpg?t=1630067099"
+            "name": "HoneySelect2Libido DX",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1631080/capsule_sm_120.jpg?t=1666075237"
         },
         {
-            "name": "Hentai Femdom Sim: Femdom University",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1485100/capsule_sm_120.jpg?t=1628117631"
+            "name": "Carnal Instinct",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1495320/c01f0122df7c7c287bef426ac2fa246d54f15e20/capsule_sm_120.jpg?t=1779296360"
         },
         {
-            "name": "Seed of the Dead",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/958480/capsule_sm_120.jpg?t=1624117228"
+            "name": "Desire Empire",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4651940/96ec7b120f442fc4ee77dd381a53255dffb5c809/capsule_sm_120.jpg?t=1784817385"
         },
         {
-            "name": "HoneyHoneyHoney!",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1709590/capsule_sm_120.jpg?t=1629696806"
+            "name": "Karryn's Prison",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1619750/2879784ef98a2be70820c7d08e4a8822e80b6640/capsule_sm_120.jpg?t=1791003438"
         },
         {
-            "name": "Manor of Mystic Courtesans",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1180330/capsule_sm_120.jpg?t=1616563502"
+            "name": "Eropsychosis: The Project Elysiara",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3464000/1cb38a2ecab6904de8b475b418a51e7cdd085101/capsule_sm_120.jpg?t=1790668829"
         },
         {
-            "name": "Heavy Metal Babes",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1386950/capsule_sm_120.jpg?t=1621595972"
+            "name": "Mad Island",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2739590/capsule_sm_120.jpg?t=1747326361"
         },
         {
-            "name": "Sexorcist Academy",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1571690/capsule_sm_120.jpg?t=1621330772"
+            "name": "Risky Business",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4147190/5d267c6d780c913b38a674ea71266bdcbd882abb/capsule_sm_120.jpg?t=1789392588"
         },
         {
-            "name": "Fetish Locator Week One - Extended Edition",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1360980/capsule_sm_120.jpg?t=1629723301"
+            "name": "Horny Villa",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2903690/33c491a39bf39236a6d61e65fc334c0bd41fc5b6/capsule_sm_120_alt_assets_1.jpg?t=1790580305"
         },
         {
-            "name": "Futa Fix Dick Dine and Dash",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1173400/capsule_sm_120.jpg?t=1616149560"
+            "name": "Murders &amp; Mistresses",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3740030/80244beafe63cef56d359b6c2f056f458c9dc171/capsule_sm_120.jpg?t=1791015740"
         },
         {
-            "name": "Sylphine",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1561400/capsule_sm_120.jpg?t=1622506554"
+            "name": "Succubus Successor: Delilah's Juicy Journey",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3628950/e87e800acd164d959b18b8d8784b51b4e8249533/capsule_sm_120_alt_assets_0.jpg?t=1790314010"
         },
         {
-            "name": "Corruption of Champions II",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1292690/capsule_sm_120.jpg?t=1621890761"
-        },
-        {
-            "name": "OPPAI Academy Big, Bouncy, Booby Babes!",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1590600/capsule_sm_120.jpg?t=1623654444"
-        },
-        {
-            "name": "Devil Girl",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1466180/capsule_sm_120.jpg?t=1629404234"
-        },
-        {
-            "name": "Picture Perfect",
-            "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1357670/capsule_sm_120.jpg?t=1623796316"
+            "name": "Lewd Massage 💦🔞",
+            "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4373950/d8f6e8eeb20e6171354903dbe94067901a9fd324/capsule_sm_120.jpg?t=1791477425"
         }
     ]
 }

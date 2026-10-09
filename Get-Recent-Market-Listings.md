@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -15,629 +15,100 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `country ` | string |   YES  | `TODO` |
+> | `country ` | string | YES | The country  |
 > | `language` | string |   YES  | The language in which the response will be displayed |
 > | `currency` | string |   YES  | The currency in which the response will be displayed |
-> | `norender` | string |   NO   | `TODO` |
+> | `norender` | string | NO | `TODO` |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | boolean | `TODO` |
-> | `more` | boolean | `TODO` |
-> | `results_html` | boolean | `TODO` |
-> | `listinginfo` | object | `TODO` |
-> | `listinginfo.3392881508110156770` | object | `TODO` |
-> | `listinginfo.3392881508110156770.listingid` | string | `TODO` |
-> | `listinginfo.3392881508110156770.price` | number | `TODO` |
-> | `listinginfo.3392881508110156770.fee` | number | `TODO` |
-> | `listinginfo.3392881508110156770.publisher_fee_app` | number | `TODO` |
-> | `listinginfo.3392881508110156770.publisher_fee_percent` | string | `TODO` |
-> | `listinginfo.3392881508110156770.currencyid` | number | `TODO` |
-> | `listinginfo.3392881508110156770.steam_fee` | number | `TODO` |
-> | `listinginfo.3392881508110156770.publisher_fee` | number | `TODO` |
-> | `listinginfo.3392881508110156770.converted_price` | number | `TODO` |
-> | `listinginfo.3392881508110156770.converted_fee` | number | `TODO` |
-> | `listinginfo.3392881508110156770.converted_currencyid` | number | `TODO` |
-> | `listinginfo.3392881508110156770.converted_steam_fee` | number | `TODO` |
-> | `listinginfo.3392881508110156770.converted_publisher_fee` | number | `TODO` |
-> | `listinginfo.3392881508110156770.converted_price_per_unit` | number | `TODO` |
-> | `listinginfo.3392881508110156770.converted_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3392881508110156770.converted_steam_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3392881508110156770.converted_publisher_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3392881508110156770.asset` | object | `TODO` |
-> | `listinginfo.3392881508110156770.asset.currency` | number | `TODO` |
-> | `listinginfo.3392881508110156770.asset.appid` | number | `TODO` |
-> | `listinginfo.3392881508110156770.asset.contextid` | string | `TODO` |
-> | `listinginfo.3392881508110156770.asset.id` | string | `TODO` |
-> | `listinginfo.3392881508110156770.asset.amount` | string | `TODO` |
-> | `listinginfo.3385000208758484043` | object | `TODO` |
-> | `listinginfo.3385000208758484043.listingid` | string | `TODO` |
-> | `listinginfo.3385000208758484043.price` | number | `TODO` |
-> | `listinginfo.3385000208758484043.fee` | number | `TODO` |
-> | `listinginfo.3385000208758484043.publisher_fee_app` | number | `TODO` |
-> | `listinginfo.3385000208758484043.publisher_fee_percent` | string | `TODO` |
-> | `listinginfo.3385000208758484043.currencyid` | number | `TODO` |
-> | `listinginfo.3385000208758484043.asset` | object | `TODO` |
-> | `listinginfo.3385000208758484043.asset.currency` | number | `TODO` |
-> | `listinginfo.3385000208758484043.asset.appid` | number | `TODO` |
-> | `listinginfo.3385000208758484043.asset.contextid` | string | `TODO` |
-> | `listinginfo.3385000208758484043.asset.id` | string | `TODO` |
-> | `listinginfo.3385000208758484043.asset.amount` | string | `TODO` |
-> | `listinginfo.3395133307919636432` | object | `TODO` |
-> | `listinginfo.3395133307919636432.listingid` | string | `TODO` |
-> | `listinginfo.3395133307919636432.price` | number | `TODO` |
-> | `listinginfo.3395133307919636432.fee` | number | `TODO` |
-> | `listinginfo.3395133307919636432.publisher_fee_app` | number | `TODO` |
-> | `listinginfo.3395133307919636432.publisher_fee_percent` | string | `TODO` |
-> | `listinginfo.3395133307919636432.currencyid` | number | `TODO` |
-> | `listinginfo.3395133307919636432.steam_fee` | number | `TODO` |
-> | `listinginfo.3395133307919636432.publisher_fee` | number | `TODO` |
-> | `listinginfo.3395133307919636432.converted_price` | number | `TODO` |
-> | `listinginfo.3395133307919636432.converted_fee` | number | `TODO` |
-> | `listinginfo.3395133307919636432.converted_currencyid` | number | `TODO` |
-> | `listinginfo.3395133307919636432.converted_steam_fee` | number | `TODO` |
-> | `listinginfo.3395133307919636432.converted_publisher_fee` | number | `TODO` |
-> | `listinginfo.3395133307919636432.converted_price_per_unit` | number | `TODO` |
-> | `listinginfo.3395133307919636432.converted_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3395133307919636432.converted_steam_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3395133307919636432.converted_publisher_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3395133307919636432.asset` | object | `TODO` |
-> | `listinginfo.3395133307919636432.asset.currency` | number | `TODO` |
-> | `listinginfo.3395133307919636432.asset.appid` | number | `TODO` |
-> | `listinginfo.3395133307919636432.asset.contextid` | string | `TODO` |
-> | `listinginfo.3395133307919636432.asset.id` | string | `TODO` |
-> | `listinginfo.3395133307919636432.asset.amount` | string | `TODO` |
-> | `listinginfo.3388377908490327146` | object | `TODO` |
-> | `listinginfo.3388377908490327146.listingid` | string | `TODO` |
-> | `listinginfo.3388377908490327146.price` | number | `TODO` |
-> | `listinginfo.3388377908490327146.fee` | number | `TODO` |
-> | `listinginfo.3388377908490327146.publisher_fee_app` | number | `TODO` |
-> | `listinginfo.3388377908490327146.publisher_fee_percent` | string | `TODO` |
-> | `listinginfo.3388377908490327146.currencyid` | number | `TODO` |
-> | `listinginfo.3388377908490327146.steam_fee` | number | `TODO` |
-> | `listinginfo.3388377908490327146.publisher_fee` | number | `TODO` |
-> | `listinginfo.3388377908490327146.converted_price` | number | `TODO` |
-> | `listinginfo.3388377908490327146.converted_fee` | number | `TODO` |
-> | `listinginfo.3388377908490327146.converted_currencyid` | number | `TODO` |
-> | `listinginfo.3388377908490327146.converted_steam_fee` | number | `TODO` |
-> | `listinginfo.3388377908490327146.converted_publisher_fee` | number | `TODO` |
-> | `listinginfo.3388377908490327146.converted_price_per_unit` | number | `TODO` |
-> | `listinginfo.3388377908490327146.converted_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3388377908490327146.converted_steam_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3388377908490327146.converted_publisher_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3388377908490327146.asset` | object | `TODO` |
-> | `listinginfo.3388377908490327146.asset.currency` | number | `TODO` |
-> | `listinginfo.3388377908490327146.asset.appid` | number | `TODO` |
-> | `listinginfo.3388377908490327146.asset.contextid` | string | `TODO` |
-> | `listinginfo.3388377908490327146.asset.id` | string | `TODO` |
-> | `listinginfo.3388377908490327146.asset.amount` | string | `TODO` |
-> | `listinginfo.3388377908490326546` | object | `TODO` |
-> | `listinginfo.3388377908490326546.listingid` | string | `TODO` |
-> | `listinginfo.3388377908490326546.price` | number | `TODO` |
-> | `listinginfo.3388377908490326546.fee` | number | `TODO` |
-> | `listinginfo.3388377908490326546.publisher_fee_app` | number | `TODO` |
-> | `listinginfo.3388377908490326546.publisher_fee_percent` | string | `TODO` |
-> | `listinginfo.3388377908490326546.currencyid` | number | `TODO` |
-> | `listinginfo.3388377908490326546.steam_fee` | number | `TODO` |
-> | `listinginfo.3388377908490326546.publisher_fee` | number | `TODO` |
-> | `listinginfo.3388377908490326546.converted_price` | number | `TODO` |
-> | `listinginfo.3388377908490326546.converted_fee` | number | `TODO` |
-> | `listinginfo.3388377908490326546.converted_currencyid` | number | `TODO` |
-> | `listinginfo.3388377908490326546.converted_steam_fee` | number | `TODO` |
-> | `listinginfo.3388377908490326546.converted_publisher_fee` | number | `TODO` |
-> | `listinginfo.3388377908490326546.converted_price_per_unit` | number | `TODO` |
-> | `listinginfo.3388377908490326546.converted_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3388377908490326546.converted_steam_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3388377908490326546.converted_publisher_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3388377908490326546.asset` | object | `TODO` |
-> | `listinginfo.3388377908490326546.asset.currency` | number | `TODO` |
-> | `listinginfo.3388377908490326546.asset.appid` | number | `TODO` |
-> | `listinginfo.3388377908490326546.asset.contextid` | string | `TODO` |
-> | `listinginfo.3388377908490326546.asset.id` | string | `TODO` |
-> | `listinginfo.3388377908490326546.asset.amount` | string | `TODO` |
-> | `listinginfo.3388377908490326466` | object | `TODO` |
-> | `listinginfo.3388377908490326466.listingid` | string | `TODO` |
-> | `listinginfo.3388377908490326466.price` | number | `TODO` |
-> | `listinginfo.3388377908490326466.fee` | number | `TODO` |
-> | `listinginfo.3388377908490326466.publisher_fee_app` | number | `TODO` |
-> | `listinginfo.3388377908490326466.publisher_fee_percent` | string | `TODO` |
-> | `listinginfo.3388377908490326466.currencyid` | number | `TODO` |
-> | `listinginfo.3388377908490326466.steam_fee` | number | `TODO` |
-> | `listinginfo.3388377908490326466.publisher_fee` | number | `TODO` |
-> | `listinginfo.3388377908490326466.converted_price` | number | `TODO` |
-> | `listinginfo.3388377908490326466.converted_fee` | number | `TODO` |
-> | `listinginfo.3388377908490326466.converted_currencyid` | number | `TODO` |
-> | `listinginfo.3388377908490326466.converted_steam_fee` | number | `TODO` |
-> | `listinginfo.3388377908490326466.converted_publisher_fee` | number | `TODO` |
-> | `listinginfo.3388377908490326466.converted_price_per_unit` | number | `TODO` |
-> | `listinginfo.3388377908490326466.converted_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3388377908490326466.converted_steam_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3388377908490326466.converted_publisher_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3388377908490326466.asset` | object | `TODO` |
-> | `listinginfo.3388377908490326466.asset.currency` | number | `TODO` |
-> | `listinginfo.3388377908490326466.asset.appid` | number | `TODO` |
-> | `listinginfo.3388377908490326466.asset.contextid` | string | `TODO` |
-> | `listinginfo.3388377908490326466.asset.id` | string | `TODO` |
-> | `listinginfo.3388377908490326466.asset.amount` | string | `TODO` |
-> | `listinginfo.3396259207832296533` | object | `TODO` |
-> | `listinginfo.3396259207832296533.listingid` | string | `TODO` |
-> | `listinginfo.3396259207832296533.price` | number | `TODO` |
-> | `listinginfo.3396259207832296533.fee` | number | `TODO` |
-> | `listinginfo.3396259207832296533.publisher_fee_app` | number | `TODO` |
-> | `listinginfo.3396259207832296533.publisher_fee_percent` | string | `TODO` |
-> | `listinginfo.3396259207832296533.currencyid` | number | `TODO` |
-> | `listinginfo.3396259207832296533.steam_fee` | number | `TODO` |
-> | `listinginfo.3396259207832296533.publisher_fee` | number | `TODO` |
-> | `listinginfo.3396259207832296533.converted_price` | number | `TODO` |
-> | `listinginfo.3396259207832296533.converted_fee` | number | `TODO` |
-> | `listinginfo.3396259207832296533.converted_currencyid` | number | `TODO` |
-> | `listinginfo.3396259207832296533.converted_steam_fee` | number | `TODO` |
-> | `listinginfo.3396259207832296533.converted_publisher_fee` | number | `TODO` |
-> | `listinginfo.3396259207832296533.converted_price_per_unit` | number | `TODO` |
-> | `listinginfo.3396259207832296533.converted_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3396259207832296533.converted_steam_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3396259207832296533.converted_publisher_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3396259207832296533.asset` | object | `TODO` |
-> | `listinginfo.3396259207832296533.asset.currency` | number | `TODO` |
-> | `listinginfo.3396259207832296533.asset.appid` | number | `TODO` |
-> | `listinginfo.3396259207832296533.asset.contextid` | string | `TODO` |
-> | `listinginfo.3396259207832296533.asset.id` | string | `TODO` |
-> | `listinginfo.3396259207832296533.asset.amount` | string | `TODO` |
-> | `listinginfo.3391755608202996249` | object | `TODO` |
-> | `listinginfo.3391755608202996249.listingid` | string | `TODO` |
-> | `listinginfo.3391755608202996249.price` | number | `TODO` |
-> | `listinginfo.3391755608202996249.fee` | number | `TODO` |
-> | `listinginfo.3391755608202996249.publisher_fee_app` | number | `TODO` |
-> | `listinginfo.3391755608202996249.publisher_fee_percent` | string | `TODO` |
-> | `listinginfo.3391755608202996249.currencyid` | number | `TODO` |
-> | `listinginfo.3391755608202996249.steam_fee` | number | `TODO` |
-> | `listinginfo.3391755608202996249.publisher_fee` | number | `TODO` |
-> | `listinginfo.3391755608202996249.converted_price` | number | `TODO` |
-> | `listinginfo.3391755608202996249.converted_fee` | number | `TODO` |
-> | `listinginfo.3391755608202996249.converted_currencyid` | number | `TODO` |
-> | `listinginfo.3391755608202996249.converted_steam_fee` | number | `TODO` |
-> | `listinginfo.3391755608202996249.converted_publisher_fee` | number | `TODO` |
-> | `listinginfo.3391755608202996249.converted_price_per_unit` | number | `TODO` |
-> | `listinginfo.3391755608202996249.converted_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3391755608202996249.converted_steam_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3391755608202996249.converted_publisher_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3391755608202996249.asset` | object | `TODO` |
-> | `listinginfo.3391755608202996249.asset.currency` | number | `TODO` |
-> | `listinginfo.3391755608202996249.asset.appid` | number | `TODO` |
-> | `listinginfo.3391755608202996249.asset.contextid` | string | `TODO` |
-> | `listinginfo.3391755608202996249.asset.id` | string | `TODO` |
-> | `listinginfo.3391755608202996249.asset.amount` | string | `TODO` |
-> | `listinginfo.3391755608202996209` | object | `TODO` |
-> | `listinginfo.3391755608202996209.listingid` | string | `TODO` |
-> | `listinginfo.3391755608202996209.price` | number | `TODO` |
-> | `listinginfo.3391755608202996209.fee` | number | `TODO` |
-> | `listinginfo.3391755608202996209.publisher_fee_app` | number | `TODO` |
-> | `listinginfo.3391755608202996209.publisher_fee_percent` | string | `TODO` |
-> | `listinginfo.3391755608202996209.currencyid` | number | `TODO` |
-> | `listinginfo.3391755608202996209.steam_fee` | number | `TODO` |
-> | `listinginfo.3391755608202996209.publisher_fee` | number | `TODO` |
-> | `listinginfo.3391755608202996209.converted_price` | number | `TODO` |
-> | `listinginfo.3391755608202996209.converted_fee` | number | `TODO` |
-> | `listinginfo.3391755608202996209.converted_currencyid` | number | `TODO` |
-> | `listinginfo.3391755608202996209.converted_steam_fee` | number | `TODO` |
-> | `listinginfo.3391755608202996209.converted_publisher_fee` | number | `TODO` |
-> | `listinginfo.3391755608202996209.converted_price_per_unit` | number | `TODO` |
-> | `listinginfo.3391755608202996209.converted_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3391755608202996209.converted_steam_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3391755608202996209.converted_publisher_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3391755608202996209.asset` | object | `TODO` |
-> | `listinginfo.3391755608202996209.asset.currency` | number | `TODO` |
-> | `listinginfo.3391755608202996209.asset.appid` | number | `TODO` |
-> | `listinginfo.3391755608202996209.asset.contextid` | string | `TODO` |
-> | `listinginfo.3391755608202996209.asset.id` | string | `TODO` |
-> | `listinginfo.3391755608202996209.asset.amount` | string | `TODO` |
-> | `listinginfo.3391755608202985909` | object | `TODO` |
-> | `listinginfo.3391755608202985909.listingid` | string | `TODO` |
-> | `listinginfo.3391755608202985909.price` | number | `TODO` |
-> | `listinginfo.3391755608202985909.fee` | number | `TODO` |
-> | `listinginfo.3391755608202985909.publisher_fee_app` | number | `TODO` |
-> | `listinginfo.3391755608202985909.publisher_fee_percent` | string | `TODO` |
-> | `listinginfo.3391755608202985909.currencyid` | number | `TODO` |
-> | `listinginfo.3391755608202985909.steam_fee` | number | `TODO` |
-> | `listinginfo.3391755608202985909.publisher_fee` | number | `TODO` |
-> | `listinginfo.3391755608202985909.converted_price` | number | `TODO` |
-> | `listinginfo.3391755608202985909.converted_fee` | number | `TODO` |
-> | `listinginfo.3391755608202985909.converted_currencyid` | number | `TODO` |
-> | `listinginfo.3391755608202985909.converted_steam_fee` | number | `TODO` |
-> | `listinginfo.3391755608202985909.converted_publisher_fee` | number | `TODO` |
-> | `listinginfo.3391755608202985909.converted_price_per_unit` | number | `TODO` |
-> | `listinginfo.3391755608202985909.converted_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3391755608202985909.converted_steam_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3391755608202985909.converted_publisher_fee_per_unit` | number | `TODO` |
-> | `listinginfo.3391755608202985909.asset` | object | `TODO` |
-> | `listinginfo.3391755608202985909.asset.currency` | number | `TODO` |
-> | `listinginfo.3391755608202985909.asset.appid` | number | `TODO` |
-> | `listinginfo.3391755608202985909.asset.contextid` | string | `TODO` |
-> | `listinginfo.3391755608202985909.asset.id` | string | `TODO` |
-> | `listinginfo.3391755608202985909.asset.amount` | string | `TODO` |
-> | `listinginfo.3391755608202985909.asset.market_actions[]` | array | `TODO` |
-> | `listinginfo.3391755608202985909.asset.market_actions[].link` | string | `TODO` |
-> | `listinginfo.3391755608202985909.asset.market_actions[].name` | string | `TODO` |
-> | `purchaseinfo[]` | array | `TODO` |
-> | `assets` | object | `TODO` |
-> | `assets.440` | object | `TODO` |
-> | `assets.440.2` | object | `TODO` |
-> | `assets.440.2.10383686525` | object | `TODO` |
-> | `assets.440.2.10383686525.currency` | number | `TODO` |
-> | `assets.440.2.10383686525.appid` | number | `TODO` |
-> | `assets.440.2.10383686525.contextid` | string | `TODO` |
-> | `assets.440.2.10383686525.id` | string | `TODO` |
-> | `assets.440.2.10383686525.classid` | string | `TODO` |
-> | `assets.440.2.10383686525.instanceid` | string | `TODO` |
-> | `assets.440.2.10383686525.amount` | string | `TODO` |
-> | `assets.440.2.10383686525.status` | number | `TODO` |
-> | `assets.440.2.10383686525.original_amount` | string | `TODO` |
-> | `assets.440.2.10383686525.unowned_id` | string | `TODO` |
-> | `assets.440.2.10383686525.unowned_contextid` | string | `TODO` |
-> | `assets.440.2.10383686525.background_color` | string | `TODO` |
-> | `assets.440.2.10383686525.icon_url` | string | `TODO` |
-> | `assets.440.2.10383686525.icon_url_large` | string | `TODO` |
-> | `assets.440.2.10383686525.descriptions[]` | array | `TODO` |
-> | `assets.440.2.10383686525.descriptions[].value` | string | `TODO` |
-> | `assets.440.2.10383686525.descriptions[].color` | string | `TODO` |
-> | `assets.440.2.10383686525.tradable` | number | `TODO` |
-> | `assets.440.2.10383686525.actions[]` | array | `TODO` |
-> | `assets.440.2.10383686525.actions[].link` | string | `TODO` |
-> | `assets.440.2.10383686525.actions[].name` | string | `TODO` |
-> | `assets.440.2.10383686525.name` | string | `TODO` |
-> | `assets.440.2.10383686525.name_color` | string | `TODO` |
-> | `assets.440.2.10383686525.type` | string | `TODO` |
-> | `assets.440.2.10383686525.market_name` | string | `TODO` |
-> | `assets.440.2.10383686525.market_hash_name` | string | `TODO` |
-> | `assets.440.2.10383686525.commodity` | number | `TODO` |
-> | `assets.440.2.10383686525.market_tradable_restriction` | number | `TODO` |
-> | `assets.440.2.10383686525.market_marketable_restriction` | number | `TODO` |
-> | `assets.440.2.10383686525.marketable` | number | `TODO` |
-> | `assets.440.2.10383686525.app_icon` | string | `TODO` |
-> | `assets.440.2.10383686525.owner` | number | `TODO` |
-> | `assets.570` | object | `TODO` |
-> | `assets.570.2` | object | `TODO` |
-> | `assets.570.2.20855100780` | object | `TODO` |
-> | `assets.570.2.20855100780.currency` | number | `TODO` |
-> | `assets.570.2.20855100780.appid` | number | `TODO` |
-> | `assets.570.2.20855100780.contextid` | string | `TODO` |
-> | `assets.570.2.20855100780.id` | string | `TODO` |
-> | `assets.570.2.20855100780.classid` | string | `TODO` |
-> | `assets.570.2.20855100780.instanceid` | string | `TODO` |
-> | `assets.570.2.20855100780.amount` | string | `TODO` |
-> | `assets.570.2.20855100780.status` | number | `TODO` |
-> | `assets.570.2.20855100780.original_amount` | string | `TODO` |
-> | `assets.570.2.20855100780.unowned_id` | string | `TODO` |
-> | `assets.570.2.20855100780.unowned_contextid` | string | `TODO` |
-> | `assets.570.2.20855100780.background_color` | string | `TODO` |
-> | `assets.570.2.20855100780.icon_url` | string | `TODO` |
-> | `assets.570.2.20855100780.icon_url_large` | string | `TODO` |
-> | `assets.570.2.20855100780.descriptions[]` | array | `TODO` |
-> | `assets.570.2.20855100780.descriptions[].type` | string | `TODO` |
-> | `assets.570.2.20855100780.descriptions[].value` | string | `TODO` |
-> | `assets.570.2.20855100780.tradable` | number | `TODO` |
-> | `assets.570.2.20855100780.name` | string | `TODO` |
-> | `assets.570.2.20855100780.name_color` | string | `TODO` |
-> | `assets.570.2.20855100780.type` | string | `TODO` |
-> | `assets.570.2.20855100780.market_name` | string | `TODO` |
-> | `assets.570.2.20855100780.market_hash_name` | string | `TODO` |
-> | `assets.570.2.20855100780.commodity` | number | `TODO` |
-> | `assets.570.2.20855100780.market_tradable_restriction` | number | `TODO` |
-> | `assets.570.2.20855100780.market_marketable_restriction` | number | `TODO` |
-> | `assets.570.2.20855100780.marketable` | number | `TODO` |
-> | `assets.570.2.20855100780.app_icon` | string | `TODO` |
-> | `assets.570.2.20855100780.owner` | number | `TODO` |
-> | `assets.730` | object | `TODO` |
-> | `assets.730.2` | object | `TODO` |
-> | `assets.730.2.22856441785` | object | `TODO` |
-> | `assets.730.2.22856441785.currency` | number | `TODO` |
-> | `assets.730.2.22856441785.appid` | number | `TODO` |
-> | `assets.730.2.22856441785.contextid` | string | `TODO` |
-> | `assets.730.2.22856441785.id` | string | `TODO` |
-> | `assets.730.2.22856441785.classid` | string | `TODO` |
-> | `assets.730.2.22856441785.instanceid` | string | `TODO` |
-> | `assets.730.2.22856441785.amount` | string | `TODO` |
-> | `assets.730.2.22856441785.status` | number | `TODO` |
-> | `assets.730.2.22856441785.original_amount` | string | `TODO` |
-> | `assets.730.2.22856441785.unowned_id` | string | `TODO` |
-> | `assets.730.2.22856441785.unowned_contextid` | string | `TODO` |
-> | `assets.730.2.22856441785.background_color` | string | `TODO` |
-> | `assets.730.2.22856441785.icon_url` | string | `TODO` |
-> | `assets.730.2.22856441785.icon_url_large` | string | `TODO` |
-> | `assets.730.2.22856441785.descriptions[]` | array | `TODO` |
-> | `assets.730.2.22856441785.descriptions[].type` | string | `TODO` |
-> | `assets.730.2.22856441785.descriptions[].value` | string | `TODO` |
-> | `assets.730.2.22856441785.tradable` | number | `TODO` |
-> | `assets.730.2.22856441785.actions[]` | array | `TODO` |
-> | `assets.730.2.22856441785.actions[].link` | string | `TODO` |
-> | `assets.730.2.22856441785.actions[].name` | string | `TODO` |
-> | `assets.730.2.22856441785.name` | string | `TODO` |
-> | `assets.730.2.22856441785.name_color` | string | `TODO` |
-> | `assets.730.2.22856441785.type` | string | `TODO` |
-> | `assets.730.2.22856441785.market_name` | string | `TODO` |
-> | `assets.730.2.22856441785.market_hash_name` | string | `TODO` |
-> | `assets.730.2.22856441785.market_actions[]` | array | `TODO` |
-> | `assets.730.2.22856441785.market_actions[].link` | string | `TODO` |
-> | `assets.730.2.22856441785.market_actions[].name` | string | `TODO` |
-> | `assets.730.2.22856441785.commodity` | number | `TODO` |
-> | `assets.730.2.22856441785.market_tradable_restriction` | number | `TODO` |
-> | `assets.730.2.22856441785.marketable` | number | `TODO` |
-> | `assets.730.2.22856441785.app_icon` | string | `TODO` |
-> | `assets.730.2.22856441785.owner` | number | `TODO` |
-> | `assets.753` | object | `TODO` |
-> | `assets.753.6` | object | `TODO` |
-> | `assets.753.6.17752139069` | object | `TODO` |
-> | `assets.753.6.17752139069.currency` | number | `TODO` |
-> | `assets.753.6.17752139069.appid` | number | `TODO` |
-> | `assets.753.6.17752139069.contextid` | string | `TODO` |
-> | `assets.753.6.17752139069.id` | string | `TODO` |
-> | `assets.753.6.17752139069.classid` | string | `TODO` |
-> | `assets.753.6.17752139069.instanceid` | string | `TODO` |
-> | `assets.753.6.17752139069.amount` | string | `TODO` |
-> | `assets.753.6.17752139069.status` | number | `TODO` |
-> | `assets.753.6.17752139069.original_amount` | string | `TODO` |
-> | `assets.753.6.17752139069.unowned_id` | string | `TODO` |
-> | `assets.753.6.17752139069.unowned_contextid` | string | `TODO` |
-> | `assets.753.6.17752139069.background_color` | string | `TODO` |
-> | `assets.753.6.17752139069.icon_url` | string | `TODO` |
-> | `assets.753.6.17752139069.icon_url_large` | string | `TODO` |
-> | `assets.753.6.17752139069.descriptions[]` | array | `TODO` |
-> | `assets.753.6.17752139069.descriptions[].value` | string | `TODO` |
-> | `assets.753.6.17752139069.tradable` | number | `TODO` |
-> | `assets.753.6.17752139069.owner_actions[]` | array | `TODO` |
-> | `assets.753.6.17752139069.owner_actions[].link` | string | `TODO` |
-> | `assets.753.6.17752139069.owner_actions[].name` | string | `TODO` |
-> | `assets.753.6.17752139069.name` | string | `TODO` |
-> | `assets.753.6.17752139069.type` | string | `TODO` |
-> | `assets.753.6.17752139069.market_name` | string | `TODO` |
-> | `assets.753.6.17752139069.market_hash_name` | string | `TODO` |
-> | `assets.753.6.17752139069.market_fee_app` | number | `TODO` |
-> | `assets.753.6.17752139069.commodity` | number | `TODO` |
-> | `assets.753.6.17752139069.market_tradable_restriction` | number | `TODO` |
-> | `assets.753.6.17752139069.market_marketable_restriction` | number | `TODO` |
-> | `assets.753.6.17752139069.marketable` | number | `TODO` |
-> | `assets.753.6.17752139069.app_icon` | string | `TODO` |
-> | `assets.753.6.17752139069.owner` | number | `TODO` |
-> | `assets.753.6.15195341344` | object | `TODO` |
-> | `assets.753.6.15195341344.currency` | number | `TODO` |
-> | `assets.753.6.15195341344.appid` | number | `TODO` |
-> | `assets.753.6.15195341344.contextid` | string | `TODO` |
-> | `assets.753.6.15195341344.id` | string | `TODO` |
-> | `assets.753.6.15195341344.classid` | string | `TODO` |
-> | `assets.753.6.15195341344.instanceid` | string | `TODO` |
-> | `assets.753.6.15195341344.amount` | string | `TODO` |
-> | `assets.753.6.15195341344.status` | number | `TODO` |
-> | `assets.753.6.15195341344.original_amount` | string | `TODO` |
-> | `assets.753.6.15195341344.unowned_id` | string | `TODO` |
-> | `assets.753.6.15195341344.unowned_contextid` | string | `TODO` |
-> | `assets.753.6.15195341344.background_color` | string | `TODO` |
-> | `assets.753.6.15195341344.icon_url` | string | `TODO` |
-> | `assets.753.6.15195341344.icon_url_large` | string | `TODO` |
-> | `assets.753.6.15195341344.descriptions[]` | array | `TODO` |
-> | `assets.753.6.15195341344.descriptions[].value` | string | `TODO` |
-> | `assets.753.6.15195341344.tradable` | number | `TODO` |
-> | `assets.753.6.15195341344.owner_actions[]` | array | `TODO` |
-> | `assets.753.6.15195341344.owner_actions[].link` | string | `TODO` |
-> | `assets.753.6.15195341344.owner_actions[].name` | string | `TODO` |
-> | `assets.753.6.15195341344.name` | string | `TODO` |
-> | `assets.753.6.15195341344.type` | string | `TODO` |
-> | `assets.753.6.15195341344.market_name` | string | `TODO` |
-> | `assets.753.6.15195341344.market_hash_name` | string | `TODO` |
-> | `assets.753.6.15195341344.market_fee_app` | number | `TODO` |
-> | `assets.753.6.15195341344.commodity` | number | `TODO` |
-> | `assets.753.6.15195341344.market_tradable_restriction` | number | `TODO` |
-> | `assets.753.6.15195341344.market_marketable_restriction` | number | `TODO` |
-> | `assets.753.6.15195341344.marketable` | number | `TODO` |
-> | `assets.753.6.15195341344.app_icon` | string | `TODO` |
-> | `assets.753.6.15195341344.owner` | number | `TODO` |
-> | `assets.753.6.17749568970` | object | `TODO` |
-> | `assets.753.6.17749568970.currency` | number | `TODO` |
-> | `assets.753.6.17749568970.appid` | number | `TODO` |
-> | `assets.753.6.17749568970.contextid` | string | `TODO` |
-> | `assets.753.6.17749568970.id` | string | `TODO` |
-> | `assets.753.6.17749568970.classid` | string | `TODO` |
-> | `assets.753.6.17749568970.instanceid` | string | `TODO` |
-> | `assets.753.6.17749568970.amount` | string | `TODO` |
-> | `assets.753.6.17749568970.status` | number | `TODO` |
-> | `assets.753.6.17749568970.original_amount` | string | `TODO` |
-> | `assets.753.6.17749568970.unowned_id` | string | `TODO` |
-> | `assets.753.6.17749568970.unowned_contextid` | string | `TODO` |
-> | `assets.753.6.17749568970.background_color` | string | `TODO` |
-> | `assets.753.6.17749568970.icon_url` | string | `TODO` |
-> | `assets.753.6.17749568970.icon_url_large` | string | `TODO` |
-> | `assets.753.6.17749568970.descriptions[]` | array | `TODO` |
-> | `assets.753.6.17749568970.descriptions[].value` | string | `TODO` |
-> | `assets.753.6.17749568970.tradable` | number | `TODO` |
-> | `assets.753.6.17749568970.owner_actions[]` | array | `TODO` |
-> | `assets.753.6.17749568970.owner_actions[].link` | string | `TODO` |
-> | `assets.753.6.17749568970.owner_actions[].name` | string | `TODO` |
-> | `assets.753.6.17749568970.name` | string | `TODO` |
-> | `assets.753.6.17749568970.type` | string | `TODO` |
-> | `assets.753.6.17749568970.market_name` | string | `TODO` |
-> | `assets.753.6.17749568970.market_hash_name` | string | `TODO` |
-> | `assets.753.6.17749568970.market_fee_app` | number | `TODO` |
-> | `assets.753.6.17749568970.commodity` | number | `TODO` |
-> | `assets.753.6.17749568970.market_tradable_restriction` | number | `TODO` |
-> | `assets.753.6.17749568970.market_marketable_restriction` | number | `TODO` |
-> | `assets.753.6.17749568970.marketable` | number | `TODO` |
-> | `assets.753.6.17749568970.item_expiration` | string | `TODO` |
-> | `assets.753.6.17749568970.app_icon` | string | `TODO` |
-> | `assets.753.6.17749568970.owner` | number | `TODO` |
-> | `assets.753.6.17748964389` | object | `TODO` |
-> | `assets.753.6.17748964389.currency` | number | `TODO` |
-> | `assets.753.6.17748964389.appid` | number | `TODO` |
-> | `assets.753.6.17748964389.contextid` | string | `TODO` |
-> | `assets.753.6.17748964389.id` | string | `TODO` |
-> | `assets.753.6.17748964389.classid` | string | `TODO` |
-> | `assets.753.6.17748964389.instanceid` | string | `TODO` |
-> | `assets.753.6.17748964389.amount` | string | `TODO` |
-> | `assets.753.6.17748964389.status` | number | `TODO` |
-> | `assets.753.6.17748964389.original_amount` | string | `TODO` |
-> | `assets.753.6.17748964389.unowned_id` | string | `TODO` |
-> | `assets.753.6.17748964389.unowned_contextid` | string | `TODO` |
-> | `assets.753.6.17748964389.background_color` | string | `TODO` |
-> | `assets.753.6.17748964389.icon_url` | string | `TODO` |
-> | `assets.753.6.17748964389.icon_url_large` | string | `TODO` |
-> | `assets.753.6.17748964389.descriptions[]` | array | `TODO` |
-> | `assets.753.6.17748964389.descriptions[].value` | string | `TODO` |
-> | `assets.753.6.17748964389.tradable` | number | `TODO` |
-> | `assets.753.6.17748964389.owner_actions[]` | array | `TODO` |
-> | `assets.753.6.17748964389.owner_actions[].link` | string | `TODO` |
-> | `assets.753.6.17748964389.owner_actions[].name` | string | `TODO` |
-> | `assets.753.6.17748964389.name` | string | `TODO` |
-> | `assets.753.6.17748964389.type` | string | `TODO` |
-> | `assets.753.6.17748964389.market_name` | string | `TODO` |
-> | `assets.753.6.17748964389.market_hash_name` | string | `TODO` |
-> | `assets.753.6.17748964389.market_fee_app` | number | `TODO` |
-> | `assets.753.6.17748964389.commodity` | number | `TODO` |
-> | `assets.753.6.17748964389.market_tradable_restriction` | number | `TODO` |
-> | `assets.753.6.17748964389.market_marketable_restriction` | number | `TODO` |
-> | `assets.753.6.17748964389.marketable` | number | `TODO` |
-> | `assets.753.6.17748964389.item_expiration` | string | `TODO` |
-> | `assets.753.6.17748964389.app_icon` | string | `TODO` |
-> | `assets.753.6.17748964389.owner` | number | `TODO` |
-> | `assets.753.6.17749573477` | object | `TODO` |
-> | `assets.753.6.17749573477.currency` | number | `TODO` |
-> | `assets.753.6.17749573477.appid` | number | `TODO` |
-> | `assets.753.6.17749573477.contextid` | string | `TODO` |
-> | `assets.753.6.17749573477.id` | string | `TODO` |
-> | `assets.753.6.17749573477.classid` | string | `TODO` |
-> | `assets.753.6.17749573477.instanceid` | string | `TODO` |
-> | `assets.753.6.17749573477.amount` | string | `TODO` |
-> | `assets.753.6.17749573477.status` | number | `TODO` |
-> | `assets.753.6.17749573477.original_amount` | string | `TODO` |
-> | `assets.753.6.17749573477.unowned_id` | string | `TODO` |
-> | `assets.753.6.17749573477.unowned_contextid` | string | `TODO` |
-> | `assets.753.6.17749573477.background_color` | string | `TODO` |
-> | `assets.753.6.17749573477.icon_url` | string | `TODO` |
-> | `assets.753.6.17749573477.icon_url_large` | string | `TODO` |
-> | `assets.753.6.17749573477.descriptions[]` | array | `TODO` |
-> | `assets.753.6.17749573477.descriptions[].value` | string | `TODO` |
-> | `assets.753.6.17749573477.tradable` | number | `TODO` |
-> | `assets.753.6.17749573477.owner_actions[]` | array | `TODO` |
-> | `assets.753.6.17749573477.owner_actions[].link` | string | `TODO` |
-> | `assets.753.6.17749573477.owner_actions[].name` | string | `TODO` |
-> | `assets.753.6.17749573477.name` | string | `TODO` |
-> | `assets.753.6.17749573477.type` | string | `TODO` |
-> | `assets.753.6.17749573477.market_name` | string | `TODO` |
-> | `assets.753.6.17749573477.market_hash_name` | string | `TODO` |
-> | `assets.753.6.17749573477.market_fee_app` | number | `TODO` |
-> | `assets.753.6.17749573477.commodity` | number | `TODO` |
-> | `assets.753.6.17749573477.market_tradable_restriction` | number | `TODO` |
-> | `assets.753.6.17749573477.market_marketable_restriction` | number | `TODO` |
-> | `assets.753.6.17749573477.marketable` | number | `TODO` |
-> | `assets.753.6.17749573477.item_expiration` | string | `TODO` |
-> | `assets.753.6.17749573477.app_icon` | string | `TODO` |
-> | `assets.753.6.17749573477.owner` | number | `TODO` |
-> | `assets.753.6.13786525808` | object | `TODO` |
-> | `assets.753.6.13786525808.currency` | number | `TODO` |
-> | `assets.753.6.13786525808.appid` | number | `TODO` |
-> | `assets.753.6.13786525808.contextid` | string | `TODO` |
-> | `assets.753.6.13786525808.id` | string | `TODO` |
-> | `assets.753.6.13786525808.classid` | string | `TODO` |
-> | `assets.753.6.13786525808.instanceid` | string | `TODO` |
-> | `assets.753.6.13786525808.amount` | string | `TODO` |
-> | `assets.753.6.13786525808.status` | number | `TODO` |
-> | `assets.753.6.13786525808.original_amount` | string | `TODO` |
-> | `assets.753.6.13786525808.unowned_id` | string | `TODO` |
-> | `assets.753.6.13786525808.unowned_contextid` | string | `TODO` |
-> | `assets.753.6.13786525808.background_color` | string | `TODO` |
-> | `assets.753.6.13786525808.icon_url` | string | `TODO` |
-> | `assets.753.6.13786525808.icon_url_large` | string | `TODO` |
-> | `assets.753.6.13786525808.descriptions[]` | array | `TODO` |
-> | `assets.753.6.13786525808.descriptions[].value` | string | `TODO` |
-> | `assets.753.6.13786525808.tradable` | number | `TODO` |
-> | `assets.753.6.13786525808.owner_actions[]` | array | `TODO` |
-> | `assets.753.6.13786525808.owner_actions[].link` | string | `TODO` |
-> | `assets.753.6.13786525808.owner_actions[].name` | string | `TODO` |
-> | `assets.753.6.13786525808.name` | string | `TODO` |
-> | `assets.753.6.13786525808.type` | string | `TODO` |
-> | `assets.753.6.13786525808.market_name` | string | `TODO` |
-> | `assets.753.6.13786525808.market_hash_name` | string | `TODO` |
-> | `assets.753.6.13786525808.market_fee_app` | number | `TODO` |
-> | `assets.753.6.13786525808.commodity` | number | `TODO` |
-> | `assets.753.6.13786525808.market_tradable_restriction` | number | `TODO` |
-> | `assets.753.6.13786525808.market_marketable_restriction` | number | `TODO` |
-> | `assets.753.6.13786525808.marketable` | number | `TODO` |
-> | `assets.753.6.13786525808.app_icon` | string | `TODO` |
-> | `assets.753.6.13786525808.owner` | number | `TODO` |
-> | `assets.753.6.6752325432` | object | `TODO` |
-> | `assets.753.6.6752325432.currency` | number | `TODO` |
-> | `assets.753.6.6752325432.appid` | number | `TODO` |
-> | `assets.753.6.6752325432.contextid` | string | `TODO` |
-> | `assets.753.6.6752325432.id` | string | `TODO` |
-> | `assets.753.6.6752325432.classid` | string | `TODO` |
-> | `assets.753.6.6752325432.instanceid` | string | `TODO` |
-> | `assets.753.6.6752325432.amount` | string | `TODO` |
-> | `assets.753.6.6752325432.status` | number | `TODO` |
-> | `assets.753.6.6752325432.original_amount` | string | `TODO` |
-> | `assets.753.6.6752325432.unowned_id` | string | `TODO` |
-> | `assets.753.6.6752325432.unowned_contextid` | string | `TODO` |
-> | `assets.753.6.6752325432.background_color` | string | `TODO` |
-> | `assets.753.6.6752325432.icon_url` | string | `TODO` |
-> | `assets.753.6.6752325432.icon_url_large` | string | `TODO` |
-> | `assets.753.6.6752325432.descriptions[]` | array | `TODO` |
-> | `assets.753.6.6752325432.descriptions[].value` | string | `TODO` |
-> | `assets.753.6.6752325432.tradable` | number | `TODO` |
-> | `assets.753.6.6752325432.owner_actions[]` | array | `TODO` |
-> | `assets.753.6.6752325432.owner_actions[].link` | string | `TODO` |
-> | `assets.753.6.6752325432.owner_actions[].name` | string | `TODO` |
-> | `assets.753.6.6752325432.name` | string | `TODO` |
-> | `assets.753.6.6752325432.type` | string | `TODO` |
-> | `assets.753.6.6752325432.market_name` | string | `TODO` |
-> | `assets.753.6.6752325432.market_hash_name` | string | `TODO` |
-> | `assets.753.6.6752325432.market_fee_app` | number | `TODO` |
-> | `assets.753.6.6752325432.commodity` | number | `TODO` |
-> | `assets.753.6.6752325432.market_tradable_restriction` | number | `TODO` |
-> | `assets.753.6.6752325432.market_marketable_restriction` | number | `TODO` |
-> | `assets.753.6.6752325432.marketable` | number | `TODO` |
-> | `assets.753.6.6752325432.app_icon` | string | `TODO` |
-> | `assets.753.6.6752325432.owner` | number | `TODO` |
-> | `currency[]` | array | `TODO` |
+> | `success` | boolean | Whether the request was successful |
+> | `more` | boolean | Whether there are more results |
+> | `results_html` | boolean | HTML of the results |
+> | `listinginfo` | object | The listing information |
+> | `listinginfo.:listingid` | object | The listing information |
+> | `listinginfo.:listingid.listingid` | string | The listing ID |
+> | `listinginfo.:listingid.price` | number | The price |
+> | `listinginfo.:listingid.fee` | number | The fee |
+> | `listinginfo.:listingid.publisher_fee_app` | number | The publisher fee app ID |
+> | `listinginfo.:listingid.publisher_fee_percent` | string | The publisher fee percentage |
+> | `listinginfo.:listingid.currencyid` | number | The currency ID |
+> | `listinginfo.:listingid.steam_fee` | number | The Steam fee |
+> | `listinginfo.:listingid.publisher_fee` | number | The publisher fee |
+> | `listinginfo.:listingid.converted_price` | number | The converted price |
+> | `listinginfo.:listingid.converted_fee` | number | The converted fee |
+> | `listinginfo.:listingid.converted_currencyid` | number | The converted currency ID |
+> | `listinginfo.:listingid.converted_steam_fee` | number | The converted Steam fee |
+> | `listinginfo.:listingid.converted_publisher_fee` | number | The converted publisher fee |
+> | `listinginfo.:listingid.converted_price_per_unit` | number | The converted price per unit |
+> | `listinginfo.:listingid.converted_fee_per_unit` | number | The converted fee per unit |
+> | `listinginfo.:listingid.converted_steam_fee_per_unit` | number | The converted Steam fee per unit |
+> | `listinginfo.:listingid.converted_publisher_fee_per_unit` | number | The converted publisher fee per unit |
+> | `listinginfo.:listingid.asset` | object | The asset |
+> | `listinginfo.:listingid.asset.currency` | number | The currency code |
+> | `listinginfo.:listingid.asset.appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `listinginfo.:listingid.asset.contextid` | string | The context ID of the inventory |
+> | `listinginfo.:listingid.asset.id` | string | The unique identifier |
+> | `listinginfo.:listingid.asset.amount` | string | The amount |
+> | `listinginfo.:listingid.asset.market_actions[]` | array | The market actions |
+> | `listinginfo.:listingid.asset.market_actions[].link` | string | The URL |
+> | `listinginfo.:listingid.asset.market_actions[].name` | string | The name |
+> | `purchaseinfo[]` | array | The purchase information |
+> | `assets` | object | The items |
+> | `assets.:appid` | object | The items |
+> | `assets.:appid.:contextid` | object | The items |
+> | `assets.:appid.:contextid.:assetid` | object | The items |
+> | `assets.:appid.:contextid.:assetid.currency` | number | The currency code |
+> | `assets.:appid.:contextid.:assetid.appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `assets.:appid.:contextid.:assetid.contextid` | string | The context ID of the inventory |
+> | `assets.:appid.:contextid.:assetid.id` | string | The unique identifier |
+> | `assets.:appid.:contextid.:assetid.classid` | string | The class ID of the item |
+> | `assets.:appid.:contextid.:assetid.instanceid` | string | The instance ID of the item |
+> | `assets.:appid.:contextid.:assetid.amount` | string | The amount |
+> | `assets.:appid.:contextid.:assetid.status` | number | The status code |
+> | `assets.:appid.:contextid.:assetid.original_amount` | string | The original amount |
+> | `assets.:appid.:contextid.:assetid.unowned_id` | string | The unowned ID |
+> | `assets.:appid.:contextid.:assetid.unowned_contextid` | string | The unowned context ID |
+> | `assets.:appid.:contextid.:assetid.background_color` | string | The background color (hex) |
+> | `assets.:appid.:contextid.:assetid.icon_url` | string | URL of the icon |
+> | `assets.:appid.:contextid.:assetid.icon_url_large` | string | URL of the large icon |
+> | `assets.:appid.:contextid.:assetid.descriptions[]` | array | The item descriptions |
+> | `assets.:appid.:contextid.:assetid.descriptions[].value` | string | The value |
+> | `assets.:appid.:contextid.:assetid.descriptions[].color` | string | The color |
+> | `assets.:appid.:contextid.:assetid.tradable` | number | Whether the item is tradable |
+> | `assets.:appid.:contextid.:assetid.actions[]` | array | The item actions |
+> | `assets.:appid.:contextid.:assetid.actions[].link` | string | The URL |
+> | `assets.:appid.:contextid.:assetid.actions[].name` | string | The name |
+> | `assets.:appid.:contextid.:assetid.name` | string | The name |
+> | `assets.:appid.:contextid.:assetid.name_color` | string | The name color |
+> | `assets.:appid.:contextid.:assetid.type` | string | The type |
+> | `assets.:appid.:contextid.:assetid.market_name` | string | The market name of the item |
+> | `assets.:appid.:contextid.:assetid.market_hash_name` | string | The market hash name of the item |
+> | `assets.:appid.:contextid.:assetid.commodity` | number | Whether the item is a commodity |
+> | `assets.:appid.:contextid.:assetid.market_tradable_restriction` | number | The market tradable restriction |
+> | `assets.:appid.:contextid.:assetid.market_marketable_restriction` | number | The market marketable restriction |
+> | `assets.:appid.:contextid.:assetid.marketable` | number | Whether the item is marketable |
+> | `assets.:appid.:contextid.:assetid.app_icon` | string | URL of the app icon |
+> | `assets.:appid.:contextid.:assetid.owner` | number | The 64-bit SteamID of the item owner |
+> | `assets.:appid.:contextid.:assetid.descriptions[].type` | string | The type |
+> | `assets.:appid.:contextid.:assetid.market_actions[]` | array | The market actions |
+> | `assets.:appid.:contextid.:assetid.market_actions[].link` | string | The URL |
+> | `assets.:appid.:contextid.:assetid.market_actions[].name` | string | The name |
+> | `assets.:appid.:contextid.:assetid.owner_actions[]` | array | The owner actions |
+> | `assets.:appid.:contextid.:assetid.owner_actions[].link` | string | The URL |
+> | `assets.:appid.:contextid.:assetid.owner_actions[].name` | string | The name |
+> | `assets.:appid.:contextid.:assetid.market_fee_app` | number | The market fee app ID |
+> | `assets.:appid.:contextid.:assetid.item_expiration` | string | The item expiration date |
+> | `currency[]` | array | The currency code |
 > | `hovers` | boolean | `TODO` |
-> | `app_data` | object | `TODO` |
-> | `app_data.440` | object | `TODO` |
-> | `app_data.440.appid` | number | `TODO` |
-> | `app_data.440.name` | string | `TODO` |
-> | `app_data.440.icon` | string | `TODO` |
-> | `app_data.440.link` | string | `TODO` |
-> | `app_data.570` | object | `TODO` |
-> | `app_data.570.appid` | number | `TODO` |
-> | `app_data.570.name` | string | `TODO` |
-> | `app_data.570.icon` | string | `TODO` |
-> | `app_data.570.link` | string | `TODO` |
-> | `app_data.730` | object | `TODO` |
-> | `app_data.730.appid` | number | `TODO` |
-> | `app_data.730.name` | string | `TODO` |
-> | `app_data.730.icon` | string | `TODO` |
-> | `app_data.730.link` | string | `TODO` |
-> | `app_data.753` | object | `TODO` |
-> | `app_data.753.appid` | number | `TODO` |
-> | `app_data.753.name` | string | `TODO` |
-> | `app_data.753.icon` | string | `TODO` |
-> | `app_data.753.link` | string | `TODO` |
-> | `app_data.17450` | object | `TODO` |
-> | `app_data.17450.appid` | number | `TODO` |
-> | `app_data.17450.name` | string | `TODO` |
-> | `app_data.17450.icon` | string | `TODO` |
-> | `app_data.17450.link` | string | `TODO` |
-> | `app_data.238090` | object | `TODO` |
-> | `app_data.238090.appid` | number | `TODO` |
-> | `app_data.238090.name` | string | `TODO` |
-> | `app_data.238090.icon` | string | `TODO` |
-> | `app_data.238090.link` | string | `TODO` |
-> | `app_data.1238810` | object | `TODO` |
-> | `app_data.1238810.appid` | number | `TODO` |
-> | `app_data.1238810.name` | string | `TODO` |
-> | `app_data.1238810.icon` | string | `TODO` |
-> | `app_data.1238810.link` | string | `TODO` |
-> | `app_data.1658760` | object | `TODO` |
-> | `app_data.1658760.appid` | number | `TODO` |
-> | `app_data.1658760.name` | string | `TODO` |
-> | `app_data.1658760.icon` | string | `TODO` |
-> | `app_data.1658760.link` | string | `TODO` |
+> | `app_data` | object | The app data, keyed by AppID |
+> | `app_data.:id` | object | The app data, keyed by AppID |
+> | `app_data.:id.appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `app_data.:id.name` | string | The name |
+> | `app_data.:id.icon` | string | URL of the icon |
+> | `app_data.:id.link` | string | The URL |
 > | `last_time` | number | `TODO` |
 > | `last_listing` | string | `TODO` |
 
@@ -651,56 +122,41 @@ GET https://steamcommunity.com/market/recent?country=NL&language=english&currenc
     "more": false,
     "results_html": false,
     "listinginfo": {
-        "3392881508110156770": {
-            "listingid": "3392881508110156770",
-            "price": 8,
+        "522011779440972072": {
+            "listingid": "522011779440972072",
+            "price": 2047,
+            "fee": 306,
+            "publisher_fee_app": 440,
+            "publisher_fee_percent": "0.100000001490116119",
+            "currencyid": 2020,
+            "steam_fee": 102,
+            "publisher_fee": 204,
+            "converted_price": 1283,
+            "converted_fee": 192,
+            "converted_currencyid": 2003,
+            "converted_steam_fee": 64,
+            "converted_publisher_fee": 128,
+            "converted_price_per_unit": 1283,
+            "converted_fee_per_unit": 192,
+            "converted_steam_fee_per_unit": 64,
+            "converted_publisher_fee_per_unit": 128,
+            "asset": {
+                "currency": 0,
+                "appid": 440,
+                "contextid": "2",
+                "id": "17654508675",
+                "amount": "1"
+            }
+        },
+        "551285176970252572": {
+            "listingid": "551285176970252572",
+            "price": 1,
             "fee": 2,
-            "publisher_fee_app": 1238810,
+            "publisher_fee_app": 218620,
             "publisher_fee_percent": "0.100000001490116119",
             "currencyid": 2001,
             "steam_fee": 1,
             "publisher_fee": 1,
-            "converted_price": 7,
-            "converted_fee": 2,
-            "converted_currencyid": 2003,
-            "converted_steam_fee": 1,
-            "converted_publisher_fee": 1,
-            "converted_price_per_unit": 7,
-            "converted_fee_per_unit": 2,
-            "converted_steam_fee_per_unit": 1,
-            "converted_publisher_fee_per_unit": 1,
-            "asset": {
-                "currency": 0,
-                "appid": 753,
-                "contextid": "6",
-                "id": "17752139069",
-                "amount": "1"
-            }
-        },
-        "3385000208758484043": {
-            "listingid": "3385000208758484043",
-            "price": 0,
-            "fee": 0,
-            "publisher_fee_app": 730,
-            "publisher_fee_percent": "0.100000001490116119",
-            "currencyid": 2001,
-            "asset": {
-                "currency": 0,
-                "appid": 753,
-                "contextid": "6",
-                "id": "15195341344",
-                "amount": "0"
-            }
-        },
-        "3395133307919636432": {
-            "listingid": "3395133307919636432",
-            "price": 20000,
-            "fee": 3000,
-            "publisher_fee_app": 570,
-            "publisher_fee_percent": "0.100000001490116119",
-            "currencyid": 2015,
-            "steam_fee": 1000,
-            "publisher_fee": 2000,
             "converted_price": 1,
             "converted_fee": 2,
             "converted_currencyid": 2003,
@@ -712,195 +168,240 @@ GET https://steamcommunity.com/market/recent?country=NL&language=english&currenc
             "converted_publisher_fee_per_unit": 1,
             "asset": {
                 "currency": 0,
-                "appid": 570,
+                "appid": 218620,
                 "contextid": "2",
-                "id": "20855100780",
+                "id": "702131030711186346",
                 "amount": "1"
             }
         },
-        "3388377908490327146": {
-            "listingid": "3388377908490327146",
-            "price": 34,
-            "fee": 4,
-            "publisher_fee_app": 1658760,
-            "publisher_fee_percent": "0.100000001490116119",
-            "currencyid": 2017,
-            "steam_fee": 1,
-            "publisher_fee": 3,
-            "converted_price": 4,
-            "converted_fee": 2,
-            "converted_currencyid": 2003,
-            "converted_steam_fee": 1,
-            "converted_publisher_fee": 1,
-            "converted_price_per_unit": 4,
-            "converted_fee_per_unit": 2,
-            "converted_steam_fee_per_unit": 1,
-            "converted_publisher_fee_per_unit": 1,
-            "asset": {
-                "currency": 0,
-                "appid": 753,
-                "contextid": "6",
-                "id": "17749568970",
-                "amount": "1"
-            }
-        },
-        "3388377908490326546": {
-            "listingid": "3388377908490326546",
-            "price": 34,
-            "fee": 4,
-            "publisher_fee_app": 1658760,
-            "publisher_fee_percent": "0.100000001490116119",
-            "currencyid": 2017,
-            "steam_fee": 1,
-            "publisher_fee": 3,
-            "converted_price": 4,
-            "converted_fee": 2,
-            "converted_currencyid": 2003,
-            "converted_steam_fee": 1,
-            "converted_publisher_fee": 1,
-            "converted_price_per_unit": 4,
-            "converted_fee_per_unit": 2,
-            "converted_steam_fee_per_unit": 1,
-            "converted_publisher_fee_per_unit": 1,
-            "asset": {
-                "currency": 0,
-                "appid": 753,
-                "contextid": "6",
-                "id": "17748964389",
-                "amount": "1"
-            }
-        },
-        "3388377908490326466": {
-            "listingid": "3388377908490326466",
-            "price": 34,
-            "fee": 4,
-            "publisher_fee_app": 1658760,
-            "publisher_fee_percent": "0.100000001490116119",
-            "currencyid": 2017,
-            "steam_fee": 1,
-            "publisher_fee": 3,
-            "converted_price": 4,
-            "converted_fee": 2,
-            "converted_currencyid": 2003,
-            "converted_steam_fee": 1,
-            "converted_publisher_fee": 1,
-            "converted_price_per_unit": 4,
-            "converted_fee_per_unit": 2,
-            "converted_steam_fee_per_unit": 1,
-            "converted_publisher_fee_per_unit": 1,
-            "asset": {
-                "currency": 0,
-                "appid": 753,
-                "contextid": "6",
-                "id": "17749573477",
-                "amount": "1"
-            }
-        },
-        "3396259207832296533": {
-            "listingid": "3396259207832296533",
-            "price": 73,
-            "fee": 10,
-            "publisher_fee_app": 440,
-            "publisher_fee_percent": "0.100000001490116119",
-            "currencyid": 2001,
-            "steam_fee": 3,
-            "publisher_fee": 7,
-            "converted_price": 62,
-            "converted_fee": 9,
-            "converted_currencyid": 2003,
-            "converted_steam_fee": 3,
-            "converted_publisher_fee": 6,
-            "converted_price_per_unit": 62,
-            "converted_fee_per_unit": 9,
-            "converted_steam_fee_per_unit": 3,
-            "converted_publisher_fee_per_unit": 6,
-            "asset": {
-                "currency": 0,
-                "appid": 440,
-                "contextid": "2",
-                "id": "10383686525",
-                "amount": "1"
-            }
-        },
-        "3391755608202996249": {
-            "listingid": "3391755608202996249",
-            "price": 2783,
-            "fee": 417,
-            "publisher_fee_app": 17450,
-            "publisher_fee_percent": "0.100000001490116119",
-            "currencyid": 2025,
-            "steam_fee": 139,
-            "publisher_fee": 278,
-            "converted_price": 4,
-            "converted_fee": 2,
-            "converted_currencyid": 2003,
-            "converted_steam_fee": 1,
-            "converted_publisher_fee": 1,
-            "converted_price_per_unit": 4,
-            "converted_fee_per_unit": 2,
-            "converted_steam_fee_per_unit": 1,
-            "converted_publisher_fee_per_unit": 1,
-            "asset": {
-                "currency": 0,
-                "appid": 753,
-                "contextid": "6",
-                "id": "13786525808",
-                "amount": "1"
-            }
-        },
-        "3391755608202996209": {
-            "listingid": "3391755608202996209",
-            "price": 3,
-            "fee": 2,
-            "publisher_fee_app": 238090,
-            "publisher_fee_percent": "0.100000001490116119",
-            "currencyid": 2001,
-            "steam_fee": 1,
-            "publisher_fee": 1,
-            "converted_price": 3,
-            "converted_fee": 2,
-            "converted_currencyid": 2003,
-            "converted_steam_fee": 1,
-            "converted_publisher_fee": 1,
-            "converted_price_per_unit": 3,
-            "converted_fee_per_unit": 2,
-            "converted_steam_fee_per_unit": 1,
-            "converted_publisher_fee_per_unit": 1,
-            "asset": {
-                "currency": 0,
-                "appid": 753,
-                "contextid": "6",
-                "id": "6752325432",
-                "amount": "1"
-            }
-        },
-        "3391755608202985909": {
-            "listingid": "3391755608202985909",
-            "price": 6100,
-            "fee": 915,
-            "publisher_fee_app": 730,
+        "534396678414237853": {
+            "listingid": "534396678414237853",
+            "price": 300,
+            "fee": 170,
+            "publisher_fee_app": 375010,
             "publisher_fee_percent": "0.100000001490116119",
             "currencyid": 2005,
-            "steam_fee": 305,
-            "publisher_fee": 610,
-            "converted_price": 70,
-            "converted_fee": 10,
+            "steam_fee": 85,
+            "publisher_fee": 85,
+            "converted_price": 4,
+            "converted_fee": 2,
             "converted_currencyid": 2003,
-            "converted_steam_fee": 3,
-            "converted_publisher_fee": 7,
-            "converted_price_per_unit": 70,
-            "converted_fee_per_unit": 10,
-            "converted_steam_fee_per_unit": 3,
-            "converted_publisher_fee_per_unit": 7,
+            "converted_steam_fee": 1,
+            "converted_publisher_fee": 1,
+            "converted_price_per_unit": 4,
+            "converted_fee_per_unit": 2,
+            "converted_steam_fee_per_unit": 1,
+            "converted_publisher_fee_per_unit": 1,
+            "asset": {
+                "currency": 0,
+                "appid": 753,
+                "contextid": "6",
+                "id": "39541035048",
+                "amount": "1"
+            }
+        },
+        "541152077826679149": {
+            "listingid": "541152077826679149",
+            "price": 800,
+            "fee": 120,
+            "publisher_fee_app": 730,
+            "publisher_fee_percent": "0.100000001490116119",
+            "currencyid": 2001,
+            "steam_fee": 40,
+            "publisher_fee": 80,
+            "converted_price": 716,
+            "converted_fee": 106,
+            "converted_currencyid": 2003,
+            "converted_steam_fee": 35,
+            "converted_publisher_fee": 71,
+            "converted_price_per_unit": 716,
+            "converted_fee_per_unit": 106,
+            "converted_steam_fee_per_unit": 35,
+            "converted_publisher_fee_per_unit": 71,
             "asset": {
                 "currency": 0,
                 "appid": 730,
                 "contextid": "2",
-                "id": "22856441785",
+                "id": "53924804236",
                 "amount": "1",
                 "market_actions": [
                     {
-                        "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M%listingid%A%assetid%D16628466331433393902",
+                        "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
+                        "name": "Inspect in Game..."
+                    }
+                ]
+            }
+        },
+        "544529777546735114": {
+            "listingid": "544529777546735114",
+            "price": 0,
+            "fee": 0,
+            "publisher_fee_app": 730,
+            "publisher_fee_percent": "0.100000001490116119",
+            "currencyid": 2005,
+            "asset": {
+                "currency": 0,
+                "appid": 730,
+                "contextid": "2",
+                "id": "48866898553",
+                "amount": "0",
+                "market_actions": [
+                    {
+                        "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
+                        "name": "Inspect in Game..."
+                    }
+                ]
+            }
+        },
+        "552411076968696570": {
+            "listingid": "552411076968696570",
+            "price": 250,
+            "fee": 37,
+            "publisher_fee_app": 252490,
+            "publisher_fee_percent": "0.100000001490116119",
+            "currencyid": 2001,
+            "steam_fee": 12,
+            "publisher_fee": 25,
+            "converted_price": 224,
+            "converted_fee": 33,
+            "converted_currencyid": 2003,
+            "converted_steam_fee": 11,
+            "converted_publisher_fee": 22,
+            "converted_price_per_unit": 224,
+            "converted_fee_per_unit": 33,
+            "converted_steam_fee_per_unit": 11,
+            "converted_publisher_fee_per_unit": 22,
+            "asset": {
+                "currency": 0,
+                "appid": 252490,
+                "contextid": "2",
+                "id": "514130475692171870",
+                "amount": "1"
+            }
+        },
+        "534396678414247249": {
+            "listingid": "534396678414247249",
+            "price": 231,
+            "fee": 34,
+            "publisher_fee_app": 730,
+            "publisher_fee_percent": "0.100000001490116119",
+            "currencyid": 2001,
+            "steam_fee": 11,
+            "publisher_fee": 23,
+            "converted_price": 207,
+            "converted_fee": 30,
+            "converted_currencyid": 2003,
+            "converted_steam_fee": 10,
+            "converted_publisher_fee": 20,
+            "converted_price_per_unit": 207,
+            "converted_fee_per_unit": 30,
+            "converted_steam_fee_per_unit": 10,
+            "converted_publisher_fee_per_unit": 20,
+            "asset": {
+                "currency": 0,
+                "appid": 730,
+                "contextid": "2",
+                "id": "54016318409",
+                "amount": "1",
+                "market_actions": [
+                    {
+                        "link": "steam://run/730//+csgo_econ_action_preview%2020302038822A0020082310296821702048205028A82167712D9DB4",
+                        "name": "Inspect in Game..."
+                    }
+                ]
+            }
+        },
+        "544529777546751782": {
+            "listingid": "544529777546751782",
+            "price": 36522,
+            "fee": 5478,
+            "publisher_fee_app": 730,
+            "publisher_fee_percent": "0.100000001490116119",
+            "currencyid": 2005,
+            "steam_fee": 1826,
+            "publisher_fee": 3652,
+            "converted_price": 384,
+            "converted_fee": 57,
+            "converted_currencyid": 2003,
+            "converted_steam_fee": 19,
+            "converted_publisher_fee": 38,
+            "converted_price_per_unit": 384,
+            "converted_fee_per_unit": 57,
+            "converted_steam_fee_per_unit": 19,
+            "converted_publisher_fee_per_unit": 38,
+            "asset": {
+                "currency": 0,
+                "appid": 730,
+                "contextid": "2",
+                "id": "49128311804",
+                "amount": "1",
+                "market_actions": [
+                    {
+                        "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
+                        "name": "Inspect in Game..."
+                    }
+                ]
+            }
+        },
+        "544529777546738930": {
+            "listingid": "544529777546738930",
+            "price": 8697,
+            "fee": 1303,
+            "publisher_fee_app": 730,
+            "publisher_fee_percent": "0.100000001490116119",
+            "currencyid": 2005,
+            "steam_fee": 434,
+            "publisher_fee": 869,
+            "converted_price": 92,
+            "converted_fee": 13,
+            "converted_currencyid": 2003,
+            "converted_steam_fee": 4,
+            "converted_publisher_fee": 9,
+            "converted_price_per_unit": 92,
+            "converted_fee_per_unit": 13,
+            "converted_steam_fee_per_unit": 4,
+            "converted_publisher_fee_per_unit": 9,
+            "asset": {
+                "currency": 0,
+                "appid": 730,
+                "contextid": "2",
+                "id": "48866870546",
+                "amount": "1",
+                "market_actions": [
+                    {
+                        "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
+                        "name": "Inspect in Game..."
+                    }
+                ]
+            }
+        },
+        "544529777546726258": {
+            "listingid": "544529777546726258",
+            "price": 4349,
+            "fee": 651,
+            "publisher_fee_app": 730,
+            "publisher_fee_percent": "0.100000001490116119",
+            "currencyid": 2005,
+            "steam_fee": 217,
+            "publisher_fee": 434,
+            "converted_price": 46,
+            "converted_fee": 6,
+            "converted_currencyid": 2003,
+            "converted_steam_fee": 2,
+            "converted_publisher_fee": 4,
+            "converted_price_per_unit": 46,
+            "converted_fee_per_unit": 6,
+            "converted_steam_fee_per_unit": 2,
+            "converted_publisher_fee_per_unit": 4,
+            "asset": {
+                "currency": 0,
+                "appid": 730,
+                "contextid": "2",
+                "id": "50507038312",
+                "amount": "1",
+                "market_actions": [
+                    {
+                        "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
                         "name": "Inspect in Game..."
                     }
                 ]
@@ -911,534 +412,719 @@ GET https://steamcommunity.com/market/recent?country=NL&language=english&currenc
     "assets": {
         "440": {
             "2": {
-                "10383686525": {
+                "17654508675": {
                     "currency": 0,
                     "appid": 440,
                     "contextid": "2",
-                    "id": "10383686525",
-                    "classid": "780612392",
-                    "instanceid": "4491374228",
+                    "id": "17654508675",
+                    "classid": "9009375853",
+                    "instanceid": "8982873397",
                     "amount": "1",
                     "status": 2,
                     "original_amount": "1",
-                    "unowned_id": "10383686525",
+                    "unowned_id": "17654508675",
                     "unowned_contextid": "2",
                     "background_color": "3C352E",
-                    "icon_url": "IzMF03bi9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdEH9myp0du1AHE66AL6lNU5Fw_2yIWtaMjIpQmjAT31FFIi3s2mFjWultKszDjlz_-ebfT3ClPGbBfCSIH109SbBfMGyP_Geis-mXEzDMQbx9QQxRfaAasjoeK5DUaBNSnIcG-yvqzxE7FxsvI_peIVLrhCJAZPssxSZDGtJSlCTuIpfZkwY_P0cFE7nqVqLFZ4GzwW9kBE5qG6QactLI7yi1q8ivKejGb6dhMbJ09sqJ1lotSNMZX4479J1HqJfxhAFCeY84VVhFSL94YGqEXa_vkXnJX-rhN-Jb7cBQAggTQknrnXMqDh0g6P6NYgte8CBxDNXFDug",
-                    "icon_url_large": "IzMF03bi9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdEH9myp0du1AHE66AL6lNU5Fw_2yIWtaMjIpQmjAT31FFIi3s2mFjWultKszDjlz_-ebfT3ClPGbBfCSIH109SbBfMGyP_Geis-mXEzDMQbx9QQxRfaAasjoeK5DUaBNSnIcG-yvqzxE7FxsvI_peIVLrhCJAZPssxSZDGtJSlCTuIpfZkwY_P0cFE7nqVqLFZ4GzwW9kBE5qG6QactLI7yi1q8ivKejGb6dhMbJ09sqJ1lotSNMZX4479J1HqJfxhAFCeY84VVhFSL94YGqEXa_vkXnJX-rhN-Jb7cBQAggTQknrnXMqDh0g6P6NYgte8CBxDNXFDug",
+                    "icon_url": "fWFc82js0fmoRAP-qOIPu5THSWqfSmTELLqcUywGkijVjZULUrsm1j-9xgEMaQkUTxr2vTx8mMnvA-aHAfQ_ktk664Ma2gl7mAJwMfeKNjJ0Zg3UBO5aBKc78FnvWXJi7sEzUITjo-oCLw68vNDCO7gqZN1IS8XRW6TTNF2v9Atm15nBp683",
+                    "icon_url_large": "fWFc82js0fmoRAP-qOIPu5THSWqfSmTELLqcUywGkijVjZULUrsm1j-9xgEMaQkUTxr2vTx8mMnvA-aHAfQ_ktk664Ma2gl7mAJwMfeKNjJ0Zg3UBO5aBKc78FnvWXJi7sEzUITjo-oCLw68vNDCO7gqZN1IS8XRW6TTNF2v9Atm15nBp683",
                     "descriptions": [
                         {
+                            "value": "Festivized",
+                            "color": "ffd700",
+                            "name": "attribute"
+                        },
+                        {
+                            "value": "Killstreaker: Incinerator",
+                            "color": "7ea9d1",
+                            "name": "attribute"
+                        },
+                        {
+                            "value": "Sheen: Villainous Violet",
+                            "color": "7ea9d1",
+                            "name": "attribute"
+                        },
+                        {
                             "value": "Killstreaks Active",
-                            "color": "7ea9d1"
+                            "color": "7ea9d1",
+                            "name": "attribute"
                         },
                         {
-                            "value": "Used to add killstreak properties to an item.\n\nKillstreak effects must be removed from an item via Restore button before a new kit can be applied."
-                        },
-                        {
-                            "value": "This Killstreak Kit can be applied to a Shotgun."
-                        },
-                        {
-                            "value": " "
-                        },
-                        {
-                            "value": "This is a limited use item. Uses: 1",
-                            "color": "00a000"
-                        },
-                        {
-                            "value": "\nTradable After: Saturday, July 10, 2021 (5:00:00) GMT",
-                            "color": "d83636"
-                        },
-                        {
-                            "value": " "
-                        },
-                        {
-                            "value": "( Not Usable in Crafting )"
+                            "type": "usertext",
+                            "value": "''if you couldn't tell, its a picture of my butt''",
+                            "name": "attribute"
                         }
                     ],
-                    "tradable": 0,
+                    "tradable": 1,
                     "actions": [
                         {
-                            "link": "http://wiki.teamfortress.com/scripts/itemredirect.php?id=5729&lang=en_US",
+                            "link": "http://wiki.teamfortress.com/scripts/itemredirect.php?id=474&lang=en_US",
                             "name": "Item Wiki Page..."
                         }
                     ],
-                    "name": "Killstreak Shotgun Kit",
-                    "name_color": "7D6D00",
-                    "type": "Level 5 Killstreak Kit",
-                    "market_name": "Killstreak Shotgun Kit",
-                    "market_hash_name": "Killstreak Shotgun Kit",
-                    "commodity": 0,
-                    "market_tradable_restriction": 7,
-                    "market_marketable_restriction": 0,
-                    "marketable": 1,
-                    "app_icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/440/e3f595a92552da3d664ad00277fad2107345f743.jpg",
-                    "owner": 0
-                }
-            }
-        },
-        "570": {
-            "2": {
-                "20855100780": {
-                    "currency": 0,
-                    "appid": 570,
-                    "contextid": "2",
-                    "id": "20855100780",
-                    "classid": "560566163",
-                    "instanceid": "4495198013",
-                    "amount": "1",
-                    "status": 2,
-                    "original_amount": "1",
-                    "unowned_id": "20855100780",
-                    "unowned_contextid": "2",
-                    "background_color": "",
-                    "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KW1Zwwo4NUX4oFJZEHLbXK9QlSPcU2qAlWc1_VQvbi3sLDVk99JAhFs7asKBRf0fbEZXJL4cyzhomKm-XxP7LShVRT7cllxOqRo92i3lKwqUFtazrxIdTGJgM8Mg2F_lntwOi7h8K86JrOwSFq6CQ8pSGKz0KPk18",
-                    "icon_url_large": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KW1Zwwo4NUX4oFJZEHLbXK9QlSPcU2qAlWc1_VQvbi3sLDVk99JAhFs7asKBRf0fbEZXJL4cyzhomKm-XxP7LShVRT7cllteXA54vwxgHm-ERrZGvwd4KcJgM6aVzVr1K_wOa6h5_u6cvBySRhvHFw7HndzEOpwUYbx2FnxlY",
-                    "descriptions": [
-                        {
-                            "type": "html",
-                            "value": "Used By: Dark Seer"
-                        },
-                        {
-                            "type": "html",
-                            "value": " "
-                        },
-                        {
-                            "type": "html",
-                            "value": "Imperial Relics",
-                            "color": "9da1a9"
-                        },
-                        {
-                            "type": "html",
-                            "value": "Greaves of the Imperial Relics",
-                            "color": "6c7075"
-                        },
-                        {
-                            "type": "html",
-                            "value": "Crown of the Imperial Relics",
-                            "color": "6c7075"
-                        },
-                        {
-                            "type": "html",
-                            "value": "Wraps of the Imperial Relics",
-                            "color": "6c7075"
-                        },
-                        {
-                            "type": "html",
-                            "value": "Totems of the Imperial Relics",
-                            "color": "6c7075"
-                        },
-                        {
-                            "type": "html",
-                            "value": "Pauldrons of the Imperial Relics",
-                            "color": "6c7075"
-                        },
-                        {
-                            "type": "html",
-                            "value": "\nOn Trade Cooldown Until: Jul 13, 2021 (6:00:00)",
-                            "color": "ff4040"
-                        }
+                    "fraudwarnings": [
+                        "This item has been renamed.\nOriginal name: \"Conscientious Objector\""
                     ],
-                    "tradable": 0,
-                    "name": "Greaves of the Imperial Relics",
-                    "name_color": "D2D2D2",
-                    "type": "Common Greaves",
-                    "market_name": "Greaves of the Imperial Relics",
-                    "market_hash_name": "Greaves of the Imperial Relics",
+                    "name": "''eat this !!!''",
+                    "name_color": "7D6D00",
+                    "type": "Level 25 Sign",
+                    "market_name": "Festivized Professional Killstreak Conscientious Objector",
+                    "market_hash_name": "Festivized Professional Killstreak Conscientious Objector",
                     "commodity": 0,
                     "market_tradable_restriction": 7,
                     "market_marketable_restriction": 0,
                     "marketable": 1,
-                    "app_icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/570/0bbb630d63262dd66d2fdd0f7d37e8661a410075.jpg",
+                    "sealed": 0,
+                    "sealed_type": 0,
+                    "asset_properties": [],
+                    "app_icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/440/f568912870a4684f9ec76277a1a404dda6bab213.jpg",
                     "owner": 0
                 }
             }
         },
         "730": {
             "2": {
-                "22856441785": {
+                "53924804236": {
                     "currency": 0,
                     "appid": 730,
                     "contextid": "2",
-                    "id": "22856441785",
-                    "classid": "469444104",
+                    "id": "53924804236",
+                    "classid": "7993038731",
                     "instanceid": "302028390",
                     "amount": "1",
-                    "status": 2,
+                    "status": 10,
                     "original_amount": "1",
-                    "unowned_id": "22856441785",
-                    "unowned_contextid": "2",
-                    "background_color": "",
-                    "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpoo7e1f1Jf0v73cjxQ7tO4q4aClfLmDLfYkWNFpscj37nDrdqlilax_RVrMm_7LYKRelVtZV-C_ADtw-vrh5Hpv8nBzXp9-n517oYZno4",
-                    "icon_url_large": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpoo7e1f1Jf0v73cjxQ7tO4q4aClfLmDLfYkWNF18lwmO7Eu46n3QS280VsMTumItCSIwA2aFzU8gLtxem9g8fvvpjNy3U2uXQq4XfD30vgQ1r7GhY",
+                    "unowned_id": "53924804236",
+                    "unowned_contextid": "16",
+                    "background_color": "3d293f",
+                    "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wipC6s2vY_A6H_6cG3GVwPtJveRtRjy-20905WnVn9z8dX6RaQAmA5p2QuAI5xnpw4HuZuzjtgzd2olEzHr6iiNXrnE8FSMYuTI",
                     "descriptions": [
                         {
                             "type": "html",
-                            "value": "Exterior: Factory New"
+                            "value": "Exterior: Field-Tested",
+                            "name": "exterior_wear"
                         },
                         {
                             "type": "html",
-                            "value": " "
+                            "value": " ",
+                            "name": "blank"
                         },
                         {
                             "type": "html",
-                            "value": "The misunderstood middle child of the SMG family, the UMP45's small magazine is the only drawback to an otherwise versatile close-quarters automatic. It has been painted using a carbon fiber hydrographic over a graphite base coat.\n\n<i>Just because I carried my team doesn't mean it wasn't a team effort - Rona Sabri, Rising Star</i>"
+                            "value": "Powerful and reliable, the AK-47 is one of the most popular assault rifles in the world. It is most deadly in short, controlled bursts of fire. It has been custom painted with a wine and white-colored base and finished with gold accents.\n\n<i>\"Don't look at it that way—it's an art piece, not a tool for violence\"</i>",
+                            "name": "description"
                         },
                         {
                             "type": "html",
-                            "value": " "
+                            "value": " ",
+                            "name": "blank"
                         },
                         {
                             "type": "html",
-                            "value": "The Bank Collection",
-                            "color": "9da1a9"
+                            "value": "The Radiant Collection",
+                            "color": "9da1a9",
+                            "name": "itemset_name"
                         },
                         {
                             "type": "html",
-                            "value": " "
+                            "value": " ",
+                            "name": "blank"
                         }
                     ],
                     "tradable": 1,
                     "actions": [
                         {
-                            "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M3391755608202985909A%assetid%D16628466331433393902",
+                            "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
                             "name": "Inspect in Game..."
                         }
                     ],
-                    "name": "UMP-45 | Carbon Fiber",
-                    "name_color": "D2D2D2",
-                    "type": "Industrial Grade SMG",
-                    "market_name": "UMP-45 | Carbon Fiber (Factory New)",
-                    "market_hash_name": "UMP-45 | Carbon Fiber (Factory New)",
+                    "name": "AK-47 | Nouveau Rouge",
+                    "name_color": "d32ce6",
+                    "type": "Classified Rifle",
+                    "market_name": "AK-47 | Nouveau Rouge (Field-Tested)",
+                    "market_hash_name": "AK-47 | Nouveau Rouge (Field-Tested)",
                     "market_actions": [
                         {
-                            "link": "steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20M3391755608202985909A%assetid%D16628466331433393902",
+                            "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
                             "name": "Inspect in Game..."
                         }
                     ],
                     "commodity": 0,
                     "market_tradable_restriction": 7,
+                    "market_marketable_restriction": 7,
                     "marketable": 1,
-                    "app_icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/730/69f7ebe2735c366c65c0b33dae00e12dc40edbe4.jpg",
+                    "sealed": 0,
+                    "market_bucket_group_name": "AK-47 | Nouveau Rouge",
+                    "market_bucket_group_id": "G1807209D0A3004",
+                    "sealed_type": 0,
+                    "market_name_inside_group": "Field-Tested",
+                    "market_bucket_id": "1807209D0A300438A4E1F5F503",
+                    "asset_properties": [],
+                    "app_icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/730/8dbc71957312bbd3baea65848b545be9eae2a355.jpg",
+                    "owner": 0
+                },
+                "48866898553": {
+                    "currency": 0,
+                    "appid": 730,
+                    "contextid": "2",
+                    "id": "48866898553",
+                    "classid": "7993037217",
+                    "instanceid": "8038478010",
+                    "amount": "0",
+                    "status": 4,
+                    "original_amount": "1",
+                    "unowned_id": "48866898553",
+                    "unowned_contextid": "16",
+                    "background_color": "342c42",
+                    "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V7RlL_KcHVidxOp_pewnSizlk0Ry5D-Dzt2udiiVblV1DpVxRe4Ithm4xNO0Mrnh4lff2YlFyDK-0H1iaqxu3g",
+                    "descriptions": [
+                        {
+                            "type": "html",
+                            "value": "Exterior: Field-Tested",
+                            "name": "exterior_wear"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "High risk and high reward, the infamous AWP is recognizable by its signature report and one-shot, one-kill policy. It is constructed of metal panels and durable electronic components.\n\n<i>Build a better world</i>",
+                            "name": "description"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "The Gamma Collection",
+                            "color": "9da1a9",
+                            "name": "itemset_name"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "<br><div id=\"sticker_info\" class=\"sticker_info\" style=\"border: 2px solid rgb(102, 102, 102); border-radius: 6px; width=100%; margin:4px; padding:8px;\"><center><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/paris2023/flux_glitter.60bf263d95f2085a0f7a10923d0c2751c7c0ba75.png\" title=\"Sticker: Fluxo (Glitter) | Paris 2023\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/rmr2020/furi.06e57052c7cbac73ee845c73a3e9f1b97779fd5f.png\" title=\"Sticker: FURIA | 2020 RMR\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/paris2023/flux.ddb6e1160acaa461acfb442278360f851997c4d0.png\" title=\"Sticker: Fluxo | Paris 2023\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/rmr2020/navi.4c0effcab876ed952edb72916aa42e5fd16c1fbd.png\" title=\"Sticker: Natus Vincere | 2020 RMR\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/paris2023/flux_glitter.60bf263d95f2085a0f7a10923d0c2751c7c0ba75.png\" title=\"Sticker: Fluxo (Glitter) | Paris 2023\"><br>Sticker: Fluxo (Glitter) | Paris 2023, FURIA | 2020 RMR, Fluxo | Paris 2023, Natus Vincere | 2020 RMR, Fluxo (Glitter) | Paris 2023</center></div>",
+                            "name": "sticker_info"
+                        }
+                    ],
+                    "tradable": 1,
+                    "actions": [
+                        {
+                            "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
+                            "name": "Inspect in Game..."
+                        }
+                    ],
+                    "name": "AWP | Phobos",
+                    "name_color": "8847ff",
+                    "type": "Restricted Sniper Rifle",
+                    "market_name": "AWP | Phobos (Field-Tested)",
+                    "market_hash_name": "AWP | Phobos (Field-Tested)",
+                    "market_actions": [
+                        {
+                            "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
+                            "name": "Inspect in Game..."
+                        }
+                    ],
+                    "commodity": 0,
+                    "market_tradable_restriction": 7,
+                    "market_marketable_restriction": 7,
+                    "marketable": 1,
+                    "sealed": 0,
+                    "market_bucket_group_name": "AWP | Phobos",
+                    "market_bucket_group_id": "G180920C8043004",
+                    "sealed_type": 0,
+                    "market_name_inside_group": "Field-Tested",
+                    "market_bucket_id": "180920C804300438A4E1F5F503",
+                    "asset_properties": [],
+                    "app_icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/730/8dbc71957312bbd3baea65848b545be9eae2a355.jpg",
+                    "owner": 0
+                },
+                "54016318409": {
+                    "currency": 0,
+                    "appid": 730,
+                    "contextid": "2",
+                    "id": "54016318409",
+                    "classid": "5721066240",
+                    "instanceid": "9063150977",
+                    "amount": "1",
+                    "status": 10,
+                    "original_amount": "1",
+                    "unowned_id": "54016318409",
+                    "unowned_contextid": "16",
+                    "background_color": "2d3042",
+                    "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIijyEKzb_3d19nuMWmO4VN7y9elpF--RE71mJTjqSAJ6_GqavE1cfPAWT7EkLkvtLk-FivmzUki4zjWyIy3MSXA6R3KQQo",
+                    "descriptions": [
+                        {
+                            "type": "html",
+                            "value": "This item features StatTrak™ technology, which tracks certain statistics when equipped by its owner.",
+                            "color": "99ccff",
+                            "name": "stattrak_type"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "This item tracks Official Competitive MVPs.",
+                            "color": "CF6A32",
+                            "name": "stattrak_score"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "This Music Kit will replace all of the music in the game and is shareable with anyone you are playing with. It also includes an MVP Anthem that plays for everyone in the match when you are MVP.\n\nThe Music Kit replaces the following music:\n- Main Menu\n- Round Start and End\n- Map Objective\n- Ten Second Warning\n- Death Camera",
+                            "name": "description"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "What else needs to be said? Feel The Power. Lock in with this high-energy electro Music Kit from DRYDEN.",
+                            "name": "description"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        }
+                    ],
+                    "tradable": 1,
+                    "actions": [
+                        {
+                            "link": "steam://run/730//+csgo_econ_action_preview%2020302038822A0020082310296821702048205028A82167712D9DB4",
+                            "name": "Inspect in Game..."
+                        }
+                    ],
+                    "name": "StatTrak™ Music Kit | DRYDEN, Feel The Power",
+                    "name_color": "4b69ff",
+                    "type": "StatTrak™ High Grade Music Kit",
+                    "market_name": "StatTrak™ Music Kit | DRYDEN, Feel The Power",
+                    "market_hash_name": "StatTrak™ Music Kit | DRYDEN, Feel The Power",
+                    "market_actions": [
+                        {
+                            "link": "steam://run/730//+csgo_econ_action_preview%2020302038822A0020082310296821702048205028A82167712D9DB4",
+                            "name": "Inspect in Game..."
+                        }
+                    ],
+                    "commodity": 1,
+                    "market_tradable_restriction": 7,
+                    "market_marketable_restriction": 7,
+                    "marketable": 1,
+                    "sealed": 0,
+                    "market_bucket_group_name": "Music Kit | DRYDEN, Feel The Power",
+                    "market_bucket_group_id": "G18A20A3004880147",
+                    "sealed_type": 0,
+                    "market_name_inside_group": "StatTrak™",
+                    "market_bucket_id": "18A20A300948015000880147",
+                    "asset_properties": [],
+                    "app_icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/730/8dbc71957312bbd3baea65848b545be9eae2a355.jpg",
+                    "owner": 0
+                },
+                "49128311804": {
+                    "currency": 0,
+                    "appid": 730,
+                    "contextid": "2",
+                    "id": "49128311804",
+                    "classid": "7993035953",
+                    "instanceid": "6276344847",
+                    "amount": "1",
+                    "status": 10,
+                    "original_amount": "1",
+                    "unowned_id": "49128311804",
+                    "unowned_contextid": "16",
+                    "background_color": "3d293f",
+                    "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSI_-UGm-Zz-llj-xsSyCmmFMi5GrcwtivdnnCOgd2DsNxTeIJuxbqk9XuN-_i5gKI3d1BxH35iy1P8G81tKMOXOY4",
+                    "descriptions": [
+                        {
+                            "type": "html",
+                            "value": "Exterior: Field-Tested",
+                            "name": "exterior_wear"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "Powerful and reliable, the AK-47 is one of the most popular assault rifles in the world. It is most deadly in short, controlled bursts of fire. It has been custom painted with a vibrant green and blue gradient.\n\n<i>Cold to the touch</i>",
+                            "name": "description"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "The Recoil Collection",
+                            "color": "9da1a9",
+                            "name": "itemset_name"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "<br><div id=\"sticker_info\" class=\"sticker_info\" style=\"border: 2px solid rgb(102, 102, 102); border-radius: 6px; width=100; margin:4px; padding:8px;\"><center><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/rmr2020/god.60adf23f25b9cfb8de1c23911c603a1704a40ec5.png\" title=\"Sticker: GODSENT | 2020 RMR\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/rmr2020/god.60adf23f25b9cfb8de1c23911c603a1704a40ec5.png\" title=\"Sticker: GODSENT | 2020 RMR\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/rmr2020/god.60adf23f25b9cfb8de1c23911c603a1704a40ec5.png\" title=\"Sticker: GODSENT | 2020 RMR\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/rmr2020/god.60adf23f25b9cfb8de1c23911c603a1704a40ec5.png\" title=\"Sticker: GODSENT | 2020 RMR\"><br>Sticker: GODSENT | 2020 RMR, GODSENT | 2020 RMR, GODSENT | 2020 RMR, GODSENT | 2020 RMR</center></div>",
+                            "name": "sticker_info"
+                        }
+                    ],
+                    "tradable": 1,
+                    "actions": [
+                        {
+                            "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
+                            "name": "Inspect in Game..."
+                        }
+                    ],
+                    "name": "AK-47 | Ice Coaled",
+                    "name_color": "d32ce6",
+                    "type": "Classified Rifle",
+                    "market_name": "AK-47 | Ice Coaled (Field-Tested)",
+                    "market_hash_name": "AK-47 | Ice Coaled (Field-Tested)",
+                    "market_actions": [
+                        {
+                            "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
+                            "name": "Inspect in Game..."
+                        }
+                    ],
+                    "commodity": 0,
+                    "market_tradable_restriction": 7,
+                    "market_marketable_restriction": 7,
+                    "marketable": 1,
+                    "sealed": 0,
+                    "market_bucket_group_name": "AK-47 | Ice Coaled",
+                    "market_bucket_group_id": "G180720F7083004",
+                    "sealed_type": 0,
+                    "market_name_inside_group": "Field-Tested",
+                    "market_bucket_id": "180720F708300438A4E1F5F503",
+                    "asset_properties": [],
+                    "app_icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/730/8dbc71957312bbd3baea65848b545be9eae2a355.jpg",
+                    "owner": 0
+                },
+                "48866870546": {
+                    "currency": 0,
+                    "appid": 730,
+                    "contextid": "2",
+                    "id": "48866870546",
+                    "classid": "7993037912",
+                    "instanceid": "8038478011",
+                    "amount": "1",
+                    "status": 10,
+                    "original_amount": "1",
+                    "unowned_id": "48866870546",
+                    "unowned_contextid": "16",
+                    "background_color": "342c42",
+                    "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk6OGRbKFsJ_yWMWKIztF7teVgWiT9l0kk62TSztz_J37BOwUiApV2FLNfsRmxk4W2Nujm4VTYi4JEyy6qiTQJsHg2Prd1sg",
+                    "descriptions": [
+                        {
+                            "type": "html",
+                            "value": "Exterior: Field-Tested",
+                            "name": "exterior_wear"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "As expensive as it is powerful, the Desert Eagle is an iconic pistol that is difficult to master but surprisingly accurate at long range. Its custom paint job creates an optical illusion and appears to change the weapon's geometry.\n\n<i>Required power supply sold separately</i>",
+                            "name": "description"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "The Prisma Collection",
+                            "color": "9da1a9",
+                            "name": "itemset_name"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "<br><div id=\"sticker_info\" class=\"sticker_info\" style=\"border: 2px solid rgb(102, 102, 102); border-radius: 6px; width=100%; margin:4px; padding:8px;\"><center><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/paris2023/nein.0ae6da219ac28c5d4b345b2a7b2cc0bcb6043a55.png\" title=\"Sticker: 9INE | Paris 2023\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/paris2023/gray.fd8ba2a886192a30011cd5f95b09aa5a6832ae7d.png\" title=\"Sticker: Grayhound Gaming | Paris 2023\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/paris2023/navi.4395f0118de60d641841367a08ff82282936badd.png\" title=\"Sticker: Natus Vincere | Paris 2023\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/rmr2020/nip_holo.32216d4544a35b60f914c40cef7a19acd71b0aa7.png\" title=\"Sticker: Ninjas in Pyjamas (Holo) | 2020 RMR\"><br>Sticker: 9INE | Paris 2023, Grayhound Gaming | Paris 2023, Natus Vincere | Paris 2023, Ninjas in Pyjamas (Holo) | 2020 RMR</center></div>",
+                            "name": "sticker_info"
+                        }
+                    ],
+                    "tradable": 1,
+                    "actions": [
+                        {
+                            "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
+                            "name": "Inspect in Game..."
+                        }
+                    ],
+                    "name": "Desert Eagle | Light Rail",
+                    "name_color": "8847ff",
+                    "type": "Restricted Pistol",
+                    "market_name": "Desert Eagle | Light Rail (Field-Tested)",
+                    "market_hash_name": "Desert Eagle | Light Rail (Field-Tested)",
+                    "market_actions": [
+                        {
+                            "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
+                            "name": "Inspect in Game..."
+                        }
+                    ],
+                    "commodity": 0,
+                    "market_tradable_restriction": 7,
+                    "market_marketable_restriction": 7,
+                    "marketable": 1,
+                    "sealed": 0,
+                    "market_bucket_group_name": "Desert Eagle | Light Rail",
+                    "market_bucket_group_id": "G180120C9063004",
+                    "sealed_type": 0,
+                    "market_name_inside_group": "Field-Tested",
+                    "market_bucket_id": "180120C906300438A4E1F5F503",
+                    "asset_properties": [],
+                    "app_icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/730/8dbc71957312bbd3baea65848b545be9eae2a355.jpg",
+                    "owner": 0
+                },
+                "50507038312": {
+                    "currency": 0,
+                    "appid": 730,
+                    "contextid": "2",
+                    "id": "50507038312",
+                    "classid": "7993037841",
+                    "instanceid": "8242236640",
+                    "amount": "1",
+                    "status": 10,
+                    "original_amount": "1",
+                    "unowned_id": "50507038312",
+                    "unowned_contextid": "16",
+                    "background_color": "2d3042",
+                    "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk7uORbKFsJ_yWMWSf0-d4pOlgTieMmBgjuiiI1NiuJX7Cbw9xXJshR-RY5hO5wNTgNuzn4A3Y2NkXxCv_jHka7y5usOocEf1ykShuajs",
+                    "descriptions": [
+                        {
+                            "type": "html",
+                            "value": "Exterior: Field-Tested",
+                            "name": "exterior_wear"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "As expensive as it is powerful, the Desert Eagle is an iconic pistol that is difficult to master but surprisingly accurate at long range. It has been laser-etched and given a custom leather grip.\n\n<i>Protect. Hope. Trust. Persevere.</i>",
+                            "name": "description"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "The Revolver Case Collection",
+                            "color": "9da1a9",
+                            "name": "itemset_name"
+                        },
+                        {
+                            "type": "html",
+                            "value": " ",
+                            "name": "blank"
+                        },
+                        {
+                            "type": "html",
+                            "value": "<br><div id=\"sticker_info\" class=\"sticker_info\" style=\"border: 2px solid rgb(102, 102, 102); border-radius: 6px; width=100%; margin:4px; padding:8px;\"><center><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/community02/just_trolling.aea898c68a9780230a3da230985eeec6b74b096c.png\" title=\"Sticker: Just Trolling\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/bud2025/navi.2cba2cf8cdbac08bedafdb6483298d4585052a2d.png\" title=\"Sticker: Natus Vincere | Budapest 2025\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/community02/flickshot.8ada359e195b3084a95d413018b5fc3300a6775d.png\" title=\"Sticker: Flickshot\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/community02/hohoho.3cafbaafa3f48cc91ab0f81e579cb2bfeb581bfa.png\" title=\"Sticker: Ho Ho Ho\"><img width=64 height=48 src=\"https://cdn.steamstatic.com/apps/730/icons/econ/stickers/community02/workforfood.225a2b1378cc5e0461dd30dab356185f2313a5e6.png\" title=\"Sticker: Work For Ammo\"><br>Sticker: Just Trolling, Natus Vincere | Budapest 2025, Flickshot, Ho Ho Ho, Work For Ammo</center></div>",
+                            "name": "sticker_info"
+                        }
+                    ],
+                    "tradable": 1,
+                    "actions": [
+                        {
+                            "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
+                            "name": "Inspect in Game..."
+                        }
+                    ],
+                    "name": "Desert Eagle | Corinthian",
+                    "name_color": "4b69ff",
+                    "type": "Mil-Spec Grade Pistol",
+                    "market_name": "Desert Eagle | Corinthian (Field-Tested)",
+                    "market_hash_name": "Desert Eagle | Corinthian (Field-Tested)",
+                    "market_actions": [
+                        {
+                            "link": "steam://run/730//+csgo_econ_action_preview%20%propid:6%",
+                            "name": "Inspect in Game..."
+                        }
+                    ],
+                    "commodity": 0,
+                    "market_tradable_restriction": 7,
+                    "market_marketable_restriction": 7,
+                    "marketable": 1,
+                    "sealed": 0,
+                    "market_bucket_group_name": "Desert Eagle | Corinthian",
+                    "market_bucket_group_id": "G180120FD033004",
+                    "sealed_type": 0,
+                    "market_name_inside_group": "Field-Tested",
+                    "market_bucket_id": "180120FD03300438A4E1F5F503",
+                    "asset_properties": [],
+                    "app_icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/730/8dbc71957312bbd3baea65848b545be9eae2a355.jpg",
                     "owner": 0
                 }
             }
         },
         "753": {
             "6": {
-                "17752139069": {
+                "39541035048": {
                     "currency": 0,
                     "appid": 753,
                     "contextid": "6",
-                    "id": "17752139069",
-                    "classid": "3855437464",
+                    "id": "39541035048",
+                    "classid": "1010377005",
                     "instanceid": "0",
                     "amount": "1",
                     "status": 2,
                     "original_amount": "1",
-                    "unowned_id": "17755896192",
+                    "unowned_id": "39927288371",
                     "unowned_contextid": "6",
                     "background_color": "",
-                    "icon_url": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NgNx3sEmT4QPivs0XEwVexgN9-AyQj6pufQGCb0OWadfXPfHV8wG7ZbMmnb-2X05O-QQ23KQOh6EgEHK_EB9WxMNNfJYUUrhthJr2CqqE1wHxEtL8ARIlntnnJDN78hn3cUfZIEnHClL8bcgQ1qYUM5U7qxULvEPommwns6HUQwCeYXZpTBUYxp",
-                    "icon_url_large": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NgNx3sEmT4QPivs0XEwVexgN9-AyQj6pufQGCb0OWadfXPfHV8wG7ZbMmnb-2X05O-QQ23KQOh6EgEHK_EB9WxMNNfJYUUrhthJr2CqqE1wHxEtL8ARIlntnnJDN78hn3cUfZIEnHClL8bcgQ1qYUM5U7qxULvEPommwns6HUQwCeYXZpTBUYxp",
+                    "icon_url": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NoIwXMNmChCIzb02CledeRvPYDV1Qzv5-uAHXPyNWfHfHOIGlxqSbtWZjzd-Tug7OTBEDDIQO4rEA0CeqVS8zBBOpraOhcjlNlc7We3hUB4DCkhf8RBdVK9y3VGZr92zHJFdZ5Tm3HyI8XcjVtlPkBrWO61B-6QPoL3lCp1W09gAeBEM53TtSc_He-j9A",
+                    "icon_url_large": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NoIwXMNmChCIzb02CledeRvPYDV1Qzv5-uAHXPyNWfHfHOIGlxqSbtWZjzd-Tug7OTBEDDIQO4rEA0CeqVS8zBBOpraOhcjlNlc7We3hUB4DCkhf8RBdVK9y3VGZr92zHJFdZ5Tm3HyI8XcjVtlPkBrWO61B-6QPoL3lCp1W09gAeBEM53TtSc_He-j9A",
                     "descriptions": [
                         {
-                            "value": ""
+                            "value": "Art by Martin Sobr"
                         }
                     ],
                     "tradable": 1,
                     "owner_actions": [
                         {
-                            "link": "https://steamcommunity.com/my/gamecards/1238810/",
+                            "link": "https://steamcommunity.com/my/gamecards/375010/",
                             "name": "View badge progress"
                         },
                         {
-                            "link": "javascript:GetGooValue( '%contextid%', '%assetid%', 1238810, 12, 0 )",
+                            "link": "javascript:GetGooValue( '%contextid%', '%assetid%', 375010, 6, 0 )",
                             "name": "Turn into Gems..."
                         }
                     ],
-                    "name": "Pilot",
-                    "type": "Battlefield™ V Trading Card",
-                    "market_name": "Pilot",
-                    "market_hash_name": "1238810-Pilot",
-                    "market_fee_app": 1238810,
+                    "name": "Space suit",
+                    "type": "Energy Balance Trading Card",
+                    "market_name": "Space suit",
+                    "market_hash_name": "375010-Space suit",
+                    "market_fee_app": 375010,
                     "commodity": 1,
                     "market_tradable_restriction": 7,
                     "market_marketable_restriction": 7,
                     "marketable": 1,
-                    "app_icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/753/135dc1ac1cd9763dfc8ad52f4e880d2ac058a36c.jpg",
+                    "sealed": 0,
+                    "sealed_type": 0,
+                    "market_bucket_id": "B375010-6",
+                    "asset_properties": [],
+                    "app_icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/753/1d0167575d746dadea7706685c0f3c01c8aeb6d8.jpg",
                     "owner": 0
-                },
-                "15195341344": {
+                }
+            }
+        },
+        "218620": {
+            "2": {
+                "702131030711186346": {
                     "currency": 0,
-                    "appid": 753,
-                    "contextid": "6",
-                    "id": "15195341344",
-                    "classid": "149748025",
-                    "instanceid": "0",
-                    "amount": "0",
-                    "status": 4,
-                    "original_amount": "1",
-                    "unowned_id": "17755893815",
-                    "unowned_contextid": "6",
-                    "background_color": "",
-                    "icon_url": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2N4MxGVIwXpaL3_a3HhmZOsqMcbHxwCm8ubcGHCibmCReCPbGlptSeBeNmCPqzehtuuVR2vMFOwpQgwMfqpW8HoJY56fbU1_gNJJlGy1lkN4QxMsKsATIVu4yHZFY7x9ySBGJMhRm3H4IsffhVY2aBRpCOuxUenBbIG70HFzS1xqHSLE3Z3H",
-                    "icon_url_large": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2N4MxGVIwXpaL3_a3HhmZOsqMcbHxwCm8ubcGHCibmCReCPbGlptSeBeNmCPqzehtuuVR2vMFOwpQgwMfqpW8HoJY56fbU1_gNJJlGy1lkN4QxMsKsATIVu4yHZFY7x9ySBGJMhRm3H4IsffhVY2aBRpCOuxUenBbIG70HFzS1xqHSLE3Z3H",
-                    "descriptions": [
-                        {
-                            "value": ""
-                        }
-                    ],
-                    "tradable": 1,
-                    "owner_actions": [
-                        {
-                            "link": "https://steamcommunity.com/my/gamecards/730/",
-                            "name": "View badge progress"
-                        },
-                        {
-                            "link": "javascript:GetGooValue( '%contextid%', '%assetid%', 730, 3, 0 )",
-                            "name": "Turn into Gems..."
-                        }
-                    ],
-                    "name": "Balkan",
-                    "type": "Counter-Strike: Global Offensive Trading Card",
-                    "market_name": "Balkan",
-                    "market_hash_name": "730-Balkan",
-                    "market_fee_app": 730,
-                    "commodity": 1,
-                    "market_tradable_restriction": 7,
-                    "market_marketable_restriction": 7,
-                    "marketable": 1,
-                    "app_icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/753/135dc1ac1cd9763dfc8ad52f4e880d2ac058a36c.jpg",
-                    "owner": 0
-                },
-                "17749568970": {
-                    "currency": 0,
-                    "appid": 753,
-                    "contextid": "6",
-                    "id": "17749568970",
-                    "classid": "4474018748",
+                    "appid": 218620,
+                    "contextid": "2",
+                    "id": "702131030711186346",
+                    "classid": "1972476124",
                     "instanceid": "0",
                     "amount": "1",
                     "status": 2,
                     "original_amount": "1",
-                    "unowned_id": "17755890316",
-                    "unowned_contextid": "6",
+                    "unowned_id": "492738377464297668",
+                    "unowned_contextid": "2",
                     "background_color": "",
-                    "icon_url": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NgJwXsLnj4QPivs0XEwVvBhNc7Ui1er87PGUT_FZzDRKmfQEV9vGL4NYTrQrzH05bzBRz6fErwoFVoHdfEBpmAfPMmLPxs909EPrmbslUEvUBw4dYNEfx2_z2YsOLAkzyRPIJJTmXfzdMGN0AplPBNsWuyyArTAaYPwxSwmX0xhGKBJNoyV6ifsrYmxNKCQa_U1GFjS3bU",
-                    "icon_url_large": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NgJwXsLnj4QPivs0XEwVvBhNc7Ui1er87PGUT_FZzDRKmfQEV9vGL4NYTrQrzH05bzBRz6fErwoFVoHdfEBpmAfPMmLPxs909EPrmbslUEvUBw4dYNEfx2_z2YsOLAkzyRPIJJTmXfzdMGN0AplPBNsWuyyArTAaYPwxSwmX0xhGKBJNoyV6ifsrYmxNKCQa_U1GFjS3bU",
+                    "icon_url": "Zdz9M__DRyWWgV4v0jFnggjSkxovIQ9CTRks-oaa8c6n-7f-xFJOFPXgbqfQS-JxYiMCUgkpXIloKkXHC8BiZXVl48npoM-sNlGbX81kQZW2PUpaorg29ePD",
+                    "icon_url_large": "Zdz9M__DRyWWgV4v0jFnggjSkxovIQ9CTRks-oaa8c6n-7f-xFJOFPXgbqfQS-JxZisCTgpodJ9iM0TaC8RoPismjOHv4IryciCMQ99Ag7WfHQ",
                     "descriptions": [
                         {
-                            "value": ""
-                        },
-                        {
-                            "value": "Valid until [date]1628438400[/date]",
-                            "color": "A75124"
+                            "type": "html",
+                            "value": "<span style=\"color: #cccccc\">Rarity:</span> <span style=\"color: #2360D8\">Common</span><br><span style=\"color: #cccccc\">Quality: Lightly-Marked</span><br><br><span style=\"color: #ffff00\">Chains Collection</span><br><br><span style=\"color: #cc0000\">Gage Ninja Pack is required to apply this weapon skin</span>"
                         }
                     ],
                     "tradable": 1,
-                    "owner_actions": [
-                        {
-                            "link": "https://steamcommunity.com/my/gamecards/1658760/",
-                            "name": "View badge progress"
-                        },
-                        {
-                            "link": "javascript:GetGooValue( '%contextid%', '%assetid%', 1658760, 36, 0 )",
-                            "name": "Turn into Gems..."
-                        }
-                    ],
-                    "name": "Summer 2021 - Rogue",
-                    "type": "Forge Your Fate Trading Card",
-                    "market_name": "Summer 2021 - Rogue",
-                    "market_hash_name": "1658760-Summer 2021 - Rogue",
-                    "market_fee_app": 1658760,
+                    "name": "LEBENSAUGER .308 SNIPER RIFLE | Boreas, Lightly-Marked",
+                    "name_color": "2360D8",
+                    "type": "",
+                    "market_name": "LEBENSAUGER .308 SNIPER RIFLE | Boreas, Lightly-Marked",
+                    "market_hash_name": "LEBENSAUGER .308 SNIPER RIFLE | Boreas, Lightly-Marked",
                     "commodity": 1,
                     "market_tradable_restriction": 7,
                     "market_marketable_restriction": 7,
                     "marketable": 1,
-                    "item_expiration": "2021-08-08T16:00:00Z",
-                    "app_icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/753/135dc1ac1cd9763dfc8ad52f4e880d2ac058a36c.jpg",
+                    "sealed": 0,
+                    "sealed_type": 0,
+                    "asset_properties": [],
+                    "app_icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/218620/8fce45cbb0dee03e87cd30b96ac5e5c3d4b2c494.jpg",
                     "owner": 0
-                },
-                "17748964389": {
+                }
+            }
+        },
+        "252490": {
+            "2": {
+                "514130475692171870": {
                     "currency": 0,
-                    "appid": 753,
-                    "contextid": "6",
-                    "id": "17748964389",
-                    "classid": "4474018748",
+                    "appid": 252490,
+                    "contextid": "2",
+                    "id": "514130475692171870",
+                    "classid": "7309747678",
                     "instanceid": "0",
                     "amount": "1",
                     "status": 2,
                     "original_amount": "1",
-                    "unowned_id": "17755890317",
-                    "unowned_contextid": "6",
-                    "background_color": "",
-                    "icon_url": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NgJwXsLnj4QPivs0XEwVvBhNc7Ui1er87PGUT_FZzDRKmfQEV9vGL4NYTrQrzH05bzBRz6fErwoFVoHdfEBpmAfPMmLPxs909EPrmbslUEvUBw4dYNEfx2_z2YsOLAkzyRPIJJTmXfzdMGN0AplPBNsWuyyArTAaYPwxSwmX0xhGKBJNoyV6ifsrYmxNKCQa_U1GFjS3bU",
-                    "icon_url_large": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NgJwXsLnj4QPivs0XEwVvBhNc7Ui1er87PGUT_FZzDRKmfQEV9vGL4NYTrQrzH05bzBRz6fErwoFVoHdfEBpmAfPMmLPxs909EPrmbslUEvUBw4dYNEfx2_z2YsOLAkzyRPIJJTmXfzdMGN0AplPBNsWuyyArTAaYPwxSwmX0xhGKBJNoyV6ifsrYmxNKCQa_U1GFjS3bU",
+                    "unowned_id": "514130475692175604",
+                    "unowned_contextid": "2",
+                    "background_color": "42413e",
+                    "icon_url": "6TMcQ7eX6E0EZl2byXi7vaVKyDk_zQLX05x6eLCFM9neAckxGDf7qU2e2gu64OnAeQ7835Va42LHfCk4nReh8DEiv5dROaA6pbc2RPvubqHtsQ",
+                    "icon_url_large": "6TMcQ7eX6E0EZl2byXi7vaVKyDk_zQLX05x6eLCFM9neAckxGDf7qU2e2gu64OnAeQ7835Va42LHfDY0jhyo8DEiv5dROaA6pbc2RPukIH1AjQ",
                     "descriptions": [
                         {
-                            "value": ""
-                        },
-                        {
-                            "value": "Valid until [date]1628438400[/date]",
-                            "color": "A75124"
+                            "type": "html",
+                            "value": "<span style=\"color: #FF9800\">This is a skin for the <span style=\"color: #ffdba5\">Hoodie</span> item. You will be able to apply this skin at a repair bench or when you craft the item in game.</span><br><br><span style=\"color: #5098ce\">Breaks down into <span style=\"color: #ffffff\">1 x Cloth</span></span>"
                         }
                     ],
                     "tradable": 1,
-                    "owner_actions": [
+                    "actions": [
                         {
-                            "link": "https://steamcommunity.com/my/gamecards/1658760/",
-                            "name": "View badge progress"
-                        },
-                        {
-                            "link": "javascript:GetGooValue( '%contextid%', '%assetid%', 1658760, 36, 0 )",
-                            "name": "Turn into Gems..."
+                            "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3495673412",
+                            "name": "View Workshop Item"
                         }
                     ],
-                    "name": "Summer 2021 - Rogue",
-                    "type": "Forge Your Fate Trading Card",
-                    "market_name": "Summer 2021 - Rogue",
-                    "market_hash_name": "1658760-Summer 2021 - Rogue",
-                    "market_fee_app": 1658760,
+                    "name": "Island Assault Team Hoodie",
+                    "name_color": "a7ec2e",
+                    "type": "Workshop Item",
+                    "market_name": "Island Assault Team Hoodie",
+                    "market_hash_name": "Island Assault Team Hoodie",
                     "commodity": 1,
                     "market_tradable_restriction": 7,
                     "market_marketable_restriction": 7,
                     "marketable": 1,
-                    "item_expiration": "2021-08-08T16:00:00Z",
-                    "app_icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/753/135dc1ac1cd9763dfc8ad52f4e880d2ac058a36c.jpg",
-                    "owner": 0
-                },
-                "17749573477": {
-                    "currency": 0,
-                    "appid": 753,
-                    "contextid": "6",
-                    "id": "17749573477",
-                    "classid": "4474018748",
-                    "instanceid": "0",
-                    "amount": "1",
-                    "status": 2,
-                    "original_amount": "1",
-                    "unowned_id": "17755890318",
-                    "unowned_contextid": "6",
-                    "background_color": "",
-                    "icon_url": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NgJwXsLnj4QPivs0XEwVvBhNc7Ui1er87PGUT_FZzDRKmfQEV9vGL4NYTrQrzH05bzBRz6fErwoFVoHdfEBpmAfPMmLPxs909EPrmbslUEvUBw4dYNEfx2_z2YsOLAkzyRPIJJTmXfzdMGN0AplPBNsWuyyArTAaYPwxSwmX0xhGKBJNoyV6ifsrYmxNKCQa_U1GFjS3bU",
-                    "icon_url_large": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NgJwXsLnj4QPivs0XEwVvBhNc7Ui1er87PGUT_FZzDRKmfQEV9vGL4NYTrQrzH05bzBRz6fErwoFVoHdfEBpmAfPMmLPxs909EPrmbslUEvUBw4dYNEfx2_z2YsOLAkzyRPIJJTmXfzdMGN0AplPBNsWuyyArTAaYPwxSwmX0xhGKBJNoyV6ifsrYmxNKCQa_U1GFjS3bU",
-                    "descriptions": [
-                        {
-                            "value": ""
-                        },
-                        {
-                            "value": "Valid until [date]1628438400[/date]",
-                            "color": "A75124"
-                        }
-                    ],
-                    "tradable": 1,
-                    "owner_actions": [
-                        {
-                            "link": "https://steamcommunity.com/my/gamecards/1658760/",
-                            "name": "View badge progress"
-                        },
-                        {
-                            "link": "javascript:GetGooValue( '%contextid%', '%assetid%', 1658760, 36, 0 )",
-                            "name": "Turn into Gems..."
-                        }
-                    ],
-                    "name": "Summer 2021 - Rogue",
-                    "type": "Forge Your Fate Trading Card",
-                    "market_name": "Summer 2021 - Rogue",
-                    "market_hash_name": "1658760-Summer 2021 - Rogue",
-                    "market_fee_app": 1658760,
-                    "commodity": 1,
-                    "market_tradable_restriction": 7,
-                    "market_marketable_restriction": 7,
-                    "marketable": 1,
-                    "item_expiration": "2021-08-08T16:00:00Z",
-                    "app_icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/753/135dc1ac1cd9763dfc8ad52f4e880d2ac058a36c.jpg",
-                    "owner": 0
-                },
-                "13786525808": {
-                    "currency": 0,
-                    "appid": 753,
-                    "contextid": "6",
-                    "id": "13786525808",
-                    "classid": "3855843453",
-                    "instanceid": "0",
-                    "amount": "1",
-                    "status": 2,
-                    "original_amount": "1",
-                    "unowned_id": "17755898380",
-                    "unowned_contextid": "6",
-                    "background_color": "",
-                    "icon_url": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NgIwHYMjnpfPi79gEBlYK5fLMTKxQuwleqfE3ryLj7JLibcQV05RbVbNDyNrWahs-mRFDHIR-8pQA0AfqQHpzZKaJ-BPBpo1IUCqmH2h0p6WBQnYMFDYjCyx3UUNOAjzHZDdJ1bzHX0cJaKglo3ahVsUrHnAu_Fa4SlxCx2W0lgSqMebIyVpmWyr4G3Z_UYwZOfyg",
-                    "icon_url_large": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NgIwHYMjnpfPi79gEBlYK5fLMTKxQuwleqfE3ryLj7JLibcQV05RbVbNDyNrWahs-mRFDHIR-8pQA0AfqQHpzZKaJ-BPBpo1IUCqmH2h0p6WBQnYMFDYjCyx3UUNOAjzHZDdJ1bzHX0cJaKglo3ahVsUrHnAu_Fa4SlxCx2W0lgSqMebIyVpmWyr4G3Z_UYwZOfyg",
-                    "descriptions": [
-                        {
-                            "value": ""
-                        }
-                    ],
-                    "tradable": 1,
-                    "owner_actions": [
-                        {
-                            "link": "https://steamcommunity.com/my/gamecards/17450/",
-                            "name": "View badge progress"
-                        },
-                        {
-                            "link": "javascript:GetGooValue( '%contextid%', '%assetid%', 17450, 9, 0 )",
-                            "name": "Turn into Gems..."
-                        }
-                    ],
-                    "name": "The Stolen Throne",
-                    "type": "Dragon Age: Origins Trading Card",
-                    "market_name": "The Stolen Throne",
-                    "market_hash_name": "17450-The Stolen Throne",
-                    "market_fee_app": 17450,
-                    "commodity": 1,
-                    "market_tradable_restriction": 7,
-                    "market_marketable_restriction": 7,
-                    "marketable": 1,
-                    "app_icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/753/135dc1ac1cd9763dfc8ad52f4e880d2ac058a36c.jpg",
-                    "owner": 0
-                },
-                "6752325432": {
-                    "currency": 0,
-                    "appid": 753,
-                    "contextid": "6",
-                    "id": "6752325432",
-                    "classid": "516637214",
-                    "instanceid": "0",
-                    "amount": "1",
-                    "status": 2,
-                    "original_amount": "1",
-                    "unowned_id": "17755894221",
-                    "unowned_contextid": "6",
-                    "background_color": "",
-                    "icon_url": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NsMzHMFmChCIzb02ClbZO1gPcWAyQj6pufQSnLyPGDGKnSJRFw_TbNdZmvfrTes57jGET3NFe0qQAxWfPAE9GUcbNfTf0UrhthJr2CqqE1wHxEtL5FDJVroziFAaLx3ziVGJJkBkXWhJZbQ1F5gbxdvWL21U-mUOofxxCc6HUQwCeYXZrYVauW7",
-                    "icon_url_large": "IzMF03bk9WpSBq-S-ekoE33L-iLqGFHVaU25ZzQNQcXdA3g5gMEPvUZZEfSMJ6dESN8p_2SVTY7V2NsMzHMFmChCIzb02ClbZO1gPcWAyQj6pufQSnLyPGDGKnSJRFw_TbNdZmvfrTes57jGET3NFe0qQAxWfPAE9GUcbNfTf0UrhthJr2CqqE1wHxEtL5FDJVroziFAaLx3ziVGJJkBkXWhJZbQ1F5gbxdvWL21U-mUOofxxCc6HUQwCeYXZrYVauW7",
-                    "descriptions": [
-                        {
-                            "value": ""
-                        }
-                    ],
-                    "tradable": 1,
-                    "owner_actions": [
-                        {
-                            "link": "https://steamcommunity.com/my/gamecards/238090/",
-                            "name": "View badge progress"
-                        },
-                        {
-                            "link": "javascript:GetGooValue( '%contextid%', '%assetid%', 238090, 10, 0 )",
-                            "name": "Turn into Gems..."
-                        }
-                    ],
-                    "name": "Vahlen",
-                    "type": "Sniper Elite 3 Trading Card",
-                    "market_name": "Vahlen",
-                    "market_hash_name": "238090-Vahlen",
-                    "market_fee_app": 238090,
-                    "commodity": 1,
-                    "market_tradable_restriction": 7,
-                    "market_marketable_restriction": 7,
-                    "marketable": 1,
-                    "app_icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/753/135dc1ac1cd9763dfc8ad52f4e880d2ac058a36c.jpg",
+                    "sealed": 0,
+                    "sealed_type": 0,
+                    "asset_properties": [],
+                    "app_icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/252490/820be4782639f9c4b64fa3ca7e6c26a95ae4fd1c.jpg",
                     "owner": 0
                 }
             }
@@ -1450,53 +1136,41 @@ GET https://steamcommunity.com/market/recent?country=NL&language=english&currenc
         "440": {
             "appid": 440,
             "name": "Team Fortress 2",
-            "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/440/e3f595a92552da3d664ad00277fad2107345f743.jpg",
+            "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/440/f568912870a4684f9ec76277a1a404dda6bab213.jpg",
             "link": "https://steamcommunity.com/app/440"
-        },
-        "570": {
-            "appid": 570,
-            "name": "Dota 2",
-            "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/570/0bbb630d63262dd66d2fdd0f7d37e8661a410075.jpg",
-            "link": "https://steamcommunity.com/app/570"
         },
         "730": {
             "appid": 730,
-            "name": "Counter-Strike: Global Offensive",
-            "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/730/69f7ebe2735c366c65c0b33dae00e12dc40edbe4.jpg",
+            "name": "Counter-Strike 2",
+            "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/730/8dbc71957312bbd3baea65848b545be9eae2a355.jpg",
             "link": "https://steamcommunity.com/app/730"
         },
         "753": {
             "appid": 753,
             "name": "Steam",
-            "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/753/135dc1ac1cd9763dfc8ad52f4e880d2ac058a36c.jpg",
+            "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/753/1d0167575d746dadea7706685c0f3c01c8aeb6d8.jpg",
             "link": "https://steamcommunity.com/app/753"
         },
-        "17450": {
-            "appid": 17450,
-            "name": "Dragon Age: Origins",
-            "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/17450/8cc583d72b84ae9a4026c762e130869127dd05e4.jpg",
-            "link": "https://steamcommunity.com/app/17450"
+        "218620": {
+            "appid": 218620,
+            "name": "PAYDAY 2",
+            "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/218620/8fce45cbb0dee03e87cd30b96ac5e5c3d4b2c494.jpg",
+            "link": "https://steamcommunity.com/app/218620"
         },
-        "238090": {
-            "appid": 238090,
-            "name": "Sniper Elite 3",
-            "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/238090/addaab4e7308d808f53d32fbcdec0d9c2deb20fd.jpg",
-            "link": "https://steamcommunity.com/app/238090"
+        "252490": {
+            "appid": 252490,
+            "name": "Rust",
+            "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/252490/820be4782639f9c4b64fa3ca7e6c26a95ae4fd1c.jpg",
+            "link": "https://steamcommunity.com/app/252490"
         },
-        "1238810": {
-            "appid": 1238810,
-            "name": "Battlefield™ V",
-            "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1238810/23ded6a957b5ec7525679c2e7bdac90c0653dbc8.jpg",
-            "link": "https://steamcommunity.com/app/1238810"
-        },
-        "1658760": {
-            "appid": 1658760,
-            "name": "Forge Your Fate",
-            "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1658760/3f8c9dda6b854ba7f6f117a2e03194a4d7b36c85.jpg",
-            "link": "https://steamcommunity.com/app/1658760"
+        "375010": {
+            "appid": 375010,
+            "name": "Energy Balance",
+            "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/375010/d6a7b5fb8bf98b5dc7ea4f0647965242d31d95db.jpg",
+            "link": "https://steamcommunity.com/app/375010"
         }
     },
-    "last_time": 1625620244,
-    "last_listing": "3391755608202985909"
+    "last_time": 1791570054,
+    "last_listing": "544529777546726258"
 }
 ```

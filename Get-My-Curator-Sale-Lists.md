@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: Yes
 > 
 > **Method**: `GET`
 > 
@@ -15,16 +15,16 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `clan_account_id` | string | `TODO` | `TODO` |
-> | `clan_event_gid` | string | `TODO` | `TODO` |
+> | `clan_account_id` | string | No | The 32-bit account ID of the group |
+> | `clan_event_gid` | string | No | The 64-bit ID of the clan event |
 > | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
-> | `curator_clan_account_followed` | string | `TODO` | `TODO` |
+> | `curator_clan_account_followed` | string | No | `TODO` |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
 
 ## Example
 ```
@@ -32,6 +32,6 @@ GET https://store.steampowered.com/curators/ajaxgetmycuratorsalelists?clan_accou
 ```
 ```json
 {
-    "success": 8
+    "success": 1
 }
 ```

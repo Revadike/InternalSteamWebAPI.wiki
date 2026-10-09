@@ -15,83 +15,71 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `clan_accountid` | string | `TODO` | `TODO` |
-> | `announcement_gid` | string | `TODO` | `TODO` |
-> | `event_gid` | string | `TODO` | `TODO` |
-> | `lang_list` | string | `TODO` | `TODO` |
-> | `last_modified_time` | string | `TODO` | `TODO` |
+> | `clan_accountid` | string | No | The 32-bit account ID of the group |
+> | `announcement_gid` | string | No | `TODO` |
+> | `event_gid` | string | No | `TODO` |
+> | `lang_list` | string | No | `TODO` |
+> | `last_modified_time` | string | No | `TODO` |
 > | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
-> | `for_edit` | string | `TODO` | `TODO` |
+> | `for_edit` | string | No | `TODO` |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
 > | `event` | object | `TODO` |
-> | `event.gid` | string | `TODO` |
-> | `event.clan_steamid` | string | `TODO` |
-> | `event.event_name` | string | `TODO` |
-> | `event.event_type` | number | `TODO` |
-> | `event.appid` | number | `TODO` |
-> | `event.server_address` | string | `TODO` |
-> | `event.server_password` | string | `TODO` |
-> | `event.rtime32_start_time` | number | `TODO` |
-> | `event.rtime32_end_time` | number | `TODO` |
-> | `event.comment_count` | number | `TODO` |
-> | `event.creator_steamid` | string | `TODO` |
-> | `event.last_update_steamid` | string | `TODO` |
-> | `event.event_notes` | string | `TODO` |
-> | `event.jsondata` | string | `TODO` |
-> | `event.announcement_body` | object | `TODO` |
-> | `event.announcement_body.gid` | string | `TODO` |
-> | `event.announcement_body.clanid` | string | `TODO` |
-> | `event.announcement_body.posterid` | string | `TODO` |
-> | `event.announcement_body.headline` | string | `TODO` |
-> | `event.announcement_body.posttime` | number | `TODO` |
-> | `event.announcement_body.updatetime` | number | `TODO` |
-> | `event.announcement_body.body` | string | `TODO` |
-> | `event.announcement_body.commentcount` | number | `TODO` |
-> | `event.announcement_body.tags[]` | array | `TODO` |
-> | `event.announcement_body.tags[].0` | string | `TODO` |
-> | `event.announcement_body.tags[].1` | string | `TODO` |
-> | `event.announcement_body.tags[].2` | string | `TODO` |
-> | `event.announcement_body.tags[].3` | string | `TODO` |
-> | `event.announcement_body.tags[].4` | string | `TODO` |
-> | `event.announcement_body.tags[].5` | string | `TODO` |
-> | `event.announcement_body.tags[].6` | string | `TODO` |
-> | `event.announcement_body.tags[].7` | string | `TODO` |
-> | `event.announcement_body.tags[].8` | string | `TODO` |
-> | `event.announcement_body.tags[].9` | string | `TODO` |
-> | `event.announcement_body.tags[].10` | string | `TODO` |
-> | `event.announcement_body.tags[].11` | string | `TODO` |
-> | `event.announcement_body.language` | number | `TODO` |
-> | `event.announcement_body.hidden` | number | `TODO` |
-> | `event.announcement_body.forum_topic_id` | string | `TODO` |
-> | `event.announcement_body.event_gid` | string | `TODO` |
-> | `event.announcement_body.voteupcount` | number | `TODO` |
-> | `event.announcement_body.votedowncount` | number | `TODO` |
-> | `event.published` | number | `TODO` |
-> | `event.hidden` | number | `TODO` |
-> | `event.rtime32_visibility_start` | number | `TODO` |
-> | `event.rtime32_visibility_end` | number | `TODO` |
-> | `event.broadcaster_accountid` | number | `TODO` |
-> | `event.follower_count` | number | `TODO` |
-> | `event.ignore_count` | number | `TODO` |
-> | `event.forum_topic_id` | string | `TODO` |
-> | `event.rtime32_last_modified` | number | `TODO` |
-> | `event.news_post_gid` | string | `TODO` |
-> | `event.rtime_mod_reviewed` | number | `TODO` |
-> | `event.featured_app_tagid` | number | `TODO` |
-> | `event.referenced_appids[]` | array | `TODO` |
-> | `event.build_id` | number | `TODO` |
-> | `event.build_branch` | string | `TODO` |
-> | `event.votes_up` | number | `TODO` |
-> | `event.votes_down` | number | `TODO` |
-> | `event.comment_type` | string | `TODO` |
-> | `event.gidfeature` | string | `TODO` |
-> | `event.gidfeature2` | string | `TODO` |
-> | `event.clan_steamid_original` | string | `TODO` |
+> | `event.gid` | string | The 64-bit ID of the event |
+> | `event.clan_steamid` | string | The 64-bit SteamID of the group |
+> | `event.event_name` | string | The name of the event |
+> | `event.event_type` | number | The numeric event type |
+> | `event.appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `event.server_address` | string | The server address |
+> | `event.server_password` | string | The server password |
+> | `event.rtime32_start_time` | number | Unix timestamp when the event starts |
+> | `event.rtime32_end_time` | number | Unix timestamp when the event ends |
+> | `event.comment_count` | number | The number of comments |
+> | `event.creator_steamid` | string | The 64-bit SteamID of the creator |
+> | `event.last_update_steamid` | string | The 64-bit SteamID of the user who last updated the event |
+> | `event.event_notes` | string | Notes about the event |
+> | `event.jsondata` | string | JSON data associated with the event |
+> | `event.announcement_body` | object | The announcement body |
+> | `event.announcement_body.gid` | string | The 64-bit ID of the announcement |
+> | `event.announcement_body.clanid` | string | The 32-bit account ID of the group |
+> | `event.announcement_body.posterid` | string | The 64-bit SteamID of the poster |
+> | `event.announcement_body.headline` | string | The headline |
+> | `event.announcement_body.posttime` | number | Unix timestamp of the post |
+> | `event.announcement_body.updatetime` | number | Unix timestamp of the last update |
+> | `event.announcement_body.body` | string | The body text |
+> | `event.announcement_body.commentcount` | number | The number of comments |
+> | `event.announcement_body.tags[]` | array | The tags |
+> | `event.announcement_body.language` | number | Language |
+> | `event.announcement_body.hidden` | number | Whether it is hidden |
+> | `event.announcement_body.forum_topic_id` | string | The forum topic ID |
+> | `event.announcement_body.event_gid` | string | The 64-bit ID of the event |
+> | `event.announcement_body.voteupcount` | number | The number of upvotes |
+> | `event.announcement_body.votedowncount` | number | The number of downvotes |
+> | `event.published` | number | Whether the event is published |
+> | `event.hidden` | number | Whether it is hidden |
+> | `event.rtime32_visibility_start` | number | Unix timestamp when the event becomes visible |
+> | `event.rtime32_visibility_end` | number | Unix timestamp when the event stops being visible |
+> | `event.broadcaster_accountid` | number | The account ID of the broadcaster |
+> | `event.follower_count` | number | The number of followers |
+> | `event.ignore_count` | number | The number of users ignoring the event |
+> | `event.forum_topic_id` | string | The forum topic ID |
+> | `event.rtime32_last_modified` | number | Unix timestamp of the last modification |
+> | `event.news_post_gid` | string | The 64-bit ID of the news post |
+> | `event.rtime_mod_reviewed` | number | Unix timestamp when moderation was reviewed |
+> | `event.featured_app_tagid` | number | The tag ID of the featured app |
+> | `event.referenced_appids[]` | array | Array of referenced Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `event.build_id` | number | The build ID |
+> | `event.build_branch` | string | The build branch |
+> | `event.votes_up` | number | The number of upvotes |
+> | `event.votes_down` | number | The number of downvotes |
+> | `event.comment_type` | string | The comment type |
+> | `event.gidfeature` | string | The feature ID |
+> | `event.gidfeature2` | string | The secondary feature ID |
+> | `event.clan_steamid_original` | string | The original 64-bit SteamID of the group |
 
 ## Example
 ```
@@ -106,19 +94,19 @@ GET https://store.steampowered.com/events/ajaxgetpartnerevent?clan_accountid=275
         "event_name": "VRChat 2021.2.1",
         "event_type": 13,
         "appid": 438100,
-        "server_address": "",
-        "server_password": "",
+        "server_address": null,
+        "server_password": null,
         "rtime32_start_time": 1620090360,
         "rtime32_end_time": 1620095401,
         "comment_count": 0,
-        "creator_steamid": "76561197963479645",
-        "last_update_steamid": "76561197963479645",
+        "creator_steamid": "0",
+        "last_update_steamid": "0",
         "event_notes": "see announcement body",
         "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"599b739907146f0f8643797d167a52c5b5e89706.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_spotlight_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":150,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[]}",
         "announcement_body": {
             "gid": "3059610062024562342",
             "clanid": "27574735",
-            "posterid": "76561197963479645",
+            "posterid": "0",
             "headline": "VRChat 2021.2.1",
             "posttime": 1620090372,
             "updatetime": 1620090372,
@@ -132,8 +120,10 @@ GET https://store.steampowered.com/events/ajaxgetpartnerevent?clan_accountid=275
             "hidden": 0,
             "forum_topic_id": "3130542300089044311",
             "event_gid": "3059610062024562341",
-            "voteupcount": 1251,
-            "votedowncount": 124
+            "voteupcount": 1410,
+            "votedowncount": 135,
+            "ban_check_result": 0,
+            "banned": 0
         },
         "published": 1,
         "hidden": 0,
@@ -143,15 +133,17 @@ GET https://store.steampowered.com/events/ajaxgetpartnerevent?clan_accountid=275
         "follower_count": 0,
         "ignore_count": 0,
         "forum_topic_id": "3130542300089044311",
-        "rtime32_last_modified": 1628687307,
+        "rtime32_last_modified": 1790262093,
         "news_post_gid": "0",
         "rtime_mod_reviewed": 1620091006,
         "featured_app_tagid": 0,
         "referenced_appids": [],
         "build_id": 0,
         "build_branch": "",
-        "votes_up": 1251,
-        "votes_down": 124,
+        "unlisted": 0,
+        "rtime_created": 0,
+        "votes_up": 1410,
+        "votes_down": 135,
         "comment_type": "ForumTopic",
         "gidfeature": "1636418037459147048",
         "gidfeature2": "3130542300089044311",

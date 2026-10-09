@@ -16,7 +16,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `country` | string | No | Country code |
+> | `country` | string | No | The country code of the region (e.g. `US`) |
 > | `currency` | string | No | Currency (default: $) |
 > | `appid` | string | Yes | Steam App ID |
 > | `market_hash_name` | string | Yes | Item Name |
@@ -38,7 +38,7 @@ GET https://steamcommunity.com/market/priceoverview/?country=NL&currency=3&appid
 {
     "success": true,
     "lowest_price": "0,03€",
-    "volume": "435",
-    "median_price": "0,01€"
+    "volume": "8",
+    "median_price": "0,03€"
 }
 ```

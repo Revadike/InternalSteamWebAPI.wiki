@@ -20,16 +20,16 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `l` | string | `TODO` | Language |
+> | `l` | string | No | Language |
 > | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `appid` | number | `TODO` |
-> | `app_name` | string | `TODO` |
-> | `url` | string | `TODO` |
+> | `appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `app_name` | string | The app name |
+> | `url` | string | The URL |
 
 ## Example
 ```

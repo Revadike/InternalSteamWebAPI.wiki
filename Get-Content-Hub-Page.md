@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -15,221 +15,26 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `query` | string | `TODO` | `TODO` |
-> | `start` | string | `TODO` | `TODO` |
-> | `count` | string | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
-> | `v` | string | `TODO` | `TODO` |
-> | `tag` | string | `TODO` | `TODO` |
-> | `tagid` | string | `TODO` | `TODO` |
+> | `query` | string | Yes | The search query |
+> | `start` | string | No | The starting offset |
+> | `count` | string | Yes | The number of items |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
+> | `v` | string | No | Version, used for cache-control (any other key name would suffice too) |
+> | `tag` | string | No | `TODO` |
+> | `tagid` | string | No | The tag ID |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | boolean | `TODO` |
-> | `start` | number | `TODO` |
-> | `pagesize` | number | `TODO` |
-> | `total_count` | number | `TODO` |
-> | `rgSolrFacetCounts` | object | `TODO` |
-> | `rgSolrFacetCounts.9` | string | `TODO` |
-> | `rgSolrFacetCounts.19` | string | `TODO` |
-> | `rgSolrFacetCounts.21` | string | `TODO` |
-> | `rgSolrFacetCounts.113` | string | `TODO` |
-> | `rgSolrFacetCounts.122` | string | `TODO` |
-> | `rgSolrFacetCounts.128` | string | `TODO` |
-> | `rgSolrFacetCounts.492` | string | `TODO` |
-> | `rgSolrFacetCounts.493` | string | `TODO` |
-> | `rgSolrFacetCounts.597` | string | `TODO` |
-> | `rgSolrFacetCounts.599` | string | `TODO` |
-> | `rgSolrFacetCounts.1625` | string | `TODO` |
-> | `rgSolrFacetCounts.1643` | string | `TODO` |
-> | `rgSolrFacetCounts.1645` | string | `TODO` |
-> | `rgSolrFacetCounts.1646` | string | `TODO` |
-> | `rgSolrFacetCounts.1651` | string | `TODO` |
-> | `rgSolrFacetCounts.1654` | string | `TODO` |
-> | `rgSolrFacetCounts.1659` | string | `TODO` |
-> | `rgSolrFacetCounts.1663` | string | `TODO` |
-> | `rgSolrFacetCounts.1664` | string | `TODO` |
-> | `rgSolrFacetCounts.1666` | string | `TODO` |
-> | `rgSolrFacetCounts.1667` | string | `TODO` |
-> | `rgSolrFacetCounts.1669` | string | `TODO` |
-> | `rgSolrFacetCounts.1670` | string | `TODO` |
-> | `rgSolrFacetCounts.1676` | string | `TODO` |
-> | `rgSolrFacetCounts.1677` | string | `TODO` |
-> | `rgSolrFacetCounts.1680` | string | `TODO` |
-> | `rgSolrFacetCounts.1684` | string | `TODO` |
-> | `rgSolrFacetCounts.1685` | string | `TODO` |
-> | `rgSolrFacetCounts.1687` | string | `TODO` |
-> | `rgSolrFacetCounts.1693` | string | `TODO` |
-> | `rgSolrFacetCounts.1695` | string | `TODO` |
-> | `rgSolrFacetCounts.1697` | string | `TODO` |
-> | `rgSolrFacetCounts.1698` | string | `TODO` |
-> | `rgSolrFacetCounts.1702` | string | `TODO` |
-> | `rgSolrFacetCounts.1708` | string | `TODO` |
-> | `rgSolrFacetCounts.1710` | string | `TODO` |
-> | `rgSolrFacetCounts.1714` | string | `TODO` |
-> | `rgSolrFacetCounts.1716` | string | `TODO` |
-> | `rgSolrFacetCounts.1718` | string | `TODO` |
-> | `rgSolrFacetCounts.1719` | string | `TODO` |
-> | `rgSolrFacetCounts.1720` | string | `TODO` |
-> | `rgSolrFacetCounts.1721` | string | `TODO` |
-> | `rgSolrFacetCounts.1723` | string | `TODO` |
-> | `rgSolrFacetCounts.1734` | string | `TODO` |
-> | `rgSolrFacetCounts.1736` | string | `TODO` |
-> | `rgSolrFacetCounts.1741` | string | `TODO` |
-> | `rgSolrFacetCounts.1742` | string | `TODO` |
-> | `rgSolrFacetCounts.1743` | string | `TODO` |
-> | `rgSolrFacetCounts.1751` | string | `TODO` |
-> | `rgSolrFacetCounts.1756` | string | `TODO` |
-> | `rgSolrFacetCounts.1759` | string | `TODO` |
-> | `rgSolrFacetCounts.1770` | string | `TODO` |
-> | `rgSolrFacetCounts.1773` | string | `TODO` |
-> | `rgSolrFacetCounts.1774` | string | `TODO` |
-> | `rgSolrFacetCounts.1775` | string | `TODO` |
-> | `rgSolrFacetCounts.3798` | string | `TODO` |
-> | `rgSolrFacetCounts.3799` | string | `TODO` |
-> | `rgSolrFacetCounts.3810` | string | `TODO` |
-> | `rgSolrFacetCounts.3814` | string | `TODO` |
-> | `rgSolrFacetCounts.3834` | string | `TODO` |
-> | `rgSolrFacetCounts.3839` | string | `TODO` |
-> | `rgSolrFacetCounts.3841` | string | `TODO` |
-> | `rgSolrFacetCounts.3843` | string | `TODO` |
-> | `rgSolrFacetCounts.3854` | string | `TODO` |
-> | `rgSolrFacetCounts.3859` | string | `TODO` |
-> | `rgSolrFacetCounts.3871` | string | `TODO` |
-> | `rgSolrFacetCounts.3878` | string | `TODO` |
-> | `rgSolrFacetCounts.3916` | string | `TODO` |
-> | `rgSolrFacetCounts.3934` | string | `TODO` |
-> | `rgSolrFacetCounts.3942` | string | `TODO` |
-> | `rgSolrFacetCounts.3952` | string | `TODO` |
-> | `rgSolrFacetCounts.3959` | string | `TODO` |
-> | `rgSolrFacetCounts.3964` | string | `TODO` |
-> | `rgSolrFacetCounts.3968` | string | `TODO` |
-> | `rgSolrFacetCounts.3993` | string | `TODO` |
-> | `rgSolrFacetCounts.4004` | string | `TODO` |
-> | `rgSolrFacetCounts.4026` | string | `TODO` |
-> | `rgSolrFacetCounts.4046` | string | `TODO` |
-> | `rgSolrFacetCounts.4057` | string | `TODO` |
-> | `rgSolrFacetCounts.4085` | string | `TODO` |
-> | `rgSolrFacetCounts.4094` | string | `TODO` |
-> | `rgSolrFacetCounts.4106` | string | `TODO` |
-> | `rgSolrFacetCounts.4136` | string | `TODO` |
-> | `rgSolrFacetCounts.4155` | string | `TODO` |
-> | `rgSolrFacetCounts.4166` | string | `TODO` |
-> | `rgSolrFacetCounts.4172` | string | `TODO` |
-> | `rgSolrFacetCounts.4175` | string | `TODO` |
-> | `rgSolrFacetCounts.4182` | string | `TODO` |
-> | `rgSolrFacetCounts.4191` | string | `TODO` |
-> | `rgSolrFacetCounts.4195` | string | `TODO` |
-> | `rgSolrFacetCounts.4202` | string | `TODO` |
-> | `rgSolrFacetCounts.4231` | string | `TODO` |
-> | `rgSolrFacetCounts.4236` | string | `TODO` |
-> | `rgSolrFacetCounts.4252` | string | `TODO` |
-> | `rgSolrFacetCounts.4305` | string | `TODO` |
-> | `rgSolrFacetCounts.4325` | string | `TODO` |
-> | `rgSolrFacetCounts.4342` | string | `TODO` |
-> | `rgSolrFacetCounts.4345` | string | `TODO` |
-> | `rgSolrFacetCounts.4376` | string | `TODO` |
-> | `rgSolrFacetCounts.4434` | string | `TODO` |
-> | `rgSolrFacetCounts.4474` | string | `TODO` |
-> | `rgSolrFacetCounts.4486` | string | `TODO` |
-> | `rgSolrFacetCounts.4562` | string | `TODO` |
-> | `rgSolrFacetCounts.4604` | string | `TODO` |
-> | `rgSolrFacetCounts.4608` | string | `TODO` |
-> | `rgSolrFacetCounts.4667` | string | `TODO` |
-> | `rgSolrFacetCounts.4695` | string | `TODO` |
-> | `rgSolrFacetCounts.4711` | string | `TODO` |
-> | `rgSolrFacetCounts.4726` | string | `TODO` |
-> | `rgSolrFacetCounts.4747` | string | `TODO` |
-> | `rgSolrFacetCounts.4777` | string | `TODO` |
-> | `rgSolrFacetCounts.4791` | string | `TODO` |
-> | `rgSolrFacetCounts.4840` | string | `TODO` |
-> | `rgSolrFacetCounts.4878` | string | `TODO` |
-> | `rgSolrFacetCounts.4885` | string | `TODO` |
-> | `rgSolrFacetCounts.4947` | string | `TODO` |
-> | `rgSolrFacetCounts.4975` | string | `TODO` |
-> | `rgSolrFacetCounts.5055` | string | `TODO` |
-> | `rgSolrFacetCounts.5094` | string | `TODO` |
-> | `rgSolrFacetCounts.5125` | string | `TODO` |
-> | `rgSolrFacetCounts.5153` | string | `TODO` |
-> | `rgSolrFacetCounts.5228` | string | `TODO` |
-> | `rgSolrFacetCounts.5230` | string | `TODO` |
-> | `rgSolrFacetCounts.5350` | string | `TODO` |
-> | `rgSolrFacetCounts.5379` | string | `TODO` |
-> | `rgSolrFacetCounts.5395` | string | `TODO` |
-> | `rgSolrFacetCounts.5411` | string | `TODO` |
-> | `rgSolrFacetCounts.5537` | string | `TODO` |
-> | `rgSolrFacetCounts.5547` | string | `TODO` |
-> | `rgSolrFacetCounts.5608` | string | `TODO` |
-> | `rgSolrFacetCounts.5611` | string | `TODO` |
-> | `rgSolrFacetCounts.5708` | string | `TODO` |
-> | `rgSolrFacetCounts.5711` | string | `TODO` |
-> | `rgSolrFacetCounts.5716` | string | `TODO` |
-> | `rgSolrFacetCounts.5796` | string | `TODO` |
-> | `rgSolrFacetCounts.5851` | string | `TODO` |
-> | `rgSolrFacetCounts.5900` | string | `TODO` |
-> | `rgSolrFacetCounts.5923` | string | `TODO` |
-> | `rgSolrFacetCounts.5984` | string | `TODO` |
-> | `rgSolrFacetCounts.6426` | string | `TODO` |
-> | `rgSolrFacetCounts.6506` | string | `TODO` |
-> | `rgSolrFacetCounts.6650` | string | `TODO` |
-> | `rgSolrFacetCounts.6691` | string | `TODO` |
-> | `rgSolrFacetCounts.6815` | string | `TODO` |
-> | `rgSolrFacetCounts.6869` | string | `TODO` |
-> | `rgSolrFacetCounts.6915` | string | `TODO` |
-> | `rgSolrFacetCounts.6971` | string | `TODO` |
-> | `rgSolrFacetCounts.7107` | string | `TODO` |
-> | `rgSolrFacetCounts.7108` | string | `TODO` |
-> | `rgSolrFacetCounts.7113` | string | `TODO` |
-> | `rgSolrFacetCounts.7208` | string | `TODO` |
-> | `rgSolrFacetCounts.7250` | string | `TODO` |
-> | `rgSolrFacetCounts.7368` | string | `TODO` |
-> | `rgSolrFacetCounts.7481` | string | `TODO` |
-> | `rgSolrFacetCounts.7948` | string | `TODO` |
-> | `rgSolrFacetCounts.9130` | string | `TODO` |
-> | `rgSolrFacetCounts.9204` | string | `TODO` |
-> | `rgSolrFacetCounts.9541` | string | `TODO` |
-> | `rgSolrFacetCounts.9551` | string | `TODO` |
-> | `rgSolrFacetCounts.10235` | string | `TODO` |
-> | `rgSolrFacetCounts.10397` | string | `TODO` |
-> | `rgSolrFacetCounts.10695` | string | `TODO` |
-> | `rgSolrFacetCounts.10808` | string | `TODO` |
-> | `rgSolrFacetCounts.10816` | string | `TODO` |
-> | `rgSolrFacetCounts.11014` | string | `TODO` |
-> | `rgSolrFacetCounts.11123` | string | `TODO` |
-> | `rgSolrFacetCounts.11333` | string | `TODO` |
-> | `rgSolrFacetCounts.12057` | string | `TODO` |
-> | `rgSolrFacetCounts.12095` | string | `TODO` |
-> | `rgSolrFacetCounts.12472` | string | `TODO` |
-> | `rgSolrFacetCounts.13782` | string | `TODO` |
-> | `rgSolrFacetCounts.14139` | string | `TODO` |
-> | `rgSolrFacetCounts.14720` | string | `TODO` |
-> | `rgSolrFacetCounts.15045` | string | `TODO` |
-> | `rgSolrFacetCounts.15172` | string | `TODO` |
-> | `rgSolrFacetCounts.16094` | string | `TODO` |
-> | `rgSolrFacetCounts.17305` | string | `TODO` |
-> | `rgSolrFacetCounts.17389` | string | `TODO` |
-> | `rgSolrFacetCounts.17770` | string | `TODO` |
-> | `rgSolrFacetCounts.19995` | string | `TODO` |
-> | `rgSolrFacetCounts.21725` | string | `TODO` |
-> | `rgSolrFacetCounts.21978` | string | `TODO` |
-> | `rgSolrFacetCounts.24904` | string | `TODO` |
-> | `rgSolrFacetCounts.25085` | string | `TODO` |
-> | `rgSolrFacetCounts.31275` | string | `TODO` |
-> | `rgSolrFacetCounts.31579` | string | `TODO` |
-> | `rgSolrFacetCounts.32322` | string | `TODO` |
-> | `rgSolrFacetCounts.42804` | string | `TODO` |
-> | `rgSolrFacetCounts.44868` | string | `TODO` |
-> | `rgSolrFacetCounts.87918` | string | `TODO` |
-> | `rgSolrFacetCounts.176981` | string | `TODO` |
-> | `rgSolrFacetCounts.454187` | string | `TODO` |
-> | `rgSolrFacetCounts.791774` | string | `TODO` |
-> | `rgSolrFacetCounts.916648` | string | `TODO` |
-> | `rgSolrFacetCounts.1084988` | string | `TODO` |
-> | `rgSolrFacetCounts.1091588` | string | `TODO` |
-> | `results_html` | string | `TODO` |
+> | `success` | boolean | Whether the request was successful |
+> | `start` | number | The starting offset |
+> | `pagesize` | number | The page size |
+> | `total_count` | number | The total number of items |
+> | `rgSolrFacetCounts` | object | Facet counts, keyed by tag ID |
+> | `rgSolrFacetCounts.:tagid` | string | The number of items with this tag |
+> | `results_html` | string | HTML of the results |
 
 ## Example
 ```

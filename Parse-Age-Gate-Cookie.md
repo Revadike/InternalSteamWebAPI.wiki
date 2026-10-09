@@ -15,13 +15,13 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cookie` | string | `TODO` | `TODO` |
+> | `cookie` | string | No | The cookie |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | boolean | `TODO` |
+> | `success` | boolean | Whether the request was successful |
 > | `month` | number | `TODO` |
 > | `day` | string | `TODO` |
 > | `year` | string | `TODO` |

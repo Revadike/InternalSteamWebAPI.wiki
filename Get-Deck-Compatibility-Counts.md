@@ -16,7 +16,7 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
 > | `counts` | object | `TODO` |
 > | `counts.verified` | number | `TODO` |
 > | `counts.playable` | number | `TODO` |
@@ -30,9 +30,9 @@ GET https://store.steampowered.com/saleaction/ajaxgetuserdeckcompatcounts
 {
     "success": 1,
     "counts": {
-        "verified": 438,
-        "playable": 397,
-        "unsupported": 396
+        "verified": 9295,
+        "playable": 21905,
+        "unsupported": 7227
     }
 }
 ```

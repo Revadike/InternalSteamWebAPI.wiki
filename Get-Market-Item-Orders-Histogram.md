@@ -4,7 +4,7 @@
 > 10 unique items query per hour (can query the same 10 items more that)
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -15,38 +15,35 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `norender` | string | false | the request returns JSON only if set to 1 |
-> | `country` | string | `TODO` | `TODO` |
-> | `language` | string | `TODO` | `TODO` |
-> | `currency` | string | `TODO` | `TODO` |
-> | `item_nameid` | string | true | numeric ID of the item queried |
-> | `two_factor` | string | `TODO` | `TODO` |
+> | `norender` | string | No | The request returns JSON only if set to 1 |
+> | `country` | string | No | The country code of the region (e.g. `US`) |
+> | `language` | string | No | The language in which the response will be displayed |
+> | `currency` | string | No | The currency in which the response will be displayed |
+> | `item_nameid` | string | Yes | The numeric ID of the item queried |
+> | `two_factor` | string | No | `TODO` |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `sell_order_count` | number | `TODO` |
-> | `sell_order_price` | object | `TODO` |
-> | `sell_order_table` | object | `TODO` |
-> | `buy_order_count` | string | `TODO` |
-> | `buy_order_price` | string | `TODO` |
-> | `buy_order_table[]` | array | `TODO` |
-> | `buy_order_table[].price` | string | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `sell_order_count` | number | The number of sell orders |
+> | `sell_order_price` | object | The sell order prices |
+> | `sell_order_table` | object | The sell order table (HTML) |
+> | `buy_order_count` | string | The number of buy orders |
+> | `buy_order_price` | string | The buy order prices |
+> | `buy_order_table[]` | array | The buy order table (HTML) |
+> | `buy_order_table[].price` | string | The price |
 > | `buy_order_table[].quantity` | string | `TODO` |
 > | `highest_buy_order` | string | `TODO` |
 > | `lowest_sell_order` | object | `TODO` |
 > | `buy_order_graph[]` | array | `TODO` |
-> | `buy_order_graph[].0` | number | `TODO` |
-> | `buy_order_graph[].1` | number | `TODO` |
-> | `buy_order_graph[].2` | string | `TODO` |
 > | `sell_order_graph[]` | array | `TODO` |
 > | `graph_max_y` | number | `TODO` |
 > | `graph_min_x` | number | `TODO` |
 > | `graph_max_x` | number | `TODO` |
-> | `price_prefix` | string | `TODO` |
-> | `price_suffix` | string | `TODO` |
+> | `price_prefix` | string | The price prefix |
+> | `price_suffix` | string | The price suffix |
 
 ## Example
 ```

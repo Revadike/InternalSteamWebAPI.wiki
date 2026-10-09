@@ -15,21 +15,27 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
-> | `transid` | string | `TODO` | `TODO` |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
+> | `transid` | string | Yes | The transaction ID |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `purchaseresultdetail` | number | `TODO` |
-> | `total` | object | `TODO` |
-> | `total.currency` | string | `TODO` |
-> | `total.final` | number | `TODO` |
-> | `total.initial` | number | `TODO` |
-> | `payment_method` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `purchaseresultdetail` | number | The purchase result detail code |
+> | `total` | object | The total |
+> | `total.currency` | string | The currency code |
+> | `total.final` | number | The post-discount price |
+> | `total.initial` | number | The pre-discount price |
+> | `payment_method` | number | The payment method |
+
+> ### 403 Forbidden
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `success` | boolean | Whether the request was successful |
+> | `error` | string | The error message |
 
 ## Example
 ```

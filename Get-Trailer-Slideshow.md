@@ -15,36 +15,36 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `status` | number | `TODO` |
-> | `movies[]` | array | `TODO` |
-> | `movies[].name` | string | `TODO` |
-> | `movies[].thumbnail` | string | `TODO` |
-> | `movies[].webm` | object | `TODO` |
-> | `movies[].webm.480` | string | `TODO` |
+> | `status` | number | The status code |
+> | `movies[]` | array | The videos |
+> | `movies[].name` | string | The name |
+> | `movies[].thumbnail` | string | URL of the thumbnail |
+> | `movies[].webm` | object | The webm video URLs |
+> | `movies[].webm.480` | string | The webm video URLs |
 > | `movies[].webm.max` | string | `TODO` |
 > | `movies[].target` | object | `TODO` |
-> | `movies[].target.id` | number | `TODO` |
-> | `movies[].target.type` | number | `TODO` |
-> | `movies[].target.name` | string | `TODO` |
-> | `movies[].target.discounted` | boolean | `TODO` |
-> | `movies[].target.discount_percent` | number | `TODO` |
-> | `movies[].target.original_price` | number | `TODO` |
-> | `movies[].target.final_price` | number | `TODO` |
-> | `movies[].target.currency` | string | `TODO` |
-> | `movies[].target.large_capsule_image` | string | `TODO` |
-> | `movies[].target.small_capsule_image` | string | `TODO` |
-> | `movies[].target.windows_available` | boolean | `TODO` |
-> | `movies[].target.mac_available` | boolean | `TODO` |
-> | `movies[].target.linux_available` | boolean | `TODO` |
-> | `movies[].target.streamingvideo_available` | boolean | `TODO` |
-> | `movies[].target.header_image` | string | `TODO` |
+> | `movies[].target.id` | number | The unique identifier |
+> | `movies[].target.type` | number | The type |
+> | `movies[].target.name` | string | The name |
+> | `movies[].target.discounted` | boolean | Whether the item is discounted |
+> | `movies[].target.discount_percent` | number | The discount percentage |
+> | `movies[].target.original_price` | number | The original price |
+> | `movies[].target.final_price` | number | The final price |
+> | `movies[].target.currency` | string | The currency code |
+> | `movies[].target.large_capsule_image` | string | URL of the large capsule image |
+> | `movies[].target.small_capsule_image` | string | URL of the small capsule image |
+> | `movies[].target.windows_available` | boolean | Whether it is available on Windows |
+> | `movies[].target.mac_available` | boolean | Whether it is available on macOS |
+> | `movies[].target.linux_available` | boolean | Whether it is available on Linux |
+> | `movies[].target.streamingvideo_available` | boolean | Whether streaming video is available |
+> | `movies[].target.header_image` | string | URL of the header image |
 
 ## Example
 ```

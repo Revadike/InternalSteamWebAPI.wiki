@@ -52,9 +52,9 @@
 > | `listinginfo.:listingid.converted_steam_fee_per_unit`     | number   | Converted Steam fee per unit.                        |
 > | `listinginfo.:listingid.converted_publisher_fee_per_unit` | number   | Converted publisher fee per unit.                    |
 > | `listinginfo.:listingid.asset`                            | object   | Asset information for the listing.                   |
-> | `listinginfo.:listingid.asset.currency`                   | number   | TODO                                                 |
+> | `listinginfo.:listingid.asset.currency`                   | number   | The currency code                                    |
 > | `listinginfo.:listingid.asset.appid`                      | number   | App ID of the asset.                                 |
-> | `listinginfo.:listingid.asset.contextid`                  | string   | TODO                                                 |
+> | `listinginfo.:listingid.asset.contextid`                  | string   | The context ID of the inventory                      |
 > | `listinginfo.:listingid.asset.id`                         | string   | Asset ID of the item being sold.                     |
 > | `listinginfo.:listingid.asset.amount`                     | string   | Quantity of the asset in the listing.                |
 > | `listinginfo.:listingid.asset.market_actions`             | array    | Available market actions for the item.               |

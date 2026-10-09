@@ -15,48 +15,48 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `category` | string | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
+> | `category` | string | No | `TODO` |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `id` | string | `TODO` |
-> | `name` | string | `TODO` |
-> | `tabs` | object | `TODO` |
-> | `tabs.viewall` | object | `TODO` |
-> | `tabs.viewall.name` | string | `TODO` |
-> | `tabs.viewall.total_item_count` | number | `TODO` |
-> | `tabs.viewall.items[]` | array | `TODO` |
-> | `tabs.viewall.items[].type` | number | `TODO` |
-> | `tabs.viewall.items[].id` | number | `TODO` |
-> | `tabs.topsellers` | object | `TODO` |
-> | `tabs.topsellers.name` | string | `TODO` |
-> | `tabs.topsellers.total_item_count` | number | `TODO` |
-> | `tabs.topsellers.items[]` | array | `TODO` |
-> | `tabs.topsellers.items[].type` | number | `TODO` |
-> | `tabs.topsellers.items[].id` | number | `TODO` |
-> | `tabs.specials` | object | `TODO` |
-> | `tabs.specials.name` | string | `TODO` |
-> | `tabs.specials.total_item_count` | number | `TODO` |
-> | `tabs.specials.items[]` | array | `TODO` |
-> | `tabs.specials.items[].type` | number | `TODO` |
-> | `tabs.specials.items[].id` | number | `TODO` |
-> | `tabs.under_ten` | object | `TODO` |
-> | `tabs.under_ten.name` | string | `TODO` |
-> | `tabs.under_ten.total_item_count` | number | `TODO` |
-> | `tabs.under_ten.items[]` | array | `TODO` |
-> | `tabs.under_ten.items[].type` | number | `TODO` |
-> | `tabs.under_ten.items[].id` | number | `TODO` |
-> | `tabs.dlc` | object | `TODO` |
-> | `tabs.dlc.name` | string | `TODO` |
-> | `tabs.dlc.total_item_count` | number | `TODO` |
-> | `tabs.dlc.items[]` | array | `TODO` |
-> | `tabs.dlc.items[].type` | number | `TODO` |
-> | `tabs.dlc.items[].id` | number | `TODO` |
-> | `status` | number | `TODO` |
+> | `id` | string | The unique identifier |
+> | `name` | string | The name |
+> | `tabs` | object | The tabs |
+> | `tabs.viewall` | object | The view all tab |
+> | `tabs.viewall.name` | string | The name |
+> | `tabs.viewall.total_item_count` | number | The total number of items |
+> | `tabs.viewall.items[]` | array | The items |
+> | `tabs.viewall.items[].type` | number | The type |
+> | `tabs.viewall.items[].id` | number | The unique identifier |
+> | `tabs.topsellers` | object | The top sellers tab |
+> | `tabs.topsellers.name` | string | The name |
+> | `tabs.topsellers.total_item_count` | number | The total number of items |
+> | `tabs.topsellers.items[]` | array | The items |
+> | `tabs.topsellers.items[].type` | number | The type |
+> | `tabs.topsellers.items[].id` | number | The unique identifier |
+> | `tabs.specials` | object | The specials |
+> | `tabs.specials.name` | string | The name |
+> | `tabs.specials.total_item_count` | number | The total number of items |
+> | `tabs.specials.items[]` | array | The items |
+> | `tabs.specials.items[].type` | number | The type |
+> | `tabs.specials.items[].id` | number | The unique identifier |
+> | `tabs.under_ten` | object | The under $10 tab |
+> | `tabs.under_ten.name` | string | The name |
+> | `tabs.under_ten.total_item_count` | number | The total number of items |
+> | `tabs.under_ten.items[]` | array | The items |
+> | `tabs.under_ten.items[].type` | number | The type |
+> | `tabs.under_ten.items[].id` | number | The unique identifier |
+> | `tabs.dlc` | object | Array of DLC Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `tabs.dlc.name` | string | The name |
+> | `tabs.dlc.total_item_count` | number | The total number of items |
+> | `tabs.dlc.items[]` | array | The items |
+> | `tabs.dlc.items[].type` | number | The type |
+> | `tabs.dlc.items[].id` | number | The unique identifier |
+> | `status` | number | The status code |
 
 ## Example
 ```
@@ -69,631 +69,551 @@ GET https://store.steampowered.com/api/getappsincategory/?category=cat_newreleas
     "tabs": {
         "viewall": {
             "name": "View All",
-            "total_item_count": 35403,
+            "total_item_count": 96036,
             "items": [
                 {
                     "type": 0,
-                    "id": 1727040
+                    "id": 4235370
                 },
                 {
                     "type": 0,
-                    "id": 1394540
+                    "id": 2680280
                 },
                 {
                     "type": 0,
-                    "id": 1747080
+                    "id": 5249390
                 },
                 {
                     "type": 0,
-                    "id": 1686500
+                    "id": 4761360
                 },
                 {
                     "type": 0,
-                    "id": 1759530
+                    "id": 3358360
                 },
                 {
                     "type": 0,
-                    "id": 1693050
+                    "id": 4975240
                 },
                 {
                     "type": 0,
-                    "id": 1743260
+                    "id": 5083730
                 },
                 {
                     "type": 0,
-                    "id": 1520610
+                    "id": 3151660
                 },
                 {
                     "type": 0,
-                    "id": 1700240
+                    "id": 2010030
                 },
                 {
                     "type": 0,
-                    "id": 1625110
+                    "id": 4347270
                 },
                 {
                     "type": 0,
-                    "id": 1672970
+                    "id": 4190960
                 },
                 {
                     "type": 0,
-                    "id": 1687070
+                    "id": 5202720
                 },
                 {
                     "type": 0,
-                    "id": 1152120
+                    "id": 5259810
                 },
                 {
                     "type": 0,
-                    "id": 1741730
+                    "id": 5102980
                 },
                 {
                     "type": 0,
-                    "id": 1719830
+                    "id": 5234450
                 },
                 {
                     "type": 0,
-                    "id": 1597480
+                    "id": 5234850
                 },
                 {
                     "type": 0,
-                    "id": 1751220
+                    "id": 2287050
                 },
                 {
                     "type": 0,
-                    "id": 1714680
+                    "id": 2830780
                 },
                 {
                     "type": 0,
-                    "id": 1713710
+                    "id": 3775510
                 },
                 {
                     "type": 0,
-                    "id": 1737240
+                    "id": 4642120
                 },
                 {
                     "type": 0,
-                    "id": 1746130
+                    "id": 5252510
                 },
                 {
                     "type": 0,
-                    "id": 1755420
+                    "id": 4764780
                 },
                 {
                     "type": 0,
-                    "id": 938860
+                    "id": 3948100
                 },
                 {
                     "type": 0,
-                    "id": 1251090
+                    "id": 3090810
                 },
                 {
                     "type": 0,
-                    "id": 1642600
+                    "id": 5091950
                 },
                 {
                     "type": 0,
-                    "id": 1647940
+                    "id": 4682330
                 },
                 {
                     "type": 0,
-                    "id": 1289380
+                    "id": 4529700
                 },
                 {
                     "type": 0,
-                    "id": 1581010
+                    "id": 5166730
                 },
                 {
                     "type": 0,
-                    "id": 1641880
+                    "id": 5314960
                 },
                 {
                     "type": 0,
-                    "id": 1571220
+                    "id": 4884070
                 }
             ]
         },
         "topsellers": {
             "name": "Top Sellers",
-            "total_item_count": 14725,
+            "total_item_count": 27612,
             "items": [
                 {
                     "type": 0,
-                    "id": 1210320
+                    "id": 3055670
                 },
                 {
                     "type": 0,
-                    "id": 1705820
+                    "id": 4078430
                 },
                 {
                     "type": 0,
-                    "id": 1252330
+                    "id": 3010850
+                },
+                {
+                    "type": 0,
+                    "id": 2593290
+                },
+                {
+                    "type": 0,
+                    "id": 1551980
+                },
+                {
+                    "type": 0,
+                    "id": 5201760
+                },
+                {
+                    "type": 0,
+                    "id": 1867240
+                },
+                {
+                    "type": 0,
+                    "id": 4019220
+                },
+                {
+                    "type": 0,
+                    "id": 499170
+                },
+                {
+                    "type": 0,
+                    "id": 3031880
+                },
+                {
+                    "type": 0,
+                    "id": 2254990
+                },
+                {
+                    "type": 0,
+                    "id": 2288340
+                },
+                {
+                    "type": 0,
+                    "id": 2333000
                 },
                 {
                     "type": 1,
-                    "id": 354231
+                    "id": 1686532
                 },
                 {
                     "type": 0,
-                    "id": 1149620
+                    "id": 1374490
                 },
                 {
                     "type": 0,
-                    "id": 699130
+                    "id": 3669870
                 },
                 {
                     "type": 0,
-                    "id": 311210
+                    "id": 3883570
                 },
                 {
                     "type": 0,
-                    "id": 1062090
+                    "id": 4032350
                 },
                 {
                     "type": 0,
-                    "id": 1174180
+                    "id": 1808500
                 },
                 {
                     "type": 0,
-                    "id": 892970
+                    "id": 3940610
                 },
                 {
                     "type": 0,
-                    "id": 739630
+                    "id": 2781620
                 },
                 {
                     "type": 0,
-                    "id": 739630
+                    "id": 5026420
                 },
                 {
                     "type": 0,
-                    "id": 311210
+                    "id": 4968640
                 },
                 {
                     "type": 0,
-                    "id": 1644960
+                    "id": 3090810
                 },
                 {
                     "type": 0,
-                    "id": 1672970
+                    "id": 2406770
                 },
                 {
                     "type": 0,
-                    "id": 505460
+                    "id": 4080220
                 },
                 {
                     "type": 0,
-                    "id": 252490
+                    "id": 1912410
                 },
                 {
                     "type": 0,
-                    "id": 1222140
-                },
-                {
-                    "type": 0,
-                    "id": 1184370
+                    "id": 1623730
                 },
                 {
                     "type": 1,
-                    "id": 514915
+                    "id": 1746527
                 },
                 {
                     "type": 0,
-                    "id": 740130
-                },
-                {
-                    "type": 0,
-                    "id": 1222680
-                },
-                {
-                    "type": 0,
-                    "id": 427520
-                },
-                {
-                    "type": 0,
-                    "id": 997070
-                },
-                {
-                    "type": 0,
-                    "id": 1325200
-                },
-                {
-                    "type": 0,
-                    "id": 526870
-                },
-                {
-                    "type": 0,
-                    "id": 1172620
-                },
-                {
-                    "type": 0,
-                    "id": 1438630
-                },
-                {
-                    "type": 0,
-                    "id": 1303605
-                },
-                {
-                    "type": 0,
-                    "id": 1303605
+                    "id": 1478500
                 }
             ]
         },
         "specials": {
             "name": "Specials",
-            "total_item_count": 1582,
+            "total_item_count": 3498,
             "items": [
                 {
                     "type": 0,
-                    "id": 1210320
+                    "id": 3358360
                 },
                 {
                     "type": 0,
-                    "id": 1647940
+                    "id": 2010030
                 },
                 {
                     "type": 0,
-                    "id": 852220
+                    "id": 3948100
                 },
                 {
                     "type": 0,
-                    "id": 1169520
+                    "id": 4316340
                 },
                 {
                     "type": 0,
-                    "id": 1534260
+                    "id": 3441000
                 },
                 {
                     "type": 0,
-                    "id": 1285040
+                    "id": 2637940
                 },
                 {
                     "type": 0,
-                    "id": 1677180
+                    "id": 3031880
                 },
                 {
                     "type": 0,
-                    "id": 1563700
+                    "id": 4718490
                 },
                 {
                     "type": 0,
-                    "id": 856110
+                    "id": 4968640
                 },
                 {
                     "type": 0,
-                    "id": 1733960
+                    "id": 4233960
                 },
                 {
                     "type": 0,
-                    "id": 1131530
+                    "id": 4183770
                 },
                 {
                     "type": 0,
-                    "id": 1746630
+                    "id": 4321030
                 },
                 {
                     "type": 0,
-                    "id": 1585700
+                    "id": 3771660
                 },
                 {
                     "type": 0,
-                    "id": 1667240
+                    "id": 3744190
                 },
                 {
                     "type": 0,
-                    "id": 1227690
+                    "id": 5155360
                 },
                 {
                     "type": 0,
-                    "id": 1713190
+                    "id": 5271830
                 },
                 {
                     "type": 0,
-                    "id": 1307580
+                    "id": 4964960
                 },
                 {
                     "type": 0,
-                    "id": 1283410
+                    "id": 4282780
                 },
                 {
                     "type": 0,
-                    "id": 1664910
+                    "id": 3749130
                 },
                 {
                     "type": 0,
-                    "id": 1710290
+                    "id": 2333000
                 },
                 {
                     "type": 0,
-                    "id": 1158370
+                    "id": 4149040
                 },
                 {
                     "type": 0,
-                    "id": 1558510
+                    "id": 1965550
                 },
                 {
                     "type": 0,
-                    "id": 1738610
+                    "id": 2184080
                 },
                 {
                     "type": 0,
-                    "id": 1627630
+                    "id": 440310
                 },
                 {
                     "type": 0,
-                    "id": 1281400
+                    "id": 4511680
                 },
                 {
                     "type": 0,
-                    "id": 1676710
+                    "id": 4713280
                 },
                 {
                     "type": 0,
-                    "id": 1580800
+                    "id": 3155980
                 },
                 {
                     "type": 0,
-                    "id": 1735420
+                    "id": 1215940
                 },
                 {
                     "type": 0,
-                    "id": 1528550
+                    "id": 5130480
                 },
                 {
                     "type": 0,
-                    "id": 1415320
+                    "id": 4112840
                 }
             ]
         },
         "under_ten": {
             "name": "Under $10",
-            "total_item_count": 25642,
+            "total_item_count": 73843,
             "items": [
                 {
                     "type": 0,
-                    "id": 1727040
+                    "id": 4235370
                 },
                 {
                     "type": 0,
-                    "id": 1394540
+                    "id": 5249390
                 },
                 {
                     "type": 0,
-                    "id": 1747080
+                    "id": 4761360
                 },
                 {
                     "type": 0,
-                    "id": 1686500
+                    "id": 3358360
                 },
                 {
                     "type": 0,
-                    "id": 1759530
+                    "id": 4975240
                 },
                 {
                     "type": 0,
-                    "id": 1693050
+                    "id": 5083730
                 },
                 {
                     "type": 0,
-                    "id": 1743260
+                    "id": 3151660
                 },
                 {
                     "type": 0,
-                    "id": 1520610
+                    "id": 4347270
                 },
                 {
                     "type": 0,
-                    "id": 1625110
+                    "id": 4190960
                 },
                 {
                     "type": 0,
-                    "id": 1152120
+                    "id": 5202720
                 },
                 {
                     "type": 0,
-                    "id": 1741730
+                    "id": 5259810
                 },
                 {
                     "type": 0,
-                    "id": 1719830
+                    "id": 5102980
                 },
                 {
                     "type": 0,
-                    "id": 1597480
+                    "id": 5234450
                 },
                 {
                     "type": 0,
-                    "id": 1751220
+                    "id": 5234850
                 },
                 {
                     "type": 0,
-                    "id": 1714680
+                    "id": 2830780
                 },
                 {
                     "type": 0,
-                    "id": 1713710
+                    "id": 3775510
                 },
                 {
                     "type": 0,
-                    "id": 1737240
+                    "id": 4642120
                 },
                 {
                     "type": 0,
-                    "id": 1755420
+                    "id": 5252510
                 },
                 {
                     "type": 0,
-                    "id": 938860
+                    "id": 4764780
                 },
                 {
                     "type": 0,
-                    "id": 1251090
+                    "id": 3948100
                 },
                 {
                     "type": 0,
-                    "id": 1642600
+                    "id": 5091950
                 },
                 {
                     "type": 0,
-                    "id": 1647940
+                    "id": 4682330
                 },
                 {
                     "type": 0,
-                    "id": 1581010
+                    "id": 4529700
                 },
                 {
                     "type": 0,
-                    "id": 1641880
+                    "id": 5166730
                 },
                 {
                     "type": 0,
-                    "id": 1603980
+                    "id": 5314960
                 },
                 {
                     "type": 0,
-                    "id": 1706710
+                    "id": 4884070
                 },
                 {
                     "type": 0,
-                    "id": 1718650
+                    "id": 4316340
                 },
                 {
                     "type": 0,
-                    "id": 1577670
+                    "id": 4746560
                 },
                 {
                     "type": 0,
-                    "id": 1734560
+                    "id": 3446730
                 },
                 {
                     "type": 0,
-                    "id": 1720600
+                    "id": 3441000
                 }
             ]
         },
         "dlc": {
             "name": "DLC",
-            "total_item_count": 6706,
+            "total_item_count": 10,
             "items": [
                 {
                     "type": 0,
-                    "id": 1705820
+                    "id": 24021
                 },
                 {
                     "type": 0,
-                    "id": 1730712
+                    "id": 10195
                 },
                 {
                     "type": 0,
-                    "id": 1730715
+                    "id": 24055
                 },
                 {
                     "type": 0,
-                    "id": 1730713
+                    "id": 10608
                 },
                 {
                     "type": 0,
-                    "id": 1730714
+                    "id": 10607
                 },
                 {
                     "type": 0,
-                    "id": 1730711
+                    "id": 10606
                 },
                 {
                     "type": 0,
-                    "id": 1746580
+                    "id": 25892
                 },
                 {
                     "type": 0,
-                    "id": 1733360
+                    "id": 20902
                 },
                 {
                     "type": 0,
-                    "id": 1711030
+                    "id": 10604
                 },
                 {
                     "type": 0,
-                    "id": 1753522
-                },
-                {
-                    "type": 0,
-                    "id": 1753528
-                },
-                {
-                    "type": 0,
-                    "id": 1753529
-                },
-                {
-                    "type": 0,
-                    "id": 1753520
-                },
-                {
-                    "type": 0,
-                    "id": 1753524
-                },
-                {
-                    "type": 0,
-                    "id": 1753526
-                },
-                {
-                    "type": 0,
-                    "id": 1753527
-                },
-                {
-                    "type": 0,
-                    "id": 1753521
-                },
-                {
-                    "type": 0,
-                    "id": 1753525
-                },
-                {
-                    "type": 0,
-                    "id": 1753523
-                },
-                {
-                    "type": 0,
-                    "id": 1708020
-                },
-                {
-                    "type": 0,
-                    "id": 1640650
-                },
-                {
-                    "type": 0,
-                    "id": 1656540
-                },
-                {
-                    "type": 0,
-                    "id": 1660900
-                },
-                {
-                    "type": 0,
-                    "id": 1741180
-                },
-                {
-                    "type": 0,
-                    "id": 1724230
-                },
-                {
-                    "type": 0,
-                    "id": 1714330
-                },
-                {
-                    "type": 0,
-                    "id": 1751050
-                },
-                {
-                    "type": 0,
-                    "id": 1751040
-                },
-                {
-                    "type": 0,
-                    "id": 1715910
-                },
-                {
-                    "type": 0,
-                    "id": 1567290
+                    "id": 10600
                 }
             ]
         }

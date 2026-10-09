@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -15,7 +15,7 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `country` | string | No | Country code |
+> | `country` | string | No | The country code of the region (e.g. `US`) |
 > | `language` | string | Yes | The language in which the response will be displayed |
 > | `currency` | string | Yes | The currency in which the response will be displayed |
 > | `item_nameid` | string | Yes | The NameId of the item |
@@ -26,7 +26,7 @@
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `success` | number | Whether or not the request was successful |
-> | `activity[]` | array | `TODO` |
+> | `activity[]` | array | The activity |
 > | `timestamp` | number | Epoch timestamp |
 
 ## Example

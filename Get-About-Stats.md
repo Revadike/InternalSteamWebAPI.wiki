@@ -25,7 +25,7 @@ GET https://www.valvesoftware.com/about/stats
 ```
 ```json
 {
-    "users_online": "22,543,713",
-    "users_ingame": "5,877,854"
+    "users_online": "34,480,891",
+    "users_ingame": "10,811,660"
 }
 ```

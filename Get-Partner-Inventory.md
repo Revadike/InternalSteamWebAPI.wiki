@@ -20,60 +20,60 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `sessionid` | string | Yes | `TODO` |
-> | `appid` | string | Yes | `TODO` |
+> | `sessionid` | string | Yes | The value of the `sessionid` cookie |
+> | `appid` | string | Yes | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 > | `partner` | string | Yes | `TODO` |
-> | `start` | string | Yes | `TODO` |
-> | `contextid` | string | Yes | `TODO` |
+> | `start` | string | Yes | The starting offset |
+> | `contextid` | string | Yes | The context ID of the inventory |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | boolean | `TODO` |
+> | `success` | boolean | Whether the request was successful |
 > | `rgInventory` | object | `TODO` |
-> | `rgInventory.:itemid` | object | `TODO` |
-> | `rgInventory.:itemid.id` | string | `TODO` |
-> | `rgInventory.:itemid.classid` | string | `TODO` |
-> | `rgInventory.:itemid.instanceid` | string | `TODO` |
-> | `rgInventory.:itemid.amount` | string | `TODO` |
+> | `rgInventory.:itemid` | object | The item, keyed by asset ID |
+> | `rgInventory.:itemid.id` | string | The unique identifier |
+> | `rgInventory.:itemid.classid` | string | The class ID of the item |
+> | `rgInventory.:itemid.instanceid` | string | The instance ID of the item |
+> | `rgInventory.:itemid.amount` | string | The amount |
 > | `rgInventory.:itemid.hide_in_china` | number | `TODO` |
 > | `rgInventory.:itemid.pos` | number | `TODO` |
 > | `rgCurrency[]` | array | `TODO` |
 > | `rgDescriptions` | object | `TODO` |
-> | `rgDescriptions.:classid_instanceid` | object | `TODO` |
-> | `rgDescriptions.:classid_instanceid.appid` | string | `TODO` |
-> | `rgDescriptions.:classid_instanceid.classid` | string | `TODO` |
-> | `rgDescriptions.:classid_instanceid.instanceid` | string | `TODO` |
-> | `rgDescriptions.:classid_instanceid.icon_url` | string | `TODO` |
-> | `rgDescriptions.:classid_instanceid.icon_url_large` | string | `TODO` |
+> | `rgDescriptions.:classid_instanceid` | object | The item description, keyed by `classid_instanceid` |
+> | `rgDescriptions.:classid_instanceid.appid` | string | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `rgDescriptions.:classid_instanceid.classid` | string | The class ID of the item |
+> | `rgDescriptions.:classid_instanceid.instanceid` | string | The instance ID of the item |
+> | `rgDescriptions.:classid_instanceid.icon_url` | string | URL of the icon |
+> | `rgDescriptions.:classid_instanceid.icon_url_large` | string | URL of the large icon |
 > | `rgDescriptions.:classid_instanceid.icon_drag_url` | string | `TODO` |
-> | `rgDescriptions.:classid_instanceid.name` | string | `TODO` |
-> | `rgDescriptions.:classid_instanceid.market_name` | string | `TODO` |
-> | `rgDescriptions.:classid_instanceid.name_color` | string | `TODO` |
-> | `rgDescriptions.:classid_instanceid.background_color` | string | `TODO` |
-> | `rgDescriptions.:classid_instanceid.type` | string | `TODO` |
-> | `rgDescriptions.:classid_instanceid.tradable` | number | `TODO` |
-> | `rgDescriptions.:classid_instanceid.marketable` | number | `TODO` |
-> | `rgDescriptions.:classid_instanceid.commodity` | number | `TODO` |
-> | `rgDescriptions.:classid_instanceid.descriptions[]` | array | `TODO` |
-> | `rgDescriptions.:classid_instanceid.descriptions[].value` | string | `TODO` |
-> | `rgDescriptions.:classid_instanceid.actions[]` | array | `TODO` |
-> | `rgDescriptions.:classid_instanceid.actions[].name` | string | `TODO` |
-> | `rgDescriptions.:classid_instanceid.actions[].link` | string | `TODO` |
+> | `rgDescriptions.:classid_instanceid.name` | string | The name |
+> | `rgDescriptions.:classid_instanceid.market_name` | string | The market name of the item |
+> | `rgDescriptions.:classid_instanceid.name_color` | string | The name color |
+> | `rgDescriptions.:classid_instanceid.background_color` | string | The background color (hex) |
+> | `rgDescriptions.:classid_instanceid.type` | string | The type |
+> | `rgDescriptions.:classid_instanceid.tradable` | number | Whether the item is tradable |
+> | `rgDescriptions.:classid_instanceid.marketable` | number | Whether the item is marketable |
+> | `rgDescriptions.:classid_instanceid.commodity` | number | Whether the item is a commodity |
+> | `rgDescriptions.:classid_instanceid.descriptions[]` | array | The item descriptions |
+> | `rgDescriptions.:classid_instanceid.descriptions[].value` | string | The value |
+> | `rgDescriptions.:classid_instanceid.actions[]` | array | The item actions |
+> | `rgDescriptions.:classid_instanceid.actions[].name` | string | The name |
+> | `rgDescriptions.:classid_instanceid.actions[].link` | string | The URL |
 > | `rgAppInfo` | object | `TODO` |
-> | `rgAppInfo.appid` | number | `TODO` |
-> | `rgAppInfo.name` | string | `TODO` |
-> | `rgAppInfo.icon` | string | `TODO` |
-> | `rgAppInfo.link` | string | `TODO` |
-> | `more` | boolean | `TODO` |
+> | `rgAppInfo.appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `rgAppInfo.name` | string | The name |
+> | `rgAppInfo.icon` | string | URL of the icon |
+> | `rgAppInfo.link` | string | The URL |
+> | `more` | boolean | Whether there are more results |
 > | `more_start` | boolean | `TODO` |
 
 > ### 401 Unauthorized
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | boolean | `TODO` |
-> | `error` | string | `TODO` |
+> | `success` | boolean | Whether the request was successful |
+> | `error` | string | The error message |
 
 ## Example
 ```

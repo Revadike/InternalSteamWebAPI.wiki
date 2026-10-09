@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -15,19 +15,24 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `chatid` | string | `TODO` | `TODO` |
-> | `sessionid` | string | `TODO` | `TODO` |
-> | `count` | string | `TODO` | `TODO` |
+> | `chatid` | string | No | The chat ID |
+> | `sessionid` | string | Yes | The value of the `sessionid` cookie |
+> | `count` | string | Yes | The number of items |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
+
+> ### 403 Forbidden
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `success` | number | Whether the request was successful |
 
 ## Example
 ```
-GET https://steamcommunity.com/broadcast/getbroadcastviewers/?chatid=8680475831958003249&sessionid=xxx&count=1000
+GET https://steamcommunity.com/broadcast/getbroadcastviewers/?chatid=8680475831958003249&sessionid=a0b1c2d3e4f5g6h7i8j9klmn&count=1000
 ```
 ```json
 {

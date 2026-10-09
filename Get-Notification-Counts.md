@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: Yes
 > 
 > **Method**: `GET`
 > 
@@ -16,9 +16,9 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `notifications` | object | `N/A` |
+> | `notifications` | object | The notification counts, keyed by notification type |
 > | `notifications.1` | number | Trade offers |
-> | `notifications.2` | number | Games notification (turns waiting) |
+> | `notifications.2` | number | Game notifications (turns waiting) |
 > | `notifications.3` | number | Community messages |
 > | `notifications.4` | number | New comments |
 > | `notifications.5` | number | Inventory |
@@ -27,6 +27,9 @@
 > | `notifications.9` | number | Chat messages |
 > | `notifications.10` | number | Replies from Steam Support |
 > | `notifications.11` | number | Account warning or alert |
+
+> ### 400 Bad Request
+> The response body is `null`.
 
 ## Example
 ```

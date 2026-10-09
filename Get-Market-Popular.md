@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -15,19 +15,19 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `country` | string | `TODO` | `TODO` |
-> | `language` | string | `TODO` | `TODO` |
-> | `currency` | string | `TODO` | `TODO` |
-> | `norender` | string | `TODO` | `TODO` |
-> | `start` | string | `TODO` | `TODO` |
-> | `count` | string | `TODO` | `TODO` |
+> | `country` | string | No | The country code of the region (e.g. `US`) |
+> | `language` | string | No | The language in which the response will be displayed |
+> | `currency` | string | No | The currency in which the response will be displayed |
+> | `norender` | string | No | `TODO` |
+> | `start` | string | No | The starting offset |
+> | `count` | string | Yes | The number of items |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `stop` | boolean | `TODO` |
-> | `success` | boolean | `TODO` |
+> | `stop` | boolean | Whether there are no more results |
+> | `success` | boolean | Whether the request was successful |
 
 ## Example
 ```

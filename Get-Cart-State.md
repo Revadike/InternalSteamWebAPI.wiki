@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: Yes
 > 
 > **Method**: `GET`
 > 
@@ -16,7 +16,7 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `itemcount` | number | `TODO` |
+> | `itemcount` | number | The number of items |
 
 ## Example
 ```

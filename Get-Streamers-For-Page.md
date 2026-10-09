@@ -15,45 +15,45 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `appid` | number | `TODO` | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
-> | `promotionName` | string | `TODO` | `TODO` |
-> | `clanid` | number | `TODO` | `TODO` |
-> | `eventid` | number | `TODO` | `TODO` |
-> | `test` | boolean | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
+> | `appid` | number | Yes | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `promotionName` | string | No | `TODO` |
+> | `clanid` | number | No | The 32-bit account ID of the group |
+> | `eventid` | number | No | `TODO` |
+> | `test` | boolean | No | `TODO` |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `filtered[]` | array | `TODO` |
-> | `filtered[].accountid` | number | `TODO` |
-> | `filtered[].appid` | number | `TODO` |
-> | `filtered[].title` | string | `TODO` |
-> | `filtered[].duration` | number | `TODO` |
-> | `filtered[].viewer_count` | number | `TODO` |
-> | `filtered[].has_adult_content` | number | `TODO` |
-> | `filtered[].relay_broadcast_id` | string | `TODO` |
-> | `filtered[].thumbnail_http_address` | string | `TODO` |
-> | `filtered[].whitelist_rank` | number | `TODO` |
-> | `filtered[].rowversion` | string | `TODO` |
-> | `filtered[].default_selection_priority` | number | `TODO` |
-> | `filtered[].snr` | string | `TODO` |
-> | `filtered[].app_name` | string | `TODO` |
-> | `filtered[].app_link` | string | `TODO` |
-> | `filtered[].app_capsule_image` | string | `TODO` |
-> | `filtered[].popular` | boolean | `TODO` |
-> | `filtered[].hub_popular` | boolean | `TODO` |
-> | `filtered[].broadcaststeamid` | string | `TODO` |
-> | `filtered[].store_title` | string | `TODO` |
-> | `filtered[].left_panel` | string | `TODO` |
-> | `filtered[].right_panel` | string | `TODO` |
-> | `filtered[].broadcast_chat_visibility` | string | `TODO` |
-> | `broadcast_chat_visibility` | string | `TODO` |
-> | `total_count` | number | `TODO` |
-> | `err_msg` | string | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `filtered[]` | array | The filtered broadcasts |
+> | `filtered[].accountid` | number | The account ID |
+> | `filtered[].appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `filtered[].title` | string | The title |
+> | `filtered[].duration` | number | The duration (in seconds) |
+> | `filtered[].viewer_count` | number | The number of viewers |
+> | `filtered[].has_adult_content` | number | Whether it has adult content |
+> | `filtered[].relay_broadcast_id` | string | The relay broadcast ID |
+> | `filtered[].thumbnail_http_address` | string | URL of the thumbnail |
+> | `filtered[].whitelist_rank` | number | The whitelist rank |
+> | `filtered[].rowversion` | string | The row version |
+> | `filtered[].default_selection_priority` | number | The default selection priority |
+> | `filtered[].snr` | string | The Steam network request ID |
+> | `filtered[].app_name` | string | The app name |
+> | `filtered[].app_link` | string | The app URL |
+> | `filtered[].app_capsule_image` | string | URL of the app capsule image |
+> | `filtered[].popular` | boolean | Whether it is popular |
+> | `filtered[].hub_popular` | boolean | Whether it is popular in the hub |
+> | `filtered[].broadcaststeamid` | string | The 64-bit SteamID of the broadcaster |
+> | `filtered[].store_title` | string | The store title |
+> | `filtered[].left_panel` | string | The left panel (HTML) |
+> | `filtered[].right_panel` | string | The right panel (HTML) |
+> | `filtered[].broadcast_chat_visibility` | string | The broadcast chat visibility |
+> | `broadcast_chat_visibility` | string | The broadcast chat visibility |
+> | `total_count` | number | The total number of items |
+> | `err_msg` | string | The error message |
 
 ## Example
 ```

@@ -15,24 +15,24 @@
 > **Variables**:
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | :gid | `TODO` | `TODO` |
+> | `:gid` | number | The group ID |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `clanid` | number | `TODO` |
-> | `can_edit` | boolean | `TODO` |
-> | `appid` | number | `TODO` |
-> | `owns_app` | boolean | `TODO` |
-> | `follows_app` | boolean | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `clanid` | number | The 32-bit account ID of the group |
+> | `can_edit` | boolean | Whether the user can edit |
+> | `appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `owns_app` | boolean | Whether the user owns the app |
+> | `follows_app` | boolean | Whether the user follows the app |
 > | `event_ignored[]` | array | `TODO` |
 > | `event_followed[]` | array | `TODO` |
 > | `event_followed_flags[]` | array | `TODO` |
-> | `support_user` | boolean | `TODO` |
-> | `valve_admin` | boolean | `TODO` |
-> | `limited_user` | boolean | `TODO` |
+> | `support_user` | boolean | Whether the user is a support user |
+> | `valve_admin` | boolean | Whether the user is a Valve admin |
+> | `limited_user` | boolean | Whether the user is limited |
 
 ## Example
 ```

@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -15,14 +15,19 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `steamid` | string | `TODO` | `TODO` |
-> | `broadcastid` | string | `TODO` | `TODO` |
+> | `steamid` | string | Yes | The 64-bit SteamID |
+> | `broadcastid` | string | No | The broadcast ID |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
+
+> ### 500 Internal Server Error
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `success` | number | Whether the request was successful |
 
 ## Example
 ```

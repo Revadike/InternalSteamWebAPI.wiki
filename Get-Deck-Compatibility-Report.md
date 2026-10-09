@@ -16,7 +16,7 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `nAppID` | number | Yes | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
-> | `cc` | string | No | Country code |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
 > | `l` | string | No | Language |
 
 ## Response
@@ -44,25 +44,59 @@ GET https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?
         "resolved_items": [
             {
                 "display_type": 3,
-                "loc_token": "#SteamDeckVerified_TestResult_DefaultControllerConfigNotFullyFunctional"
+                "loc_token": "a0b1c2d3e4f5g6h7i8j9klmn"
             },
             {
                 "display_type": 3,
-                "loc_token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+                "loc_token": "a0b1c2d3e4f5g6h7i8j9klmn"
             },
             {
                 "display_type": 3,
-                "loc_token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+                "loc_token": "a0b1c2d3e4f5g6h7i8j9klmn"
             },
             {
                 "display_type": 4,
-                "loc_token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+                "loc_token": "a0b1c2d3e4f5g6h7i8j9klmn"
             },
             {
                 "display_type": 1,
-                "loc_token": "#SteamDeckVerified_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
+                "loc_token": "a0b1c2d3e4f5g6h7i8j9klmn"
             }
-        ]
+        ],
+        "steam_deck_blog_url": "",
+        "search_id": null,
+        "steamos_resolved_category": 2,
+        "steamos_resolved_items": [
+            {
+                "display_type": 3,
+                "loc_token": "a0b1c2d3e4f5g6h7i8j9klmn"
+            },
+            {
+                "display_type": 1,
+                "loc_token": "a0b1c2d3e4f5g6h7i8j9klmn"
+            },
+            {
+                "display_type": 1,
+                "loc_token": "a0b1c2d3e4f5g6h7i8j9klmn"
+            }
+        ],
+        "machine_resolved_category": 2,
+        "machine_resolved_items": [
+            {
+                "display_type": 3,
+                "loc_token": "a0b1c2d3e4f5g6h7i8j9klmn"
+            },
+            {
+                "display_type": 3,
+                "loc_token": "a0b1c2d3e4f5g6h7i8j9klmn"
+            },
+            {
+                "display_type": 4,
+                "loc_token": "a0b1c2d3e4f5g6h7i8j9klmn"
+            }
+        ],
+        "frame_resolved_category": null,
+        "frame_resolved_items": []
     }
 }
 ```

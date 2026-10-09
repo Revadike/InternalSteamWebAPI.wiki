@@ -16,14 +16,14 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `id` | string | Yes | ID of the sale, e.g. "cod". |
-> | `cc` | string | No | Country code |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
 > | `l` | string | No | Language |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `status` | number | `TODO` |
+> | `status` | number | The status code |
 > | `id` | string | ID of the sale, e.g. "cod". |
 > | `name` | string | 'Default' observed, seemingly unused. |
 > | `available` | string | Date-range of the sale, formatted as `%b %d - %b %d` |
@@ -41,7 +41,7 @@ GET https://store.steampowered.com/api/salepage/?id=cod
     "status": 1,
     "id": "cod",
     "name": "Franchise - Call of Duty",
-    "available": "28 May, 2015 - 1 Jan, 1970",
+    "available": "28 May, 2015 - 31 Dec, 1969",
     "items": [
         {
             "id": 476600,
@@ -110,17 +110,17 @@ GET https://store.steampowered.com/api/salepage/?id=cod
         },
         {
             "id": 115300,
-            "name": "Call of Duty®: Modern Warfare® 3",
+            "name": "Call of Duty®: Modern Warfare® 3 (2011)",
             "type": 0
         },
         {
             "id": 10180,
-            "name": "Call of Duty®: Modern Warfare® 2",
+            "name": "Call of Duty®: Modern Warfare® 2 (2009)",
             "type": 0
         },
         {
             "id": 7940,
-            "name": "Call of Duty® 4: Modern Warfare®",
+            "name": "Call of Duty® 4: Modern Warfare® (2007)",
             "type": 0
         },
         {
@@ -140,7 +140,7 @@ GET https://store.steampowered.com/api/salepage/?id=cod
         },
         {
             "id": 2620,
-            "name": "Call of Duty®",
+            "name": "Call of Duty® (2003)",
             "type": 0
         }
     ]

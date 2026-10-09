@@ -18,65 +18,70 @@ This endpoint was deactivated on May 4, 2023
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `appids` | string | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
+> | `appids` | string | Yes | Array of Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
 > | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `apps[]` | array | `TODO` |
-> | `apps[].appid` | number | `TODO` |
-> | `apps[].type` | string | `TODO` |
-> | `apps[].title` | string | `TODO` |
-> | `apps[].capsule` | string | `TODO` |
-> | `apps[].main_capsule` | string | `TODO` |
-> | `apps[].tiny_capsule` | string | `TODO` |
-> | `apps[].subid` | number | `TODO` |
-> | `apps[].orig_price_in_cents` | number | `TODO` |
-> | `apps[].orig_price` | string | `TODO` |
-> | `apps[].price_in_cents` | number | `TODO` |
-> | `apps[].price` | string | `TODO` |
-> | `apps[].is_free` | boolean | `TODO` |
+> | `apps[]` | array | The apps |
+> | `apps[].appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `apps[].type` | string | The type |
+> | `apps[].title` | string | The title |
+> | `apps[].capsule` | string | URL of the capsule image |
+> | `apps[].main_capsule` | string | URL of the main capsule image |
+> | `apps[].tiny_capsule` | string | URL of the tiny capsule image |
+> | `apps[].subid` | number | The subscription ID |
+> | `apps[].orig_price_in_cents` | number | The original price (in cents) |
+> | `apps[].orig_price` | string | The original price |
+> | `apps[].price_in_cents` | number | The price (in cents) |
+> | `apps[].price` | string | The price |
+> | `apps[].is_free` | boolean | Whether the app is free |
 > | `apps[].free_weekend_label` | string | `TODO` |
-> | `apps[].library_asset` | string | `TODO` |
-> | `apps[].discount_percent` | number | `TODO` |
-> | `apps[].rt_release_date` | number | `TODO` |
-> | `apps[].release` | string | `TODO` |
-> | `apps[].reviews_filtered` | object | `TODO` |
-> | `apps[].reviews_filtered.num_reviews` | number | `TODO` |
-> | `apps[].reviews_filtered.num_positive` | number | `TODO` |
-> | `apps[].reviews_filtered.score` | number | `TODO` |
-> | `apps[].reviews_filtered.label` | string | `TODO` |
-> | `apps[].reviews_unfiltered` | object | `TODO` |
-> | `apps[].reviews_unfiltered.num_reviews` | number | `TODO` |
-> | `apps[].reviews_unfiltered.num_positive` | number | `TODO` |
-> | `apps[].reviews_unfiltered.score` | number | `TODO` |
-> | `apps[].reviews_unfiltered.label` | string | `TODO` |
-> | `apps[].content_descriptors[]` | array | `TODO` |
-> | `apps[].available_windows` | boolean | `TODO` |
-> | `apps[].available_mac` | boolean | `TODO` |
-> | `apps[].available_linux` | boolean | `TODO` |
-> | `apps[].screenshot_list[]` | array | `TODO` |
-> | `apps[].microtrailer` | string | `TODO` |
-> | `apps[].microtrailer_mp4` | string | `TODO` |
-> | `apps[].button_action` | string | `TODO` |
-> | `apps[].tags[]` | array | `TODO` |
-> | `apps[].tags[].name` | string | `TODO` |
-> | `apps[].tags[].tagid` | number | `TODO` |
-> | `apps[].app_to_run` | number | `TODO` |
-> | `apps[].coming_soon` | boolean | `TODO` |
-> | `apps[].early_access` | boolean | `TODO` |
-> | `apps[].no_main_cap` | boolean | `TODO` |
-> | `apps[].required_age` | number | `TODO` |
-> | `apps[].support_vrhmd` | boolean | `TODO` |
-> | `apps[].support_vrhmd_only` | boolean | `TODO` |
-> | `apps[].creator_clan_ids[]` | array | `TODO` |
-> | `apps[].localized_langs[]` | array | `TODO` |
-> | `apps[].deck_compatibility_category` | number | `TODO` |
-> | `success` | number | `TODO` |
+> | `apps[].library_asset` | string | URL of the library asset |
+> | `apps[].discount_percent` | number | The discount percentage |
+> | `apps[].rt_release_date` | number | Unix timestamp of the release date |
+> | `apps[].release` | string | The release date (formatted) |
+> | `apps[].reviews_filtered` | object | The filtered reviews |
+> | `apps[].reviews_filtered.num_reviews` | number | The number of reviews |
+> | `apps[].reviews_filtered.num_positive` | number | The number of positive reviews |
+> | `apps[].reviews_filtered.score` | number | The score |
+> | `apps[].reviews_filtered.label` | string | The label |
+> | `apps[].reviews_unfiltered` | object | The unfiltered reviews |
+> | `apps[].reviews_unfiltered.num_reviews` | number | The number of reviews |
+> | `apps[].reviews_unfiltered.num_positive` | number | The number of positive reviews |
+> | `apps[].reviews_unfiltered.score` | number | The score |
+> | `apps[].reviews_unfiltered.label` | string | The label |
+> | `apps[].content_descriptors[]` | array | The content descriptors |
+> | `apps[].available_windows` | boolean | Whether it is available on Windows |
+> | `apps[].available_mac` | boolean | Whether it is available on macOS |
+> | `apps[].available_linux` | boolean | Whether it is available on Linux |
+> | `apps[].screenshot_list[]` | array | The list of screenshots |
+> | `apps[].microtrailer` | string | URL of the micro trailer |
+> | `apps[].microtrailer_mp4` | string | URL of the micro trailer (MP4) |
+> | `apps[].button_action` | string | The button action |
+> | `apps[].tags[]` | array | The tags |
+> | `apps[].tags[].name` | string | The name |
+> | `apps[].tags[].tagid` | number | The tag ID |
+> | `apps[].app_to_run` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) to launch |
+> | `apps[].coming_soon` | boolean | `true` if unreleased, `false` if released |
+> | `apps[].early_access` | boolean | Whether the app is in early access |
+> | `apps[].no_main_cap` | boolean | Whether the main capsule is missing |
+> | `apps[].required_age` | number | The required age |
+> | `apps[].support_vrhmd` | boolean | Whether it supports VR headsets |
+> | `apps[].support_vrhmd_only` | boolean | Whether it only supports VR headsets |
+> | `apps[].creator_clan_ids[]` | array | The account IDs of the creator groups |
+> | `apps[].localized_langs[]` | array | The localized languages |
+> | `apps[].deck_compatibility_category` | number | The Deck compatibility category |
+> | `success` | number | Whether the request was successful |
+
+> ### 404 Not Found
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `success` | number | Whether the request was successful |
 
 ## Example
 ```

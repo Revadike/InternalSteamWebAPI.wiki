@@ -21,11 +21,14 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `[]` | array | `TODO` |
-> | `[]appid` | number | `TODO` |
-> | `[]name` | string | `TODO` |
-> | `[]icon` | string | `TODO` |
-> | `[]logo` | string | `TODO` |
+> | `[]` | array | The items |
+> | `[]appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `[]name` | string | The name |
+> | `[]icon` | string | URL of the icon |
+> | `[]logo` | string | URL of the logo |
+
+> ### 403 Forbidden
+> The response body is `null`.
 
 ## Example
 ```

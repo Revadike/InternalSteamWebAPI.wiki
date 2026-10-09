@@ -15,23 +15,23 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `count` | string | `TODO` | `TODO` |
-> | `transid` | string | `TODO` | `TODO` |
-> | `purchasetype` | string | `TODO` | `TODO` |
-> | `microtxnid` | string | `TODO` | `TODO` |
-> | `cart` | string | `TODO` | `TODO` |
-> | `gidReplayOfTransID` | string | `TODO` | `TODO` |
+> | `count` | string | Yes | The number of items |
+> | `transid` | string | Yes | The transaction ID |
+> | `purchasetype` | string | No | `TODO` |
+> | `microtxnid` | string | No | `TODO` |
+> | `cart` | string | No | `TODO` |
+> | `gidReplayOfTransID` | string | No | The 64-bit ID of the transaction to replay |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `purchaseresultdetail` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `purchaseresultdetail` | number | The purchase result detail code |
 > | `base` | string | `TODO` |
-> | `tax` | string | `TODO` |
-> | `discount` | string | `TODO` |
-> | `shipping` | string | `TODO` |
+> | `tax` | string | The tax amount |
+> | `discount` | string | Whether the item is discounted |
+> | `shipping` | string | The shipping amount |
 > | `importfee` | string | `TODO` |
 > | `currencycode` | number | `TODO` |
 > | `taxtype` | number | `TODO` |
@@ -42,13 +42,13 @@
 > | `requirecvv` | number | `TODO` |
 > | `taxdetails` | object | `TODO` |
 > | `taxdetails.billing` | object | `TODO` |
-> | `taxdetails.billing.country` | string | `TODO` |
-> | `taxdetails.billing.state` | string | `TODO` |
-> | `taxdetails.billing.postal` | string | `TODO` |
-> | `taxdetails.shipping` | object | `TODO` |
-> | `taxdetails.shipping.country` | string | `TODO` |
-> | `taxdetails.shipping.state` | string | `TODO` |
-> | `taxdetails.shipping.postal` | string | `TODO` |
+> | `taxdetails.billing.country` | string | The country code of the region (e.g. `US`) |
+> | `taxdetails.billing.state` | string | The state |
+> | `taxdetails.billing.postal` | string | The postal code |
+> | `taxdetails.shipping` | object | The shipping amount |
+> | `taxdetails.shipping.country` | string | The country code of the region (e.g. `US`) |
+> | `taxdetails.shipping.state` | string | The state |
+> | `taxdetails.shipping.postal` | string | The postal code |
 > | `promotions` | string | `TODO` |
 > | `lineitems` | string | `TODO` |
 > | `walletcreditlineitems` | string | `TODO` |

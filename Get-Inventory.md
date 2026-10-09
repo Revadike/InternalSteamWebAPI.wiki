@@ -15,64 +15,66 @@
 > **Variables**:
 > | **Name** | **Type**  | **Description** |
 > |:---|:---|:---|
-> | `:steamid` | `TODO` | `TODO` |
-> | `:appid` | `TODO` | `TODO` |
-> | `:contextid` | `TODO` | `TODO` |
+> | `:steamid` | number | The 64-bit SteamID of the user |
+> | `:appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `:contextid` | number | The inventory context ID |
 > 
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `l` | string | `TODO` | Language |
-> | `count` | string | `TODO` | `TODO` |
-> | `start_assetid` | string | `TODO` | `TODO` |
+> | `l` | string | No | Language |
+> | `count` | string | Yes | The number of items |
+> | `start_assetid` | string | No | `TODO` |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `assets[]` | array | `TODO` |
-> | `assets[].appid` | number | `TODO` |
-> | `assets[].contextid` | string | `TODO` |
-> | `assets[].assetid` | string | `TODO` |
-> | `assets[].classid` | string | `TODO` |
-> | `assets[].instanceid` | string | `TODO` |
-> | `assets[].amount` | string | `TODO` |
-> | `descriptions[]` | array | `TODO` |
-> | `descriptions[].appid` | number | `TODO` |
-> | `descriptions[].classid` | string | `TODO` |
-> | `descriptions[].instanceid` | string | `TODO` |
-> | `descriptions[].currency` | number | `TODO` |
-> | `descriptions[].background_color` | string | `TODO` |
-> | `descriptions[].icon_url` | string | `TODO` |
-> | `descriptions[].icon_url_large` | string | `TODO` |
-> | `descriptions[].descriptions[]` | array | `TODO` |
-> | `descriptions[].descriptions[].value` | string | `TODO` |
-> | `descriptions[].descriptions[].color` | string | `TODO` |
-> | `descriptions[].tradable` | number | `TODO` |
-> | `descriptions[].actions[]` | array | `TODO` |
-> | `descriptions[].actions[].link` | string | `TODO` |
-> | `descriptions[].actions[].name` | string | `TODO` |
-> | `descriptions[].name` | string | `TODO` |
-> | `descriptions[].name_color` | string | `TODO` |
-> | `descriptions[].type` | string | `TODO` |
-> | `descriptions[].market_name` | string | `TODO` |
-> | `descriptions[].market_hash_name` | string | `TODO` |
-> | `descriptions[].commodity` | number | `TODO` |
-> | `descriptions[].market_tradable_restriction` | number | `TODO` |
-> | `descriptions[].market_marketable_restriction` | number | `TODO` |
-> | `descriptions[].marketable` | number | `TODO` |
-> | `descriptions[].tags[]` | array | `TODO` |
+> | `assets[]` | array | The items |
+> | `assets[].appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `assets[].contextid` | string | The context ID of the inventory |
+> | `assets[].assetid` | string | The asset ID of the item |
+> | `assets[].classid` | string | The class ID of the item |
+> | `assets[].instanceid` | string | The instance ID of the item |
+> | `assets[].amount` | string | The amount |
+> | `descriptions[]` | array | The item descriptions |
+> | `descriptions[].appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `descriptions[].classid` | string | The class ID of the item |
+> | `descriptions[].instanceid` | string | The instance ID of the item |
+> | `descriptions[].currency` | number | The currency code |
+> | `descriptions[].background_color` | string | The background color (hex) |
+> | `descriptions[].icon_url` | string | URL of the icon |
+> | `descriptions[].icon_url_large` | string | URL of the large icon |
+> | `descriptions[].descriptions[]` | array | The item descriptions |
+> | `descriptions[].descriptions[].value` | string | The value |
+> | `descriptions[].descriptions[].color` | string | The color |
+> | `descriptions[].tradable` | number | Whether the item is tradable |
+> | `descriptions[].actions[]` | array | The item actions |
+> | `descriptions[].actions[].link` | string | The URL |
+> | `descriptions[].actions[].name` | string | The name |
+> | `descriptions[].name` | string | The name |
+> | `descriptions[].name_color` | string | The name color |
+> | `descriptions[].type` | string | The type |
+> | `descriptions[].market_name` | string | The market name of the item |
+> | `descriptions[].market_hash_name` | string | The market hash name of the item |
+> | `descriptions[].commodity` | number | Whether the item is a commodity |
+> | `descriptions[].market_tradable_restriction` | number | The market tradable restriction |
+> | `descriptions[].market_marketable_restriction` | number | The market marketable restriction |
+> | `descriptions[].marketable` | number | Whether the item is marketable |
+> | `descriptions[].tags[]` | array | The tags |
 > | `descriptions[].tags[].category` | string | `TODO` |
 > | `descriptions[].tags[].internal_name` | string | `TODO` |
 > | `descriptions[].tags[].localized_category_name` | string | `TODO` |
 > | `descriptions[].tags[].localized_tag_name` | string | `TODO` |
-> | `descriptions[].tags[].color` | string | `TODO` |
-> | `descriptions[].market_actions[]` | array | `TODO` |
-> | `descriptions[].market_actions[].link` | string | `TODO` |
-> | `descriptions[].market_actions[].name` | string | `TODO` |
+> | `descriptions[].tags[].color` | string | The color |
+> | `descriptions[].market_actions[]` | array | The market actions |
+> | `descriptions[].market_actions[].link` | string | The URL |
+> | `descriptions[].market_actions[].name` | string | The name |
 > | `total_inventory_count` | number | `TODO` |
-> | `success` | number | `TODO` |
-> | `rwgrsn` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `rwgrsn` | number | The revision number (internal) |
+> | `more_items` | number | `1` if more items are available |
+> | `last_assetid` | string | The asset ID to pass as `start_assetid` to fetch the next page |
 
 ## Example
 ```
@@ -84,42 +86,44 @@ GET https://steamcommunity.com/inventory/76561198042965266/753/6?l=english&count
         {
             "appid": 753,
             "contextid": "6",
-            "assetid": "18075020609",
-            "classid": "667924416",
-            "instanceid": "0",
-            "amount": "12"
+            "assetid": "21002889211",
+            "classid": "8587996888",
+            "instanceid": "3172299556",
+            "amount": "1"
         }
     ],
     "descriptions": [
         {
             "appid": 753,
-            "classid": "667924416",
-            "instanceid": "0",
+            "classid": "8587996888",
+            "instanceid": "3172299556",
             "currency": 0,
             "background_color": "",
-            "icon_url": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxH5rd9eDAjcFyv45SRYAFMIcKL_PArgVSL403ulRUWEndVKv6gpycBw8gJ10Hsr_3e1Vkg_WcKW5A6YnkxdWIlPHxZL3XxmgJ7pUgiLuQocLlhlPWS9wAxg",
-            "icon_url_large": "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxH5rd9eDAjcFyv45SRYAFMIcKL_PArgVSL403ulRUWEndVKv6gpycBVglIFRRtOPwewYz1qCdcGQb6IrhzdHZwPbwNeKAzj0D65Un0uqQpMLlhlPNIsEiPQ",
+            "icon_url": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMEdQaUW68-oQRugksFyiuObs_uFveW_Tj4qYkERaSLs-DwgcHlrXUHhJB9aYsUJdLp-eqiACyd1mY",
+            "icon_url_large": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMEdQaUW68-oQJhikxRm3jdPJjrT6KT822o89QBQ6PdtOb1jJO2qXFRicR9bI9PLNTp-eqi_CMa0t0",
             "descriptions": [
                 {
                     "value": ""
                 }
             ],
-            "tradable": 1,
-            "owner_actions": [
+            "tradable": 0,
+            "owner_descriptions": [
                 {
-                    "link": "javascript:PackGameGooIntoBarrel( 753, '%assetid%', 1, 1000, this )",
-                    "name": "Pack Gems into a Sack"
-                },
-                {
-                    "link": "javascript:ViewBoosterPackStore()",
-                    "name": "Create Booster Pack..."
+                    "value": "Received from completing tasks during an event.",
+                    "color": "9C9C9C"
                 }
             ],
-            "name": "Gems",
-            "type": "Steam Gems",
-            "market_name": "Gems",
-            "market_hash_name": "753-Gems",
-            "market_fee_app": 753,
+            "owner_actions": [
+                {
+                    "link": "javascript:EquipOnSteamProfile()",
+                    "name": "Equip on Edit Profile Page"
+                }
+            ],
+            "name": "Steam 3000",
+            "type": "Steam 3000 Profile Modifier",
+            "market_name": "Steam 3000",
+            "market_hash_name": "2021850-Steam 3000",
+            "market_fee_app": 2021850,
             "commodity": 1,
             "market_tradable_restriction": 7,
             "market_marketable_restriction": 7,
@@ -133,28 +137,31 @@ GET https://steamcommunity.com/inventory/76561198042965266/753/6?l=english&count
                 },
                 {
                     "category": "Game",
-                    "internal_name": "app_753",
+                    "internal_name": "app_2021850",
                     "localized_category_name": "Game",
-                    "localized_tag_name": "Steam"
+                    "localized_tag_name": "Steam 3000"
                 },
                 {
                     "category": "Event",
-                    "internal_name": "wintersale2014",
+                    "internal_name": "summersale2022",
                     "localized_category_name": "Event",
-                    "localized_tag_name": "Holiday Sale 2014"
+                    "localized_tag_name": "Summer Sale 2022"
                 },
                 {
                     "category": "item_class",
-                    "internal_name": "item_class_7",
+                    "internal_name": "item_class_8",
                     "localized_category_name": "Item Type",
-                    "localized_tag_name": "Gems"
+                    "localized_tag_name": "Profile Modifier"
                 }
-            ]
+            ],
+            "sealed": 0,
+            "sealed_type": 0,
+            "market_bucket_id": "B2021850-32"
         }
     ],
     "more_items": 1,
-    "last_assetid": "18075020609",
-    "total_inventory_count": 201,
+    "last_assetid": "21002889211",
+    "total_inventory_count": 711,
     "success": 1,
     "rwgrsn": -2
 }

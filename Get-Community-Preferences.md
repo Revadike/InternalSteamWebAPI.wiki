@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: Yes
 > 
 > **Method**: `GET`
 > 
@@ -16,15 +16,15 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `preferences` | object | `TODO` |
-> | `preferences.hide_adult_content_violence` | number | `TODO` |
-> | `preferences.hide_adult_content_sex` | number | `TODO` |
-> | `preferences.parenthesize_nicknames` | number | `TODO` |
-> | `preferences.text_filter_setting` | number | `TODO` |
-> | `preferences.text_filter_ignore_friends` | number | `TODO` |
-> | `preferences.text_filter_words_revision` | number | `TODO` |
-> | `preferences.timestamp_updated` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `preferences` | object | The preferences |
+> | `preferences.hide_adult_content_violence` | number | Whether to hide adult content with violence |
+> | `preferences.hide_adult_content_sex` | number | Whether to hide adult content with sex |
+> | `preferences.parenthesize_nicknames` | number | Whether to parenthesize nicknames |
+> | `preferences.text_filter_setting` | number | The text filter setting |
+> | `preferences.text_filter_ignore_friends` | number | Whether friends are ignored by the text filter |
+> | `preferences.text_filter_words_revision` | number | The text filter words revision |
+> | `preferences.timestamp_updated` | number | Unix timestamp of the last update |
 
 ## Example
 ```
@@ -34,13 +34,11 @@ GET https://steamcommunity.com/textfilter/ajaxgetcommunitypreferences
 {
     "success": 1,
     "preferences": {
-        "hide_adult_content_violence": 0,
-        "hide_adult_content_sex": 0,
-        "parenthesize_nicknames": 0,
+        "parenthesize_nicknames": 1,
         "text_filter_setting": 3,
         "text_filter_ignore_friends": 1,
-        "text_filter_words_revision": 1611657760,
-        "timestamp_updated": 1611655504
+        "text_filter_words_revision": 0,
+        "timestamp_updated": 1608842571
     }
 }
 ```

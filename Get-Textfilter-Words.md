@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: Yes
 > 
 > **Method**: `GET`
 > 
@@ -16,20 +16,11 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `words` | object | `TODO` |
-> | `words.text_filter_custom_banned_words[]` | array | `TODO` |
-> | `words.text_filter_custom_clean_words[]` | array | `TODO` |
-> | `words.text_filter_custom_clean_words[].0` | string | `TODO` |
-> | `words.text_filter_custom_clean_words[].1` | string | `TODO` |
-> | `words.text_filter_custom_clean_words[].2` | string | `TODO` |
-> | `words.text_filter_custom_clean_words[].3` | string | `TODO` |
-> | `words.text_filter_custom_clean_words[].4` | string | `TODO` |
-> | `words.text_filter_custom_clean_words[].5` | string | `TODO` |
-> | `words.text_filter_custom_clean_words[].6` | string | `TODO` |
-> | `words.text_filter_custom_clean_words[].7` | string | `TODO` |
-> | `words.text_filter_custom_clean_words[].8` | string | `TODO` |
-> | `words.text_filter_words_revision` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `words` | object | The words |
+> | `words.text_filter_custom_banned_words[]` | array | The custom banned words |
+> | `words.text_filter_custom_clean_words[]` | array | The custom clean words |
+> | `words.text_filter_words_revision` | number | The text filter words revision |
 
 ## Example
 ```

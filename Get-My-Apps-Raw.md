@@ -40,12 +40,13 @@ GET https://store.steampowered.com/updated/ajaxgetmyappsraw?page=1&numPerPage=50
     "success": 1,
     "apps": [
         {
-            "appid": 1201240,
-            "date": 1625447633,
+            "appid": 3218710,
+            "date": 1791566980,
             "can_play": true,
             "playtime": 0,
-            "announcementid": "5652561542224316798"
-        }
+            "announcementid": "670630562731395667"
+        },
+        // ...
     ]
 }
 ```

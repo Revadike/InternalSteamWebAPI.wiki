@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -16,10 +16,10 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `[]` | array | `TODO` |
+> | `[]` | array | The  |
 > | `[]categoryid` | number | `TODO` |
-> | `[]type` | number | `TODO` |
-> | `[]name` | string | `TODO` |
+> | `[]type` | number | The type |
+> | `[]name` | string | The name |
 > | `[]loc_name` | string | `TODO` |
 > | `[]image_path` | string | `TODO` |
 > | `[]show_in_search` | number | `TODO` |
@@ -36,7 +36,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Single-player",
         "loc_name": "#category_singleplayer",
         "image_path": "v6/ico/ico_singlePlayer.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 1,
@@ -44,7 +47,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Multi-player",
         "loc_name": "#category_multiplayer",
         "image_path": "v6/ico/ico_multiPlayer.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 20,
@@ -52,7 +58,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "MMO",
         "loc_name": "#category_mmo",
         "image_path": "v6/ico/ico_multiPlayer.png",
-        "show_in_search": 0
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 50,
@@ -60,7 +69,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "High-Quality Audio",
         "loc_name": "#category_highqualityaudio",
         "image_path": "v6/ico/ico_hdaudio.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 49,
@@ -68,7 +80,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "PvP",
         "loc_name": "#category_pvp",
         "image_path": "v6/ico/ico_multiPlayer.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 36,
@@ -76,7 +91,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Online PvP",
         "loc_name": "#category_online_pvp",
         "image_path": "v6/ico/ico_multiPlayer.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 47,
@@ -84,7 +102,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "LAN PvP",
         "loc_name": "#category_lan_pvp",
         "image_path": "v6/ico/ico_multiPlayer.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 37,
@@ -92,7 +113,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Shared/Split Screen PvP",
         "loc_name": "#category_local_pvp",
         "image_path": "v6/ico/ico_multiPlayer.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 9,
@@ -100,7 +124,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Co-op",
         "loc_name": "#category_coop",
         "image_path": "v6/ico/ico_coop.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 38,
@@ -108,7 +135,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Online Co-op",
         "loc_name": "#category_online_coop",
         "image_path": "v6/ico/ico_coop.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 48,
@@ -116,7 +146,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "LAN Co-op",
         "loc_name": "#category_lan_coop",
         "image_path": "v6/ico/ico_coop.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 39,
@@ -124,7 +157,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Shared/Split Screen Co-op",
         "loc_name": "#category_local_coop",
         "image_path": "v6/ico/ico_coop.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 24,
@@ -132,7 +168,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Shared/Split Screen",
         "loc_name": "#category_shared_splitscreen",
         "image_path": "v6/ico/ico_coop.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 27,
@@ -140,7 +179,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Cross-Platform Multiplayer",
         "loc_name": "#category_cross_platform_multi",
         "image_path": "v6/ico/ico_multiPlayer.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 10,
@@ -148,7 +190,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Game Demo",
         "loc_name": "#category_demo",
         "image_path": "ico/ico_demo.gif",
-        "show_in_search": 0
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 21,
@@ -156,7 +201,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "DLC",
         "loc_name": "#category_DLC",
         "image_path": "v6/ico/ico_dlc.png",
-        "show_in_search": 0
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 19,
@@ -164,7 +212,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Mods",
         "loc_name": "Mods",
         "image_path": "v6/ico/ico_sdk.png",
-        "show_in_search": 0
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 7,
@@ -172,7 +223,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Mods (requires HL1)",
         "loc_name": "#category_hl1mods",
         "image_path": "ico/ico_mod_hl.gif",
-        "show_in_search": 0
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 6,
@@ -180,7 +234,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Mods (requires HL2)",
         "loc_name": "#category_mods",
         "image_path": "ico/ico_mod_hl2.gif",
-        "show_in_search": 0
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 22,
@@ -188,7 +245,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Steam Achievements",
         "loc_name": "#category_steam_achievements",
         "image_path": "v6/ico/ico_achievements.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "apps/achievements/%appid%",
+        "edit_sort_order": 100
     },
     {
         "categoryid": 28,
@@ -196,7 +256,43 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Full Controller Support",
         "loc_name": "#category_controller_full",
         "image_path": "v6/ico/ico_controller.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 52,
+        "type": 2,
+        "name": "Tracked Motion Controller",
+        "loc_name": "#category_trackedmotioncontroller",
+        "image_path": "v6/ico/ico_vr_input_motion.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 54,
+        "type": 2,
+        "name": "VR Only",
+        "loc_name": "#category_vronly",
+        "image_path": "v6/ico/ico_vr_support.png",
+        "show_in_search": 0,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 53,
+        "type": 2,
+        "name": "VR Supported",
+        "loc_name": "#category_vrsupported",
+        "image_path": "v6/ico/ico_vr_support.png",
+        "show_in_search": 0,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 29,
@@ -204,7 +300,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Steam Trading Cards",
         "loc_name": "#category_steam_trading_cards",
         "image_path": "v6/ico/ico_cards.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "apps/communityitems/%appid%",
+        "edit_sort_order": 300
     },
     {
         "categoryid": 13,
@@ -212,7 +311,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Captions",
         "loc_name": "#category_cc",
         "image_path": "v6/ico/ico_cc.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 700
     },
     {
         "categoryid": 31,
@@ -220,7 +322,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "VR Support",
         "loc_name": "#category_vr",
         "image_path": "v6/ico/VRIcon.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 2000
     },
     {
         "categoryid": 51,
@@ -228,7 +333,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Steam China Workshop",
         "loc_name": "#category_steam_workshop",
         "image_path": "v6/ico/ico_workshop.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "apps/workshop/%appid%",
+        "edit_sort_order": 1000
     },
     {
         "categoryid": 30,
@@ -236,7 +344,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Steam Workshop",
         "loc_name": "#category_steam_workshop",
         "image_path": "v6/ico/ico_workshop.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "apps/workshop/%appid%",
+        "edit_sort_order": 900
     },
     {
         "categoryid": 40,
@@ -244,7 +355,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "SteamVR Collectibles",
         "loc_name": "#category_steamvr_collectibles",
         "image_path": "v6/ico/ico_collectibles.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 2100
     },
     {
         "categoryid": 35,
@@ -252,7 +366,285 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "In-App Purchases",
         "loc_name": "#category_in-app_purchases",
         "image_path": "v6/ico/ico_cart.png",
-        "show_in_search": 0
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "doc/features/microtransactions",
+        "edit_sort_order": 600
+    },
+    {
+        "categoryid": 64,
+        "type": 2,
+        "name": "Adjustable Text Size",
+        "loc_name": "#Accessibility_Feature_ResizableUI",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 67,
+        "type": 2,
+        "name": "Camera Comfort",
+        "loc_name": "#Accessibility_Feature_CameraComfort",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 72,
+        "type": 2,
+        "name": "Chat Speech-to-Text",
+        "loc_name": "#Accessibility_Feature_SpeechToText",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 73,
+        "type": 2,
+        "name": "Chat Text-to-Speech",
+        "loc_name": "#Accessibility_Feature_TextToSpeech",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 66,
+        "type": 2,
+        "name": "Color Alternatives",
+        "loc_name": "#Accessibility_Feature_ColorAlternatives",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 82,
+        "type": 2,
+        "name": "Contrast Controls",
+        "loc_name": "#category_contrast_controls",
+        "image_path": "v6/ico/ico_coop.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 68,
+        "type": 2,
+        "name": "Custom Volume Controls",
+        "loc_name": "#Accessibility_Feature_CustomVolumeControls",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 78,
+        "type": 2,
+        "name": "Difficulty Levels",
+        "loc_name": "#Accessibility_Feature_AdjustableDifficulty",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 60,
+        "type": 3,
+        "name": "Gamepad Preferred",
+        "loc_name": "#category_gamepadrecommended",
+        "image_path": "v6/ico/ico_controller.png",
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 75,
+        "type": 2,
+        "name": "Keyboard-Only Option",
+        "loc_name": "#Accessibility_Feature_KeyboardOnlyOption",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 76,
+        "type": 2,
+        "name": "Mouse-Only Option",
+        "loc_name": "#Accessibility_Feature_MouseOnlyOption",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 71,
+        "type": 2,
+        "name": "Narrated Menus",
+        "loc_name": "#Accessibility_Feature_NarratedMenus",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 80,
+        "type": 2,
+        "name": "Playable at Your Own Pace",
+        "loc_name": "#category_playable_at_your_own_pace",
+        "image_path": "v6/ico/ico_coop.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 74,
+        "type": 2,
+        "name": "Playable without Timed Input",
+        "loc_name": "#Accessibility_Feature_WithoutQuickTimeEvents",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 81,
+        "type": 2,
+        "name": "Playable without Vision",
+        "loc_name": "#category_playable_without_vision",
+        "image_path": "v6/ico/ico_coop.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 55,
+        "type": 3,
+        "name": "PS4 Controller",
+        "loc_name": "#category_ps4",
+        "image_path": "v6/ico/ico_controller.png",
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 56,
+        "type": 3,
+        "name": "PS4 Controller BT",
+        "loc_name": "#category_ps4bt",
+        "image_path": "v6/ico/ico_controller.png",
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 57,
+        "type": 3,
+        "name": "PS5 Controller",
+        "loc_name": "#category_ps5",
+        "image_path": "v6/ico/ico_controller.png",
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 58,
+        "type": 3,
+        "name": "PS5 Controller BT",
+        "loc_name": "#category_ps5bt",
+        "image_path": "v6/ico/ico_controller.png",
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 79,
+        "type": 2,
+        "name": "Save Anytime",
+        "loc_name": "#Accessibility_Feature_SaveAnytime",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 59,
+        "type": 3,
+        "name": "Steam Input API",
+        "loc_name": "#category_siapi",
+        "image_path": "v6/ico/ico_controller.png",
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 69,
+        "type": 2,
+        "name": "Stereo Sound",
+        "loc_name": "#Accessibility_Feature_StereoSound",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 0,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 65,
+        "type": 2,
+        "name": "Subtitle Options",
+        "loc_name": "#Accessibility_Feature_SubtitleOptions",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 70,
+        "type": 2,
+        "name": "Surround Sound",
+        "loc_name": "#Accessibility_Feature_SurroundSound",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 77,
+        "type": 2,
+        "name": "Touch-Only Option",
+        "loc_name": "#Accessibility_Feature_TouchOnlyOption",
+        "image_path": "v6/ico/ico_accessibility.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 18,
@@ -260,7 +652,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Controller enabled",
         "loc_name": "#category_controller",
         "image_path": "v6/ico/ico_partial_controller.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 23,
@@ -268,7 +663,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Steam Cloud",
         "loc_name": "#category_steam_cloud",
         "image_path": "v6/ico/ico_cloud.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "apps/cloud/%appid%",
+        "edit_sort_order": 200
     },
     {
         "categoryid": 8,
@@ -276,7 +674,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "VAC Enabled",
         "loc_name": "#category_vac_enabled",
         "image_path": "v6/ico/ico_vac.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 99999
     },
     {
         "categoryid": 15,
@@ -284,7 +685,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Stats",
         "loc_name": "#category_stats",
         "image_path": "v6/ico/ico_stats.png",
-        "show_in_search": 0
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "apps/stats/%appid%",
+        "edit_sort_order": 400
     },
     {
         "categoryid": 25,
@@ -292,7 +696,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Steam Leaderboards",
         "loc_name": "#category_steam_leaderboards",
         "image_path": "v6/ico/ico_leaderboards.png",
-        "show_in_search": 0
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "apps/leaderboards/%appid%",
+        "edit_sort_order": 500
     },
     {
         "categoryid": 32,
@@ -300,7 +707,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Async Game Notifications",
         "loc_name": "#category_game_notifications",
         "image_path": "v6/ico/ico_turn_notifications.png",
-        "show_in_search": 0
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "doc/features/game_notifications",
+        "edit_sort_order": 1700
     },
     {
         "categoryid": 17,
@@ -308,7 +718,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Includes level editor",
         "loc_name": "#category_editor",
         "image_path": "v6/ico/ico_editor.png",
-        "show_in_search": 0
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 1100
     },
     {
         "categoryid": 16,
@@ -316,7 +729,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Includes Source SDK",
         "loc_name": "#category_sdk",
         "image_path": "v6/ico/ico_sdk.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 1900
     },
     {
         "categoryid": 14,
@@ -324,7 +740,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Commentary",
         "loc_name": "#category_commentary",
         "image_path": "v6/ico/ico_commentary.png",
-        "show_in_search": 0
+        "show_in_search": 0,
+        "computed": 0,
+        "edit_url": "doc/features/remoteplay",
+        "edit_sort_order": 1800
     },
     {
         "categoryid": 41,
@@ -332,7 +751,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Remote Play on Phone",
         "loc_name": "#category_remoteplay_phone",
         "image_path": "v6/ico/ico_remote_play.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "doc/features/remoteplay",
+        "edit_sort_order": 1200
     },
     {
         "categoryid": 42,
@@ -340,7 +762,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Remote Play on Tablet",
         "loc_name": "#category_remoteplay_tablet",
         "image_path": "v6/ico/ico_remote_play.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "doc/features/remoteplay",
+        "edit_sort_order": 1300
     },
     {
         "categoryid": 43,
@@ -348,7 +773,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Remote Play on TV",
         "loc_name": "#category_remoteplay_tv",
         "image_path": "v6/ico/ico_remote_play.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "doc/features/remoteplay",
+        "edit_sort_order": 1400
     },
     {
         "categoryid": 44,
@@ -356,7 +784,43 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Remote Play Together",
         "loc_name": "#category_remoteplay_together",
         "image_path": "v6/ico/ico_remote_play_together.png",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "doc/features/remoteplay",
+        "edit_sort_order": 1500
+    },
+    {
+        "categoryid": 61,
+        "type": 2,
+        "name": "HDR",
+        "loc_name": "#category_hdr",
+        "image_path": "v6/ico/ico_hdr.png",
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "",
+        "edit_sort_order": 1600
+    },
+    {
+        "categoryid": 62,
+        "type": 2,
+        "name": "Family Sharing",
+        "loc_name": "#category_family_sharing",
+        "image_path": "v6/ico/ico_familysharing.png",
+        "show_in_search": 1,
+        "computed": 1,
+        "edit_url": "",
+        "edit_sort_order": 99999
+    },
+    {
+        "categoryid": 63,
+        "type": 2,
+        "name": "Steam Timeline",
+        "loc_name": "#category_timeline",
+        "image_path": "v6/ico/ico_timeline.png",
+        "show_in_search": 1,
+        "computed": 0,
+        "edit_url": "doc/features/timeline",
+        "edit_sort_order": 800
     },
     {
         "categoryid": 990,
@@ -364,7 +828,10 @@ GET https://store.steampowered.com/actions/ajaxgetstorecategories
         "name": "Soundtracks",
         "loc_name": "home_viewsettings_Soundtracks",
         "image_path": "",
-        "show_in_search": 1
+        "show_in_search": 1,
+        "computed": null,
+        "edit_url": null,
+        "edit_sort_order": null
     }
 ]
 ```

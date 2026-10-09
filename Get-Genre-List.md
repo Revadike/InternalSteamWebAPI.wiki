@@ -15,20 +15,20 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `genres[]` | array | `TODO` |
-> | `genres[].id` | string | `TODO` |
-> | `genres[].name` | string | `TODO` |
-> | `genres[].items[]` | array | `TODO` |
-> | `genres[].items[].type` | number | `TODO` |
-> | `genres[].items[].id` | number | `TODO` |
-> | `status` | number | `TODO` |
+> | `genres[]` | array | The genres |
+> | `genres[].id` | string | The unique identifier |
+> | `genres[].name` | string | The name |
+> | `genres[].items[]` | array | The items |
+> | `genres[].items[].type` | number | The type |
+> | `genres[].items[].id` | number | The unique identifier |
+> | `status` | number | The status code |
 
 ## Example
 ```
@@ -39,7 +39,7 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
     "genres": [
         {
             "id": "Free to Play",
-            "name": "Free to Play",
+            "name": "Free To Play",
             "items": [
                 {
                     "type": 0,
@@ -53,15 +53,15 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 258970
-                },
-                {
-                    "type": 0,
-                    "id": 221100
-                },
-                {
-                    "type": 0,
                     "id": 218620
+                },
+                {
+                    "type": 0,
+                    "id": 290080
+                },
+                {
+                    "type": 0,
+                    "id": 241930
                 },
                 {
                     "type": 0,
@@ -79,19 +79,19 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 215080
+                    "id": 298110
                 },
                 {
                     "type": 0,
-                    "id": 242640
+                    "id": 230230
+                },
+                {
+                    "type": 0,
+                    "id": 305620
                 },
                 {
                     "type": 0,
                     "id": 272510
-                },
-                {
-                    "type": 0,
-                    "id": 242760
                 },
                 {
                     "type": 0,
@@ -105,7 +105,11 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 291960
+                    "id": 262750
+                },
+                {
+                    "type": 0,
+                    "id": 259060
                 },
                 {
                     "type": 0,
@@ -113,15 +117,11 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
                 },
                 {
                     "type": 0,
-                    "id": 232890
+                    "id": 230230
                 },
                 {
                     "type": 0,
-                    "id": 246620
-                },
-                {
-                    "type": 0,
-                    "id": 312960
+                    "id": 313500
                 }
             ]
         },
@@ -131,23 +131,23 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 252490
-                },
-                {
-                    "type": 0,
-                    "id": 288470
-                },
-                {
-                    "type": 0,
-                    "id": 230230
-                },
-                {
-                    "type": 0,
-                    "id": 258970
+                    "id": 245620
                 },
                 {
                     "type": 0,
                     "id": 236430
+                },
+                {
+                    "type": 0,
+                    "id": 247950
+                },
+                {
+                    "type": 0,
+                    "id": 265300
+                },
+                {
+                    "type": 0,
+                    "id": 288470
                 }
             ]
         },
@@ -161,19 +161,19 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
                 },
                 {
                     "type": 0,
-                    "id": 295690
+                    "id": 298630
+                },
+                {
+                    "type": 0,
+                    "id": 285900
+                },
+                {
+                    "type": 0,
+                    "id": 305620
                 },
                 {
                     "type": 0,
                     "id": 302270
-                },
-                {
-                    "type": 0,
-                    "id": 258520
-                },
-                {
-                    "type": 0,
-                    "id": 298630
                 }
             ]
         },
@@ -183,7 +183,7 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 227940
+                    "id": 301520
                 },
                 {
                     "type": 0,
@@ -191,7 +191,7 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
                 },
                 {
                     "type": 0,
-                    "id": 267750
+                    "id": 8500
                 },
                 {
                     "type": 0,
@@ -209,7 +209,15 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 249870
+                    "id": 304730
+                },
+                {
+                    "type": 0,
+                    "id": 285900
+                },
+                {
+                    "type": 0,
+                    "id": 221680
                 },
                 {
                     "type": 0,
@@ -217,15 +225,7 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
                 },
                 {
                     "type": 0,
-                    "id": 304730
-                },
-                {
-                    "type": 0,
-                    "id": 237310
-                },
-                {
-                    "type": 0,
-                    "id": 292200
+                    "id": 320970
                 }
             ]
         },
@@ -235,11 +235,15 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 254590
+                    "id": 289950
                 },
                 {
                     "type": 0,
-                    "id": 246620
+                    "id": 305260
+                },
+                {
+                    "type": 0,
+                    "id": 313340
                 },
                 {
                     "type": 0,
@@ -247,11 +251,7 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
                 },
                 {
                     "type": 0,
-                    "id": 299340
-                },
-                {
-                    "type": 0,
-                    "id": 305260
+                    "id": 244850
                 }
             ]
         },
@@ -261,15 +261,11 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 264120
+                    "id": 255220
                 },
                 {
                     "type": 0,
-                    "id": 274880
-                },
-                {
-                    "type": 0,
-                    "id": 244210
+                    "id": 300380
                 },
                 {
                     "type": 0,
@@ -277,7 +273,11 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
                 },
                 {
                     "type": 0,
-                    "id": 257790
+                    "id": 264120
+                },
+                {
+                    "type": 0,
+                    "id": 244210
                 }
             ]
         },
@@ -291,7 +291,7 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
                 },
                 {
                     "type": 0,
-                    "id": 244210
+                    "id": 300380
                 },
                 {
                     "type": 0,
@@ -323,7 +323,7 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 262610
+                    "id": 224380
                 },
                 {
                     "type": 0,
@@ -331,7 +331,7 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
                 },
                 {
                     "type": 0,
-                    "id": 305280
+                    "id": 241790
                 },
                 {
                     "type": 0,
@@ -339,7 +339,7 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
                 },
                 {
                     "type": 0,
-                    "id": 279280
+                    "id": 305280
                 }
             ]
         },
@@ -353,11 +353,11 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
                 },
                 {
                     "type": 0,
-                    "id": 253370
+                    "id": 230780
                 },
                 {
                     "type": 0,
-                    "id": 230780
+                    "id": 253370
                 },
                 {
                     "type": 0,
@@ -371,11 +371,11 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 277210
+                    "id": 220960
                 },
                 {
                     "type": 0,
-                    "id": 220960
+                    "id": 277210
                 }
             ]
         },
@@ -385,11 +385,11 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 220980
+                    "id": 224380
                 },
                 {
                     "type": 0,
-                    "id": 224380
+                    "id": 220980
                 },
                 {
                     "type": 0,
@@ -403,23 +403,23 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
+                    "id": 223850
+                },
+                {
+                    "type": 0,
+                    "id": 253370
+                },
+                {
+                    "type": 0,
+                    "id": 227260
+                },
+                {
+                    "type": 0,
+                    "id": 269470
+                },
+                {
+                    "type": 0,
                     "id": 234820
-                },
-                {
-                    "type": 0,
-                    "id": 236890
-                },
-                {
-                    "type": 0,
-                    "id": 220980
-                },
-                {
-                    "type": 0,
-                    "id": 237370
-                },
-                {
-                    "type": 0,
-                    "id": 264020
                 }
             ]
         },
@@ -429,11 +429,7 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 267440
-                },
-                {
-                    "type": 0,
-                    "id": 288270
+                    "id": 200530
                 },
                 {
                     "type": 0,
@@ -441,11 +437,15 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
                 },
                 {
                     "type": 0,
-                    "id": 237370
+                    "id": 288270
                 },
                 {
                     "type": 0,
                     "id": 1840
+                },
+                {
+                    "type": 0,
+                    "id": 267440
                 }
             ]
         },
@@ -469,19 +469,19 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 239840
+                    "id": 265970
                 },
                 {
                     "type": 0,
-                    "id": 251890
-                },
-                {
-                    "type": 0,
-                    "id": 285900
+                    "id": 207140
                 },
                 {
                     "type": 0,
                     "id": 242760
+                },
+                {
+                    "type": 0,
+                    "id": 299340
                 },
                 {
                     "type": 0,
@@ -491,27 +491,27 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
         },
         {
             "id": "Controller support",
-            "name": "Controller Friendly",
+            "name": "Controller-Friendly",
             "items": [
                 {
                     "type": 0,
-                    "id": 1315610
+                    "id": 5164070
                 },
                 {
                     "type": 0,
-                    "id": 1672970
+                    "id": 3763720
                 },
                 {
                     "type": 0,
-                    "id": 1304690
+                    "id": 5113460
                 },
                 {
                     "type": 0,
-                    "id": 938860
+                    "id": 2680280
                 },
                 {
                     "type": 0,
-                    "id": 1681900
+                    "id": 3358360
                 }
             ]
         },
@@ -531,23 +531,23 @@ GET https://store.steampowered.com/api/getgenrelist/?cc=us&l=english
             "items": [
                 {
                     "type": 0,
-                    "id": 1758310
+                    "id": 4840710
                 },
                 {
                     "type": 0,
-                    "id": 1744690
+                    "id": 5329030
                 },
                 {
                     "type": 0,
-                    "id": 1735990
+                    "id": 5376310
                 },
                 {
                     "type": 0,
-                    "id": 1763430
+                    "id": 5359650
                 },
                 {
                     "type": 0,
-                    "id": 1761850
+                    "id": 5179290
                 }
             ]
         }

@@ -15,18 +15,18 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `sessionid` | string | Yes | `TODO` |
-> | `v` | string | No | `TODO` |
-> | `appids[]` | array | Yes | `TODO` |
-> | `steamid` | string | No | `TODO` |
+> | `sessionid` | string | Yes | The value of the `sessionid` cookie |
+> | `v` | string | No | Version, used for cache-control (any other key name would suffice too) |
+> | `appids[]` | array | Yes | Array of Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `steamid` | string | No | The 64-bit SteamID |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `apps[]` | array | `TODO` |
-> | `apps[].appid` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `apps[]` | array | The apps |
+> | `apps[].appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 > | `apps[].bypassed` | number | `TODO` |
 
 ## Example

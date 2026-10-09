@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -15,10 +15,10 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `appid` | number | `TODO` | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
-> | `feature` | string | `TODO` | `TODO` |
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
+> | `appid` | number | Yes | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `feature` | string | No | `TODO` |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
 > | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 
 ## Response
@@ -26,181 +26,59 @@
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
-> | `capsule` | string | `TODO` |
-> | `main_capsule` | string | `TODO` |
-> | `tiny_capsule` | string | `TODO` |
+> | `capsule` | string | URL of the capsule image |
+> | `main_capsule` | string | URL of the main capsule image |
+> | `tiny_capsule` | string | URL of the tiny capsule image |
 > | `capsule_link` | string | `TODO` |
-> | `item_id` | string | `TODO` |
-> | `icon_url` | string | `TODO` |
-> | `library_asset` | string | `TODO` |
-> | `tags[]` | array | `TODO` |
-> | `tags[].name` | string | `TODO` |
-> | `tags[].tagid` | number | `TODO` |
-> | `content_descriptors[]` | array | `TODO` |
-> | `available_windows` | boolean | `TODO` |
-> | `available_mac` | boolean | `TODO` |
-> | `available_linux` | boolean | `TODO` |
-> | `microtrailer` | string | `TODO` |
-> | `microtrailer_mp4` | string | `TODO` |
-> | `support_vrhmd` | boolean | `TODO` |
-> | `support_vrhmd_only` | boolean | `TODO` |
-> | `no_main_cap` | boolean | `TODO` |
-> | `creator_clan_ids[]` | array | `TODO` |
-> | `localized_langs[]` | array | `TODO` |
-> | `screenshot` | string | `TODO` |
-> | `screenshot_list[]` | array | `TODO` |
-> | `screenshot_list[].0` | string | `TODO` |
-> | `screenshot_list[].1` | string | `TODO` |
-> | `screenshot_list[].2` | string | `TODO` |
-> | `screenshot_list[].3` | string | `TODO` |
-> | `screenshot_list[].4` | string | `TODO` |
-> | `screenshot_list[].5` | string | `TODO` |
-> | `screenshot_list[].6` | string | `TODO` |
-> | `screenshot_list[].7` | string | `TODO` |
-> | `screenshot_list[].8` | string | `TODO` |
-> | `screenshot_list[].9` | string | `TODO` |
-> | `screenshot_list[].10` | string | `TODO` |
-> | `screenshot_list[].11` | string | `TODO` |
-> | `screenshot_list[].12` | string | `TODO` |
-> | `screenshot_list[].13` | string | `TODO` |
-> | `screenshot_list[].14` | string | `TODO` |
-> | `screenshot_list[].15` | string | `TODO` |
-> | `screenshot_list[].16` | string | `TODO` |
-> | `screenshot_list[].17` | string | `TODO` |
-> | `screenshot_list[].18` | string | `TODO` |
-> | `screenshot_list[].19` | string | `TODO` |
-> | `screenshot_list[].20` | string | `TODO` |
-> | `screenshot_list[].21` | string | `TODO` |
-> | `screenshot_list[].22` | string | `TODO` |
-> | `screenshot_list[].23` | string | `TODO` |
-> | `screenshot_list[].24` | string | `TODO` |
-> | `screenshot_list[].25` | string | `TODO` |
-> | `screenshot_list[].26` | string | `TODO` |
-> | `screenshot_list[].27` | string | `TODO` |
-> | `screenshot_list[].28` | string | `TODO` |
-> | `screenshot_list[].29` | string | `TODO` |
-> | `screenshot_list[].30` | string | `TODO` |
-> | `screenshot_list[].31` | string | `TODO` |
-> | `screenshot_list[].32` | string | `TODO` |
-> | `screenshot_list[].33` | string | `TODO` |
-> | `screenshot_list[].34` | string | `TODO` |
-> | `screenshot_list[].35` | string | `TODO` |
-> | `screenshot_list[].36` | string | `TODO` |
-> | `screenshot_list[].37` | string | `TODO` |
-> | `screenshot_list[].38` | string | `TODO` |
-> | `screenshot_list[].39` | string | `TODO` |
-> | `screenshot_list[].40` | string | `TODO` |
-> | `screenshot_list[].41` | string | `TODO` |
-> | `screenshot_list[].42` | string | `TODO` |
-> | `screenshot_list[].43` | string | `TODO` |
-> | `screenshot_list[].44` | string | `TODO` |
-> | `screenshot_list[].45` | string | `TODO` |
-> | `screenshot_list[].46` | string | `TODO` |
-> | `screenshot_list[].47` | string | `TODO` |
-> | `screenshot_list[].48` | string | `TODO` |
-> | `screenshot_list[].49` | string | `TODO` |
-> | `screenshot_list[].50` | string | `TODO` |
-> | `screenshot_list[].51` | string | `TODO` |
-> | `screenshot_list[].52` | string | `TODO` |
-> | `screenshot_list[].53` | string | `TODO` |
-> | `screenshot_list[].54` | string | `TODO` |
-> | `screenshot_list[].55` | string | `TODO` |
-> | `screenshot_list[].56` | string | `TODO` |
-> | `screenshot_list[].57` | string | `TODO` |
-> | `screenshot_list[].58` | string | `TODO` |
-> | `screenshot_list[].59` | string | `TODO` |
-> | `screenshot_list[].60` | string | `TODO` |
-> | `screenshot_list[].61` | string | `TODO` |
-> | `screenshot_list[].62` | string | `TODO` |
-> | `screenshot_list[].63` | string | `TODO` |
-> | `screenshot_list[].64` | string | `TODO` |
-> | `screenshot_list[].65` | string | `TODO` |
-> | `screenshot_list[].66` | string | `TODO` |
-> | `screenshot_list[].67` | string | `TODO` |
-> | `screenshot_list[].68` | string | `TODO` |
-> | `screenshot_list[].69` | string | `TODO` |
-> | `screenshot_list[].70` | string | `TODO` |
-> | `screenshot_list[].71` | string | `TODO` |
-> | `screenshot_list[].72` | string | `TODO` |
-> | `screenshot_list[].73` | string | `TODO` |
-> | `screenshot_list[].74` | string | `TODO` |
-> | `screenshot_list[].75` | string | `TODO` |
-> | `screenshot_list[].76` | string | `TODO` |
-> | `screenshot_list[].77` | string | `TODO` |
-> | `screenshot_list[].78` | string | `TODO` |
-> | `screenshot_list[].79` | string | `TODO` |
-> | `screenshot_list[].80` | string | `TODO` |
-> | `screenshot_list[].81` | string | `TODO` |
-> | `screenshot_list[].82` | string | `TODO` |
-> | `screenshot_list[].83` | string | `TODO` |
-> | `screenshot_list[].84` | string | `TODO` |
-> | `screenshot_list[].85` | string | `TODO` |
-> | `screenshot_list[].86` | string | `TODO` |
-> | `screenshot_list[].87` | string | `TODO` |
-> | `screenshot_list[].88` | string | `TODO` |
-> | `screenshot_list[].89` | string | `TODO` |
-> | `screenshot_list[].90` | string | `TODO` |
-> | `screenshot_list[].91` | string | `TODO` |
-> | `screenshot_list[].92` | string | `TODO` |
-> | `screenshot_list[].93` | string | `TODO` |
-> | `screenshot_list[].94` | string | `TODO` |
-> | `screenshot_list[].95` | string | `TODO` |
-> | `screenshot_list[].96` | string | `TODO` |
-> | `screenshot_list[].97` | string | `TODO` |
-> | `screenshot_list[].98` | string | `TODO` |
-> | `screenshot_list[].99` | string | `TODO` |
-> | `screenshot_list[].100` | string | `TODO` |
-> | `screenshot_list[].101` | string | `TODO` |
-> | `screenshot_list[].102` | string | `TODO` |
-> | `screenshot_list[].103` | string | `TODO` |
-> | `screenshot_list[].104` | string | `TODO` |
-> | `screenshot_list[].105` | string | `TODO` |
-> | `screenshot_list[].106` | string | `TODO` |
-> | `screenshot_list[].107` | string | `TODO` |
-> | `screenshot_list[].108` | string | `TODO` |
-> | `screenshot_list[].109` | string | `TODO` |
-> | `screenshot_list[].110` | string | `TODO` |
-> | `screenshot_list[].111` | string | `TODO` |
-> | `screenshot_list[].112` | string | `TODO` |
-> | `screenshot_list[].113` | string | `TODO` |
-> | `screenshot_list[].114` | string | `TODO` |
-> | `screenshot_list[].115` | string | `TODO` |
-> | `screenshot_list[].116` | string | `TODO` |
-> | `screenshot_list[].117` | string | `TODO` |
-> | `screenshot_list[].118` | string | `TODO` |
-> | `screenshot_list[].119` | string | `TODO` |
-> | `screenshot_list[].120` | string | `TODO` |
-> | `screenshot_list[].121` | string | `TODO` |
-> | `screenshot_list[].122` | string | `TODO` |
-> | `screenshot_list[].123` | string | `TODO` |
-> | `screenshot_list[].124` | string | `TODO` |
-> | `screenshot_list[].125` | string | `TODO` |
-> | `screenshot_list[].126` | string | `TODO` |
+> | `item_id` | string | The item ID |
+> | `icon_url` | string | URL of the icon |
+> | `library_asset` | string | URL of the library asset |
+> | `tags[]` | array | The tags |
+> | `tags[].name` | string | The name |
+> | `tags[].tagid` | number | The tag ID |
+> | `content_descriptors[]` | array | The content descriptors |
+> | `available_windows` | boolean | Whether it is available on Windows |
+> | `available_mac` | boolean | Whether it is available on macOS |
+> | `available_linux` | boolean | Whether it is available on Linux |
+> | `microtrailer` | string | URL of the micro trailer |
+> | `microtrailer_mp4` | string | URL of the micro trailer (MP4) |
+> | `support_vrhmd` | boolean | Whether it supports VR headsets |
+> | `support_vrhmd_only` | boolean | Whether it only supports VR headsets |
+> | `no_main_cap` | boolean | Whether the main capsule is missing |
+> | `creator_clan_ids[]` | array | The account IDs of the creator groups |
+> | `localized_langs[]` | array | The localized languages |
+> | `screenshot` | string | URL of the screenshot |
+> | `screenshot_list[]` | array | The list of screenshots |
 > | `age_safe_screenshot` | boolean | `TODO` |
-> | `subid` | number | `TODO` |
-> | `price` | string | `TODO` |
-> | `discount_percent` | number | `TODO` |
-> | `app_to_run` | number | `TODO` |
-> | `cart_url` | string | `TODO` |
-> | `add_to_cart_url` | string | `TODO` |
-> | `is_free` | boolean | `TODO` |
-> | `required_age` | number | `TODO` |
-> | `languages[]` | array | `TODO` |
-> | `languages[].language` | string | `TODO` |
+> | `subid` | number | The subscription ID |
+> | `price` | string | The price |
+> | `discount_percent` | number | The discount percentage |
+> | `app_to_run` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) to launch |
+> | `cart_url` | string | The cart URL |
+> | `add_to_cart_url` | string | The add-to-cart URL |
+> | `is_free` | boolean | Whether the app is free |
+> | `required_age` | number | The required age |
+> | `languages[]` | array | The languages |
+> | `languages[].language` | string | Language |
 > | `languages[].interface` | boolean | `TODO` |
-> | `button_action` | string | `TODO` |
-> | `success` | number | `TODO` |
-> | `title` | string | `TODO` |
-> | `release` | string | `TODO` |
-> | `rt_release_date` | number | `TODO` |
-> | `coming_soon` | boolean | `TODO` |
+> | `button_action` | string | The button action |
+> | `success` | number | Whether the request was successful |
+> | `title` | string | The title |
+> | `release` | string | The release date (formatted) |
+> | `rt_release_date` | number | Unix timestamp of the release date |
+> | `coming_soon` | boolean | `true` if unreleased, `false` if released |
 > | `library_asset_setup_complete` | boolean | `TODO` |
 > | `social[]` | array | `TODO` |
 > | `creator_list[]` | array | `TODO` |
-> | `creator_list[].name` | string | `TODO` |
-> | `creator_list[].clan_account_id` | number | `TODO` |
-> | `creator_list[].type` | string | `TODO` |
-> | `creator_list[].hidden` | boolean | `TODO` |
+> | `creator_list[].name` | string | The name |
+> | `creator_list[].clan_account_id` | number | The 32-bit account ID of the group |
+> | `creator_list[].type` | string | The type |
+> | `creator_list[].hidden` | boolean | Whether it is hidden |
+
+> ### 404 Not Found
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `success` | number | Whether the request was successful |
 
 ## Example
 ```

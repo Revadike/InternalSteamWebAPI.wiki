@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -15,24 +15,24 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
-> | `realm` | string | `TODO` | `TODO` |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
+> | `realm` | string | No | `TODO` |
 > | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
-> | `f` | string | `TODO` | `TODO` |
-> | `term` | string | `TODO` | `TODO` |
-> | `require_type` | string | `TODO` | `TODO` |
+> | `f` | string | No | `TODO` |
+> | `term` | string | Yes | The search term |
+> | `require_type` | string | No | `TODO` |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `[]` | array | `TODO` |
-> | `[]id` | string | `TODO` |
-> | `[]type` | string | `TODO` |
-> | `[]name` | string | `TODO` |
-> | `[]price` | string | `TODO` |
-> | `[]img` | string | `TODO` |
+> | `[]` | array | The items |
+> | `[]id` | string | The unique identifier |
+> | `[]type` | string | The type |
+> | `[]name` | string | The name |
+> | `[]price` | string | The price |
+> | `[]img` | string | URL of the image |
 
 ## Example
 ```
@@ -44,8 +44,17 @@ GET https://store.steampowered.com/search/suggest?cc=US&l=english&realm=1&origin
         "id": "440",
         "type": "game",
         "name": "Team Fortress 2",
-        "price": "Free to Play",
-        "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/440/capsule_sm_120.jpg?t=1592263852"
+        "price": "Free To Play",
+        "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/440/capsule_sm_120.jpg?t=1757348372",
+        "small_cap": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/440/capsule_231x87.jpg?t=1757348372"
+    },
+    {
+        "id": "4158610",
+        "type": "game",
+        "name": "TFC2: The Fertile Crescent 2 - Collapse of The Bronze Age",
+        "price": "$17.99",
+        "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4158610/9d978abe58269820c7f4d7eb7ba4106580b961f1/capsule_sm_120.jpg?t=1790696091",
+        "small_cap": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4158610/9d978abe58269820c7f4d7eb7ba4106580b961f1/capsule_231x87.jpg?t=1790696091"
     }
 ]
 ```

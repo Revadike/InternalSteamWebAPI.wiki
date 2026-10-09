@@ -43,17 +43,13 @@ GET https://store.steampowered.com/api/libraryappdetails/?appid=730
 {
     "status": 1,
     "appid": "730",
-    "name": "Counter-Strike: Global Offensive",
-    "strFullDescription": "Counter-Strike: Global Offensive (CS: GO) expands upon the team-based action gameplay that it pioneered when it was launched 19 years ago.\r\n\r\nCS: GO features new maps, characters, weapons, and game modes, and delivers updated versions of the classic CS content (de_dust2, etc.).\r\n\r\n&quot;Counter-Strike took the gaming industry by surprise when the unlikely MOD became the most played online PC action game in the world almost immediately after its release in August 1999,&quot; said Doug Lombardi at Valve. &quot;For the past 12 years, it has continued to be one of the most-played games in the world, headline competitive gaming tournaments and selling over 25 million units worldwide across the franchise. CS: GO promises to expand on CS' award-winning gameplay and deliver it to gamers on the PC as well as the next gen consoles and the Mac.&quot;",
-    "strSnippet": "Counter-Strike: Global Offensive (CS: GO) expands upon the team-based action gameplay that it pioneered when it was launched 19 years ago. CS: GO features new maps, characters, weapons, and game modes, and delivers updated versions of the classic CS content (de_dust2, etc.).",
+    "name": "Counter-Strike 2",
+    "strFullDescription": "[p][img width=\"1194\" height=\"78\"]https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/extras/87184cdf8045cdc8b7a83be42802e634.avif?t=1789251637[/img][/p][p]  [/p][p]For over two decades, Counter Strike has offered an elite competitive experience, one shaped by millions of players from across the globe. And now the next chapter in the CS story is about to begin. This is Counter Strike 2.  \r\n[/p][p]\r\n[/p][p]A free upgrade to CS:GO, Counter Strike 2 marks the largest technical leap in Counter Strike’s history. Built on the Source 2 engine, Counter Strike 2 is modernized with realistic physically-based rendering, state of the art networking, and upgraded Community Workshop tools.  \r\n[/p][p]\r\n[/p][p]In addition to the classic objective-focused gameplay that Counter Strike pioneered in 1999, Counter Strike 2 features: \r\n[/p][p]\r\n[/p][list][*][p]All-new CS Ratings with the updated Premier mode\r\n[/p][/*][*][p]Global and Regional leaderboards\r\n[/p][/*][*][p]Upgraded and overhauled maps\r\n[/p][/*][*][p]Game-changing dynamic smoke grenades\r\n[/p][/*][*][p]Tick-rate-independent gameplay\r\n[/p][/*][*][p]Redesigned visual effects and audio\r\n[/p][/*][*][p]All items from CS:GO moving forward to CS2[/p][/*][/list]",
+    "strSnippet": "For over two decades, Counter-Strike has offered an elite competitive experience, one shaped by millions of players from across the globe. And now the next chapter in the CS story is about to begin. This is Counter-Strike 2.",
     "rgDevelopers": [
         {
             "name": "Valve",
             "url": "https://store.steampowered.com/developer/valve"
-        },
-        {
-            "name": "Hidden Path Entertainment",
-            "url": null
         }
     ],
     "rgPublishers": [

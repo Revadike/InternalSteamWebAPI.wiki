@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -15,14 +15,14 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `type` | string | `TODO` | `TODO` |
-> | `language` | string | `TODO` | `TODO` |
-> | `v` | string | `TODO` | `TODO` |
+> | `type` | string | No | The type |
+> | `language` | string | No | Language |
+> | `v` | string | No | Version, used for cache-control (any other key name would suffice too) |
 > | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
 
 ## Response
 > ### 200 OK
-> `TODO`
+> Returns a plain-text list of regular expressions (one per line) that match the filtered words.
 
 ## Example
 ```

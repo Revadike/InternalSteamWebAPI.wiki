@@ -15,23 +15,23 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `currency` | string | `TODO` |
-> | `country_code` | string | `TODO` |
-> | `alternate_min_amount` | boolean | `TODO` |
-> | `amounts[]` | array | `TODO` |
-> | `related_trans_type` | boolean | `TODO` |
-> | `related_trainsid` | boolean | `TODO` |
-> | `user_wallet` | object | `TODO` |
-> | `user_wallet.amount` | string | `TODO` |
-> | `user_wallet.currency` | string | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `currency` | string | The currency code |
+> | `country_code` | string | The country code |
+> | `alternate_min_amount` | boolean | Whether an alternate minimum amount is used |
+> | `amounts[]` | array | The amounts |
+> | `related_trans_type` | boolean | The related transaction type |
+> | `related_trainsid` | boolean | The related transaction ID |
+> | `user_wallet` | object | The user's wallet |
+> | `user_wallet.amount` | string | The amount |
+> | `user_wallet.currency` | string | The currency code |
 
 ## Example
 ```
@@ -53,7 +53,7 @@ GET https://store.steampowered.com/api/getfundwalletinfo/?cc=nl&l=english
     "related_trans_type": false,
     "related_trainsid": false,
     "user_wallet": {
-        "amount": "881",
+        "amount": "99999999999",
         "currency": "EUR"
     }
 }

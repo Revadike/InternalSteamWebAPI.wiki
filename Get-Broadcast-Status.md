@@ -15,37 +15,37 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `steamid` | string | `TODO` | `TODO` |
-> | `broadcastid` | string | `TODO` | `TODO` |
-> | `viewertoken` | string | `TODO` | `TODO` |
-> | `watchlocation` | string | `TODO` | `TODO` |
-> | `sessionid` | string | `TODO` | `TODO` |
+> | `steamid` | string | Yes | The 64-bit SteamID |
+> | `broadcastid` | string | No | The broadcast ID |
+> | `viewertoken` | string | No | `TODO` |
+> | `watchlocation` | string | No | `TODO` |
+> | `sessionid` | string | Yes | The value of the `sessionid` cookie |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | string | `TODO` |
+> | `success` | string | Whether the request was successful |
 > | `retry` | number | `TODO` |
-> | `broadcastid` | string | `TODO` |
-> | `eresult` | number | `TODO` |
-> | `url` | string | `TODO` |
+> | `broadcastid` | string | The broadcast ID |
+> | `eresult` | number | The Steam result code |
+> | `url` | string | The URL |
 > | `viewertoken` | string | `TODO` |
 > | `hls_url` | string | `TODO` |
 > | `heartbeat_interval` | number | `TODO` |
-> | `is_rtmp` | number | `TODO` |
-> | `title` | string | `TODO` |
+> | `is_rtmp` | number | Whether the broadcast is RTMP |
+> | `title` | string | The title |
 > | `num_viewers` | number | `TODO` |
 > | `is_webrtc` | object | `TODO` |
 > | `webrtc_session_id` | object | `TODO` |
 > | `webrtc_offer_sdp` | object | `TODO` |
 > | `webrtc_turn_server` | object | `TODO` |
-> | `is_replay` | number | `TODO` |
-> | `cdn_auth_url_parameters` | object | `TODO` |
+> | `is_replay` | number | Whether the broadcast is a replay |
+> | `cdn_auth_url_parameters` | object | The CDN auth URL parameters |
 
 ## Example
 ```
-GET https://steamcommunity.com/broadcast/getbroadcastmpd/?steamid=76561198822648080&broadcastid=0&viewertoken=0&watchlocation=5&sessionid=a0b1c2d3e4f5g6h7i8j9
+GET https://steamcommunity.com/broadcast/getbroadcastmpd/?steamid=76561198822648080&broadcastid=0&viewertoken=0&watchlocation=5&sessionid=a0b1c2d3e4f5g6h7i8j9klmn
 ```
 ```json
 {

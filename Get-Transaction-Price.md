@@ -15,17 +15,23 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
-> | `transid` | string | `TODO` | `TODO` |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
+> | `transid` | string | Yes | The transaction ID |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `purchaseresultdetail` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `purchaseresultdetail` | number | The purchase result detail code |
 > | `ssa_last_updated` | string | `TODO` |
+
+> ### 403 Forbidden
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `success` | boolean | Whether the request was successful |
+> | `error` | string | The error message |
 
 ## Example
 ```

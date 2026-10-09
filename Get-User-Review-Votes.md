@@ -15,13 +15,13 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `recommendationids[0]` | string | `TODO` | `TODO` |
+> | `recommendationids[0]` | string | No | `TODO` |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
 > | `votes[]` | array | `TODO` |
 > | `votes[].recommendationid` | string | `TODO` |
 > | `votes[].voted_up` | number | `TODO` |

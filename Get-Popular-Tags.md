@@ -21,9 +21,9 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `[]` | array | `TODO` |
-> | `[]tagid` | number | `TODO` |
-> | `[]name` | string | `TODO` |
+> | `[]` | array | The items |
+> | `[]tagid` | number | The tag ID |
+> | `[]name` | string | The name |
 
 ## Example
 ```
@@ -48,6 +48,10 @@ GET https://store.steampowered.com/tagdata/populartags/english
         "name": "Casual"
     },
     {
+        "tagid": 4182,
+        "name": "Singleplayer"
+    },
+    {
         "tagid": 599,
         "name": "Simulation"
     },
@@ -60,8 +64,12 @@ GET https://store.steampowered.com/tagdata/populartags/english
         "name": "Strategy"
     },
     {
-        "tagid": 4182,
-        "name": "Singleplayer"
+        "tagid": 3871,
+        "name": "2D"
+    },
+    {
+        "tagid": 4191,
+        "name": "3D"
     },
     {
         "tagid": 493,
@@ -72,112 +80,52 @@ GET https://store.steampowered.com/tagdata/populartags/english
         "name": "Free to Play"
     },
     {
-        "tagid": 3871,
-        "name": "2D"
-    },
-    {
         "tagid": 4166,
         "name": "Atmospheric"
-    },
-    {
-        "tagid": 128,
-        "name": "Massively Multiplayer"
-    },
-    {
-        "tagid": 4191,
-        "name": "3D"
-    },
-    {
-        "tagid": 4667,
-        "name": "Violent"
-    },
-    {
-        "tagid": 701,
-        "name": "Sports"
-    },
-    {
-        "tagid": 3859,
-        "name": "Multiplayer"
     },
     {
         "tagid": 1742,
         "name": "Story Rich"
     },
     {
-        "tagid": 1664,
-        "name": "Puzzle"
-    },
-    {
-        "tagid": 1684,
-        "name": "Fantasy"
-    },
-    {
-        "tagid": 3964,
-        "name": "Pixel Graphics"
-    },
-    {
         "tagid": 4305,
         "name": "Colorful"
-    },
-    {
-        "tagid": 699,
-        "name": "Racing"
     },
     {
         "tagid": 3834,
         "name": "Exploration"
     },
     {
-        "tagid": 6650,
-        "name": "Nudity"
+        "tagid": 1684,
+        "name": "Fantasy"
+    },
+    {
+        "tagid": 3859,
+        "name": "Multiplayer"
     },
     {
         "tagid": 4726,
         "name": "Cute"
     },
     {
-        "tagid": 12095,
-        "name": "Sexual Content"
-    },
-    {
-        "tagid": 4345,
-        "name": "Gore"
+        "tagid": 3964,
+        "name": "Pixel Graphics"
     },
     {
         "tagid": 3839,
         "name": "First-Person"
     },
     {
-        "tagid": 4085,
-        "name": "Anime"
+        "tagid": 3993,
+        "name": "Combat"
     },
     {
-        "tagid": 4136,
-        "name": "Funny"
+        "tagid": 1664,
+        "name": "Puzzle"
     },
     {
-        "tagid": 3942,
-        "name": "Sci-fi"
-    },
-    {
-        "tagid": 1773,
-        "name": "Arcade"
-    },
-    {
-        "tagid": 1774,
-        "name": "Shooter"
-    },
-    {
-        "tagid": 1667,
-        "name": "Horror"
-    },
-    {
-        "tagid": 5350,
-        "name": "Family Friendly"
-    },
-    {
-        "tagid": 4004,
-        "name": "Retro"
+        "tagid": 4252,
+        "name": "Stylized"
     },
     {
         "tagid": 1654,
@@ -188,76 +136,88 @@ GET https://store.steampowered.com/tagdata/populartags/english
         "name": "Action-Adventure"
     },
     {
-        "tagid": 1695,
-        "name": "Open World"
+        "tagid": 4136,
+        "name": "Funny"
     },
     {
-        "tagid": 3993,
-        "name": "Combat"
+        "tagid": 1773,
+        "name": "Arcade"
     },
     {
-        "tagid": 1625,
-        "name": "Platformer"
+        "tagid": 7481,
+        "name": "Controller"
+    },
+    {
+        "tagid": 6730,
+        "name": "PvE"
+    },
+    {
+        "tagid": 4085,
+        "name": "Anime"
+    },
+    {
+        "tagid": 1667,
+        "name": "Horror"
     },
     {
         "tagid": 1685,
         "name": "Co-op"
     },
     {
-        "tagid": 1756,
-        "name": "Great Soundtrack"
+        "tagid": 3942,
+        "name": "Sci-fi"
     },
     {
-        "tagid": 7208,
-        "name": "Female Protagonist"
-    },
-    {
-        "tagid": 1662,
-        "name": "Survival"
-    },
-    {
-        "tagid": 1697,
-        "name": "Third Person"
-    },
-    {
-        "tagid": 4026,
-        "name": "Difficult"
-    },
-    {
-        "tagid": 21978,
-        "name": "VR"
-    },
-    {
-        "tagid": 1719,
-        "name": "Comedy"
-    },
-    {
-        "tagid": 4252,
-        "name": "Stylized"
-    },
-    {
-        "tagid": 1775,
-        "name": "PvP"
-    },
-    {
-        "tagid": 3916,
-        "name": "Old School"
-    },
-    {
-        "tagid": 1663,
-        "name": "FPS"
+        "tagid": 701,
+        "name": "Sports"
     },
     {
         "tagid": 6426,
         "name": "Choices Matter"
     },
     {
-        "tagid": 3799,
-        "name": "Visual Novel"
+        "tagid": 1697,
+        "name": "Third Person"
     },
     {
-        "tagid": 7481,
-        "name": "Controller"
+        "tagid": 4791,
+        "name": "Top-Down"
+    },
+    {
+        "tagid": 128,
+        "name": "Massively Multiplayer"
+    },
+    {
+        "tagid": 4004,
+        "name": "Retro"
+    },
+    {
+        "tagid": 5350,
+        "name": "Family Friendly"
+    },
+    {
+        "tagid": 4667,
+        "name": "Violent"
+    },
+    {
+        "tagid": 1774,
+        "name": "Shooter"
+    },
+    {
+        "tagid": 7208,
+        "name": "Female Protagonist"
+    },
+    {
+        "tagid": 1775,
+        "name": "PvP"
+    },
+    {
+        "tagid": 4342,
+        "name": "Dark"
+    },
+    {
+        "tagid": 12095,
+        "name": "Sexual Content"
     },
     {
         "tagid": 4175,
@@ -268,88 +228,212 @@ GET https://store.steampowered.com/tagdata/populartags/english
         "name": "Online Co-Op"
     },
     {
-        "tagid": 3968,
-        "name": "Physics"
-    },
-    {
-        "tagid": 4791,
-        "name": "Top-Down"
-    },
-    {
-        "tagid": 4342,
-        "name": "Dark"
-    },
-    {
-        "tagid": 4747,
-        "name": "Character Customization"
-    },
-    {
         "tagid": 5716,
         "name": "Mystery"
-    },
-    {
-        "tagid": 4195,
-        "name": "Cartoony"
-    },
-    {
-        "tagid": 3810,
-        "name": "Sandbox"
     },
     {
         "tagid": 6971,
         "name": "Multiple Endings"
     },
     {
-        "tagid": 1721,
-        "name": "Psychological Horror"
+        "tagid": 699,
+        "name": "Racing"
     },
     {
-        "tagid": 5379,
-        "name": "2D Platformer"
-    },
-    {
-        "tagid": 6730,
-        "name": "PvE"
-    },
-    {
-        "tagid": 1708,
-        "name": "Tactical"
-    },
-    {
-        "tagid": 4255,
-        "name": "Shoot 'Em Up"
+        "tagid": 4747,
+        "name": "Character Customization"
     },
     {
         "tagid": 7250,
         "name": "Linear"
     },
     {
-        "tagid": 4094,
-        "name": "Minimalist"
+        "tagid": 1662,
+        "name": "Survival"
     },
     {
-        "tagid": 84,
-        "name": "Design & Illustration"
+        "tagid": 1695,
+        "name": "Open World"
     },
     {
-        "tagid": 1755,
-        "name": "Space"
+        "tagid": 3968,
+        "name": "Physics"
     },
     {
-        "tagid": 1643,
-        "name": "Building"
+        "tagid": 6650,
+        "name": "Nudity"
+    },
+    {
+        "tagid": 1719,
+        "name": "Comedy"
+    },
+    {
+        "tagid": 4195,
+        "name": "Cartoony"
+    },
+    {
+        "tagid": 3799,
+        "name": "Visual Novel"
+    },
+    {
+        "tagid": 1721,
+        "name": "Psychological Horror"
+    },
+    {
+        "tagid": 1716,
+        "name": "Roguelike"
+    },
+    {
+        "tagid": 4345,
+        "name": "Gore"
+    },
+    {
+        "tagid": 1625,
+        "name": "Platformer"
     },
     {
         "tagid": 4057,
         "name": "Magic"
     },
     {
-        "tagid": 1698,
-        "name": "Point & Click"
+        "tagid": 3959,
+        "name": "Roguelite"
+    },
+    {
+        "tagid": 8945,
+        "name": "Resource Management"
+    },
+    {
+        "tagid": 12472,
+        "name": "Management"
+    },
+    {
+        "tagid": 5379,
+        "name": "2D Platformer"
+    },
+    {
+        "tagid": 3810,
+        "name": "Sandbox"
+    },
+    {
+        "tagid": 1708,
+        "name": "Tactical"
+    },
+    {
+        "tagid": 3916,
+        "name": "Old School"
+    },
+    {
+        "tagid": 4172,
+        "name": "Medieval"
+    },
+    {
+        "tagid": 6815,
+        "name": "Hand-drawn"
+    },
+    {
+        "tagid": 1663,
+        "name": "FPS"
+    },
+    {
+        "tagid": 4094,
+        "name": "Minimalist"
+    },
+    {
+        "tagid": 9204,
+        "name": "Immersive Sim"
+    },
+    {
+        "tagid": 4231,
+        "name": "Action RPG"
+    },
+    {
+        "tagid": 4325,
+        "name": "Turn-Based Combat"
+    },
+    {
+        "tagid": 1702,
+        "name": "Crafting"
+    },
+    {
+        "tagid": 1741,
+        "name": "Turn-Based Strategy"
+    },
+    {
+        "tagid": 1643,
+        "name": "Building"
     },
     {
         "tagid": 4295,
         "name": "Futuristic"
+    },
+    {
+        "tagid": 1698,
+        "name": "Point & Click"
+    },
+    {
+        "tagid": 4604,
+        "name": "Dark Fantasy"
+    },
+    {
+        "tagid": 5608,
+        "name": "Emotional"
+    },
+    {
+        "tagid": 5125,
+        "name": "Procedural Generation"
+    },
+    {
+        "tagid": 42804,
+        "name": "Action Roguelike"
+    },
+    {
+        "tagid": 4562,
+        "name": "Cartoon"
+    },
+    {
+        "tagid": 1755,
+        "name": "Space"
+    },
+    {
+        "tagid": 4026,
+        "name": "Difficult"
+    },
+    {
+        "tagid": 5395,
+        "name": "3D Platformer"
+    },
+    {
+        "tagid": 11014,
+        "name": "Interactive Fiction"
+    },
+    {
+        "tagid": 30358,
+        "name": "Nature"
+    },
+    {
+        "tagid": 4947,
+        "name": "Romance"
+    },
+    {
+        "tagid": 6129,
+        "name": "Logic"
+    },
+    {
+        "tagid": 4486,
+        "name": "Choose Your Own Adventure"
+    },
+    {
+        "tagid": 14139,
+        "name": "Turn-Based Tactics"
+    },
+    {
+        "tagid": 3978,
+        "name": "Survival Horror"
+    },
+    {
+        "tagid": 560542,
+        "name": "Incremental"
     },
     {
         "tagid": 87,
@@ -360,508 +444,328 @@ GET https://store.steampowered.com/tagdata/populartags/english
         "name": "Local Multiplayer"
     },
     {
-        "tagid": 4231,
-        "name": "Action RPG"
-    },
-    {
-        "tagid": 4172,
-        "name": "Medieval"
-    },
-    {
-        "tagid": 12472,
-        "name": "Management"
-    },
-    {
-        "tagid": 6815,
-        "name": "Hand-drawn"
-    },
-    {
-        "tagid": 1702,
-        "name": "Crafting"
-    },
-    {
-        "tagid": 7743,
-        "name": "1980s"
-    },
-    {
-        "tagid": 3798,
-        "name": "Side Scroller"
-    },
-    {
-        "tagid": 1036,
-        "name": "Education"
-    },
-    {
-        "tagid": 4562,
-        "name": "Cartoon"
-    },
-    {
-        "tagid": 5125,
-        "name": "Procedural Generation"
-    },
-    {
-        "tagid": 1677,
-        "name": "Turn-Based"
-    },
-    {
-        "tagid": 5537,
-        "name": "Puzzle Platformer"
-    },
-    {
-        "tagid": 5611,
-        "name": "Mature"
-    },
-    {
-        "tagid": 8945,
-        "name": "Resource Management"
-    },
-    {
-        "tagid": 4711,
-        "name": "Replay Value"
-    },
-    {
-        "tagid": 3978,
-        "name": "Survival Horror"
-    },
-    {
-        "tagid": 6129,
-        "name": "Logic"
-    },
-    {
-        "tagid": 5984,
-        "name": "Drama"
-    },
-    {
-        "tagid": 1678,
-        "name": "War"
-    },
-    {
-        "tagid": 1659,
-        "name": "Zombies"
-    },
-    {
-        "tagid": 1716,
-        "name": "Roguelike"
-    },
-    {
-        "tagid": 4325,
-        "name": "Turn-Based Combat"
-    },
-    {
-        "tagid": 4604,
-        "name": "Dark Fantasy"
-    },
-    {
-        "tagid": 1741,
-        "name": "Turn-Based Strategy"
-    },
-    {
-        "tagid": 3841,
-        "name": "Local Co-Op"
-    },
-    {
-        "tagid": 5395,
-        "name": "3D Platformer"
-    },
-    {
-        "tagid": 1646,
-        "name": "Hack and Slash"
-    },
-    {
-        "tagid": 4947,
-        "name": "Romance"
-    },
-    {
-        "tagid": 4486,
-        "name": "Choose Your Own Adventure"
-    },
-    {
-        "tagid": 3835,
-        "name": "Post-apocalyptic"
-    },
-    {
         "tagid": 7332,
         "name": "Base Building"
-    },
-    {
-        "tagid": 3959,
-        "name": "Roguelite"
-    },
-    {
-        "tagid": 14139,
-        "name": "Turn-Based Tactics"
-    },
-    {
-        "tagid": 3987,
-        "name": "Historical"
-    },
-    {
-        "tagid": 9551,
-        "name": "Dating Sim"
-    },
-    {
-        "tagid": 11014,
-        "name": "Interactive Fiction"
-    },
-    {
-        "tagid": 4434,
-        "name": "JRPG"
-    },
-    {
-        "tagid": 1738,
-        "name": "Hidden Object"
-    },
-    {
-        "tagid": 1687,
-        "name": "Stealth"
-    },
-    {
-        "tagid": 10397,
-        "name": "Memes"
-    },
-    {
-        "tagid": 1710,
-        "name": "Surreal"
-    },
-    {
-        "tagid": 5900,
-        "name": "Walking Simulator"
-    },
-    {
-        "tagid": 5608,
-        "name": "Emotional"
-    },
-    {
-        "tagid": 5094,
-        "name": "Narration"
-    },
-    {
-        "tagid": 10695,
-        "name": "Party-Based RPG"
-    },
-    {
-        "tagid": 17389,
-        "name": "Tabletop"
-    },
-    {
-        "tagid": 1038,
-        "name": "Web Publishing"
-    },
-    {
-        "tagid": 1720,
-        "name": "Dungeon Crawler"
-    },
-    {
-        "tagid": 9130,
-        "name": "Hentai"
-    },
-    {
-        "tagid": 30358,
-        "name": "Nature"
-    },
-    {
-        "tagid": 9204,
-        "name": "Immersive Sim"
-    },
-    {
-        "tagid": 5154,
-        "name": "Score Attack"
     },
     {
         "tagid": 6691,
         "name": "1990's"
     },
     {
-        "tagid": 4168,
-        "name": "Military"
+        "tagid": 9130,
+        "name": "Hentai"
+    },
+    {
+        "tagid": 1710,
+        "name": "Surreal"
+    },
+    {
+        "tagid": 1646,
+        "name": "Hack and Slash"
+    },
+    {
+        "tagid": 1738,
+        "name": "Hidden Object"
+    },
+    {
+        "tagid": 9551,
+        "name": "Dating Sim"
     },
     {
         "tagid": 4885,
         "name": "Bullet Hell"
     },
     {
-        "tagid": 1734,
-        "name": "Fast-Paced"
-    },
-    {
-        "tagid": 1693,
-        "name": "Classic"
-    },
-    {
-        "tagid": 3814,
-        "name": "Third-Person Shooter"
-    },
-    {
-        "tagid": 4234,
-        "name": "Short"
-    },
-    {
-        "tagid": 5711,
-        "name": "Team-Based"
-    },
-    {
-        "tagid": 5752,
-        "name": "Robots"
-    },
-    {
-        "tagid": 4637,
-        "name": "Top-Down Shooter"
-    },
-    {
-        "tagid": 5851,
-        "name": "Isometric"
-    },
-    {
-        "tagid": 4115,
-        "name": "Cyberpunk"
-    },
-    {
-        "tagid": 1676,
-        "name": "RTS"
-    },
-    {
-        "tagid": 872,
-        "name": "Animation & Modeling"
-    },
-    {
-        "tagid": 31275,
-        "name": "Text-Based"
-    },
-    {
-        "tagid": 4700,
-        "name": "Movie"
-    },
-    {
-        "tagid": 8013,
-        "name": "Software"
-    },
-    {
-        "tagid": 15172,
-        "name": "Conversation"
-    },
-    {
-        "tagid": 4975,
-        "name": "2.5D"
-    },
-    {
-        "tagid": 1673,
-        "name": "Aliens"
-    },
-    {
-        "tagid": 5923,
-        "name": "Dark Humor"
-    },
-    {
-        "tagid": 4145,
-        "name": "Cinematic"
-    },
-    {
-        "tagid": 44868,
-        "name": "LGBTQ+"
-    },
-    {
-        "tagid": 42804,
-        "name": "Action Roguelike"
-    },
-    {
-        "tagid": 8369,
-        "name": "Investigation"
-    },
-    {
-        "tagid": 5411,
-        "name": "Beautiful"
-    },
-    {
-        "tagid": 4695,
-        "name": "Economy"
-    },
-    {
-        "tagid": 1644,
-        "name": "Driving"
-    },
-    {
-        "tagid": 1666,
-        "name": "Card Game"
-    },
-    {
-        "tagid": 4400,
-        "name": "Abstract"
-    },
-    {
-        "tagid": 12057,
-        "name": "Tutorial"
-    },
-    {
-        "tagid": 6869,
-        "name": "Nonlinear"
-    },
-    {
-        "tagid": 6276,
-        "name": "Inventory Management"
-    },
-    {
-        "tagid": 13782,
-        "name": "Experimental"
-    },
-    {
-        "tagid": 5577,
-        "name": "RPGMaker"
-    },
-    {
-        "tagid": 1621,
-        "name": "Music"
-    },
-    {
-        "tagid": 4840,
-        "name": "4 Player Local"
-    },
-    {
-        "tagid": 1770,
-        "name": "Board Game"
-    },
-    {
-        "tagid": 1743,
-        "name": "Fighting"
-    },
-    {
-        "tagid": 1759,
-        "name": "Perma Death"
-    },
-    {
-        "tagid": 7926,
-        "name": "Artificial Intelligence"
-    },
-    {
-        "tagid": 24904,
-        "name": "NSFW"
-    },
-    {
-        "tagid": 15045,
-        "name": "Flight"
-    },
-    {
-        "tagid": 3813,
-        "name": "Real Time Tactics"
-    },
-    {
-        "tagid": 379975,
-        "name": "Clicker"
-    },
-    {
-        "tagid": 9541,
-        "name": "Demons"
-    },
-    {
-        "tagid": 17305,
-        "name": "Strategy RPG"
-    },
-    {
-        "tagid": 4064,
-        "name": "Thriller"
-    },
-    {
-        "tagid": 5613,
-        "name": "Detective"
-    },
-    {
-        "tagid": 5186,
-        "name": "Psychological"
-    },
-    {
-        "tagid": 10235,
-        "name": "Life Sim"
-    },
-    {
-        "tagid": 7948,
-        "name": "Soundtrack"
-    },
-    {
-        "tagid": 1027,
-        "name": "Audio Production"
+        "tagid": 3835,
+        "name": "Post-apocalyptic"
     },
     {
         "tagid": 3854,
         "name": "Lore-Rich"
     },
     {
-        "tagid": 5547,
-        "name": "Arena Shooter"
+        "tagid": 4695,
+        "name": "Economy"
     },
     {
-        "tagid": 5673,
-        "name": "Modern"
+        "tagid": 21978,
+        "name": "VR"
     },
     {
-        "tagid": 1669,
-        "name": "Moddable"
+        "tagid": 17305,
+        "name": "Strategy RPG"
     },
     {
-        "tagid": 1645,
-        "name": "Tower Defense"
+        "tagid": 3798,
+        "name": "Side Scroller"
     },
     {
-        "tagid": 5030,
-        "name": "Dystopian "
+        "tagid": 1720,
+        "name": "Dungeon Crawler"
     },
     {
-        "tagid": 4328,
-        "name": "City Builder"
+        "tagid": 10235,
+        "name": "Life Sim"
     },
     {
-        "tagid": 16689,
-        "name": "Time Management"
+        "tagid": 6276,
+        "name": "Inventory Management"
     },
     {
-        "tagid": 1714,
-        "name": "Psychedelic"
+        "tagid": 5154,
+        "name": "Score Attack"
     },
     {
-        "tagid": 5363,
-        "name": "Destruction"
+        "tagid": 5900,
+        "name": "Walking Simulator"
     },
     {
-        "tagid": 784,
-        "name": "Video Production"
+        "tagid": 1666,
+        "name": "Card Game"
     },
     {
-        "tagid": 3877,
-        "name": "Precision Platformer"
+        "tagid": 1036,
+        "name": "Education"
     },
     {
-        "tagid": 4236,
-        "name": "Loot"
+        "tagid": 5537,
+        "name": "Puzzle Platformer"
     },
     {
-        "tagid": 3878,
-        "name": "Competitive"
+        "tagid": 17389,
+        "name": "Tabletop"
+    },
+    {
+        "tagid": 4145,
+        "name": "Cinematic"
+    },
+    {
+        "tagid": 615955,
+        "name": "Idler"
+    },
+    {
+        "tagid": 42152,
+        "name": "Dialogue Heavy"
+    },
+    {
+        "tagid": 31275,
+        "name": "Text-Based"
+    },
+    {
+        "tagid": 1678,
+        "name": "War"
+    },
+    {
+        "tagid": 5186,
+        "name": "Psychological"
+    },
+    {
+        "tagid": 4255,
+        "name": "Shoot 'Em Up"
+    },
+    {
+        "tagid": 1687,
+        "name": "Stealth"
+    },
+    {
+        "tagid": 1659,
+        "name": "Zombies"
+    },
+    {
+        "tagid": 4434,
+        "name": "JRPG"
+    },
+    {
+        "tagid": 44868,
+        "name": "LGBTQ+"
+    },
+    {
+        "tagid": 8369,
+        "name": "Investigation"
+    },
+    {
+        "tagid": 84,
+        "name": "Design & Illustration"
+    },
+    {
+        "tagid": 3841,
+        "name": "Local Co-Op"
+    },
+    {
+        "tagid": 7743,
+        "name": "1980s"
+    },
+    {
+        "tagid": 3987,
+        "name": "Historical"
+    },
+    {
+        "tagid": 4975,
+        "name": "2.5D"
     },
     {
         "tagid": 10808,
         "name": "Supernatural"
     },
     {
-        "tagid": 4158,
-        "name": "Beat 'em up"
+        "tagid": 4064,
+        "name": "Thriller"
+    },
+    {
+        "tagid": 1756,
+        "name": "Great Soundtrack"
+    },
+    {
+        "tagid": 10695,
+        "name": "Party-Based RPG"
+    },
+    {
+        "tagid": 32322,
+        "name": "Deckbuilding"
+    },
+    {
+        "tagid": 16689,
+        "name": "Time Management"
+    },
+    {
+        "tagid": 12057,
+        "name": "Tutorial"
+    },
+    {
+        "tagid": 5851,
+        "name": "Isometric"
+    },
+    {
+        "tagid": 5923,
+        "name": "Dark Humor"
+    },
+    {
+        "tagid": 7926,
+        "name": "Artificial Intelligence"
+    },
+    {
+        "tagid": 97376,
+        "name": "Cozy"
+    },
+    {
+        "tagid": 6869,
+        "name": "Nonlinear"
+    },
+    {
+        "tagid": 4711,
+        "name": "Replay Value"
+    },
+    {
+        "tagid": 4236,
+        "name": "Loot"
+    },
+    {
+        "tagid": 4168,
+        "name": "Military"
+    },
+    {
+        "tagid": 5711,
+        "name": "Team-Based"
+    },
+    {
+        "tagid": 4637,
+        "name": "Top-Down Shooter"
+    },
+    {
+        "tagid": 1677,
+        "name": "Turn-Based"
+    },
+    {
+        "tagid": 3814,
+        "name": "Third-Person Shooter"
+    },
+    {
+        "tagid": 9541,
+        "name": "Demons"
+    },
+    {
+        "tagid": 5652,
+        "name": "Collectathon"
+    },
+    {
+        "tagid": 1673,
+        "name": "Aliens"
     },
     {
         "tagid": 21725,
         "name": "Tactical RPG"
     },
     {
-        "tagid": 1628,
-        "name": "Metroidvania"
+        "tagid": 4115,
+        "name": "Cyberpunk"
     },
     {
-        "tagid": 4598,
-        "name": "Alternate History"
+        "tagid": 5613,
+        "name": "Detective"
     },
     {
-        "tagid": 4684,
-        "name": "Wargame"
+        "tagid": 5752,
+        "name": "Robots"
     },
     {
-        "tagid": 8122,
-        "name": "Level Editor"
+        "tagid": 5673,
+        "name": "Modern"
+    },
+    {
+        "tagid": 8013,
+        "name": "Software"
+    },
+    {
+        "tagid": 1645,
+        "name": "Tower Defense"
+    },
+    {
+        "tagid": 3813,
+        "name": "Real Time Tactics"
+    },
+    {
+        "tagid": 5030,
+        "name": "Dystopian "
+    },
+    {
+        "tagid": 1759,
+        "name": "Perma Death"
+    },
+    {
+        "tagid": 4400,
+        "name": "Abstract"
+    },
+    {
+        "tagid": 255534,
+        "name": "Automation"
+    },
+    {
+        "tagid": 1644,
+        "name": "Driving"
+    },
+    {
+        "tagid": 1770,
+        "name": "Board Game"
+    },
+    {
+        "tagid": 791774,
+        "name": "Card Battler"
+    },
+    {
+        "tagid": 1676,
+        "name": "RTS"
+    },
+    {
+        "tagid": 4474,
+        "name": "CRPG"
+    },
+    {
+        "tagid": 5547,
+        "name": "Arena Shooter"
+    },
+    {
+        "tagid": 3877,
+        "name": "Precision Platformer"
     },
     {
         "tagid": 1751,
@@ -872,24 +776,128 @@ GET https://store.steampowered.com/tagdata/populartags/english
         "name": "Souls-like"
     },
     {
-        "tagid": 1754,
-        "name": "MMORPG"
+        "tagid": 4328,
+        "name": "City Builder"
     },
     {
-        "tagid": 13906,
-        "name": "Game Development"
+        "tagid": 1714,
+        "name": "Psychedelic"
     },
     {
-        "tagid": 6378,
-        "name": "Crime"
+        "tagid": 4845,
+        "name": "Capitalism"
+    },
+    {
+        "tagid": 17894,
+        "name": "Cats"
+    },
+    {
+        "tagid": 4508,
+        "name": "Co-op Campaign"
     },
     {
         "tagid": 16094,
         "name": "Mythology"
     },
     {
+        "tagid": 4684,
+        "name": "Wargame"
+    },
+    {
+        "tagid": 10397,
+        "name": "Memes"
+    },
+    {
+        "tagid": 4598,
+        "name": "Alternate History"
+    },
+    {
+        "tagid": 916648,
+        "name": "Creature Collector"
+    },
+    {
+        "tagid": 4840,
+        "name": "4 Player Local"
+    },
+    {
+        "tagid": 7569,
+        "name": "Grid-Based Movement"
+    },
+    {
+        "tagid": 13906,
+        "name": "Game Development"
+    },
+    {
+        "tagid": 4046,
+        "name": "Dragons"
+    },
+    {
+        "tagid": 6378,
+        "name": "Crime"
+    },
+    {
+        "tagid": 5363,
+        "name": "Destruction"
+    },
+    {
+        "tagid": 1734,
+        "name": "Fast-Paced"
+    },
+    {
+        "tagid": 8122,
+        "name": "Level Editor"
+    },
+    {
+        "tagid": 7178,
+        "name": "Party Game"
+    },
+    {
+        "tagid": 4155,
+        "name": "Class-Based"
+    },
+    {
+        "tagid": 4234,
+        "name": "Short"
+    },
+    {
+        "tagid": 1669,
+        "name": "Moddable"
+    },
+    {
         "tagid": 4036,
         "name": "Parkour"
+    },
+    {
+        "tagid": 15045,
+        "name": "Flight"
+    },
+    {
+        "tagid": 4158,
+        "name": "Beat 'em up"
+    },
+    {
+        "tagid": 872,
+        "name": "Animation & Modeling"
+    },
+    {
+        "tagid": 1628,
+        "name": "Metroidvania"
+    },
+    {
+        "tagid": 4202,
+        "name": "Trading"
+    },
+    {
+        "tagid": 1621,
+        "name": "Music"
+    },
+    {
+        "tagid": 1084988,
+        "name": "Auto Battler"
+    },
+    {
+        "tagid": 15277,
+        "name": "Philosophical"
     },
     {
         "tagid": 19995,
@@ -900,72 +908,20 @@ GET https://store.steampowered.com/tagdata/populartags/english
         "name": "Runner"
     },
     {
+        "tagid": 3920,
+        "name": "Cooking"
+    },
+    {
+        "tagid": 87918,
+        "name": "Farming Sim"
+    },
+    {
         "tagid": 4736,
         "name": "2D Fighter"
     },
     {
-        "tagid": 4150,
-        "name": "World War II"
-    },
-    {
-        "tagid": 7569,
-        "name": "Grid-Based Movement"
-    },
-    {
-        "tagid": 4474,
-        "name": "CRPG"
-    },
-    {
-        "tagid": 3955,
-        "name": "Character Action Game"
-    },
-    {
-        "tagid": 15277,
-        "name": "Philosophical"
-    },
-    {
-        "tagid": 5794,
-        "name": "Science"
-    },
-    {
-        "tagid": 4155,
-        "name": "Class-Based"
-    },
-    {
         "tagid": 1100687,
         "name": "Automobile Sim"
-    },
-    {
-        "tagid": 4508,
-        "name": "Co-op Campaign"
-    },
-    {
-        "tagid": 4758,
-        "name": "Twin Stick Shooter"
-    },
-    {
-        "tagid": 5652,
-        "name": "Collectathon"
-    },
-    {
-        "tagid": 1445,
-        "name": "Software Training"
-    },
-    {
-        "tagid": 4364,
-        "name": "Grand Strategy"
-    },
-    {
-        "tagid": 615955,
-        "name": "Idler"
-    },
-    {
-        "tagid": 16598,
-        "name": "Space Sim"
-    },
-    {
-        "tagid": 4190,
-        "name": "Addictive"
     },
     {
         "tagid": 1752,
@@ -976,760 +932,816 @@ GET https://store.steampowered.com/tagdata/populartags/english
         "name": "Gun Customization"
     },
     {
-        "tagid": 4608,
-        "name": "Swordplay"
-    },
-    {
-        "tagid": 5228,
-        "name": "Blood"
-    },
-    {
-        "tagid": 7432,
-        "name": "Lovecraftian"
-    },
-    {
-        "tagid": 176981,
-        "name": "Battle Royale"
-    },
-    {
-        "tagid": 17894,
-        "name": "Cats"
-    },
-    {
-        "tagid": 32322,
-        "name": "Deckbuilding"
-    },
-    {
-        "tagid": 4046,
-        "name": "Dragons"
-    },
-    {
-        "tagid": 10816,
-        "name": "Split Screen"
-    },
-    {
-        "tagid": 4835,
-        "name": "6DOF"
-    },
-    {
-        "tagid": 5055,
-        "name": "eSports"
-    },
-    {
-        "tagid": 11104,
-        "name": "Vehicular Combat"
-    },
-    {
-        "tagid": 29363,
-        "name": "3D Vision"
-    },
-    {
-        "tagid": 1665,
-        "name": "Match 3"
-    },
-    {
-        "tagid": 13190,
-        "name": "America"
-    },
-    {
-        "tagid": 1100689,
-        "name": "Open World Survival Craft"
-    },
-    {
-        "tagid": 7478,
-        "name": "Illuminati"
-    },
-    {
-        "tagid": 4878,
-        "name": "Parody "
-    },
-    {
-        "tagid": 791774,
-        "name": "Card Battler"
-    },
-    {
-        "tagid": 6052,
-        "name": "Noir"
-    },
-    {
-        "tagid": 4845,
-        "name": "Capitalism"
+        "tagid": 3878,
+        "name": "Competitive"
     },
     {
         "tagid": 6506,
         "name": "3D Fighter"
     },
     {
+        "tagid": 7948,
+        "name": "Soundtrack"
+    },
+    {
+        "tagid": 552282,
+        "name": "Wholesome"
+    },
+    {
+        "tagid": 4608,
+        "name": "Swordplay"
+    },
+    {
+        "tagid": 11104,
+        "name": "Vehicular Combat"
+    },
+    {
+        "tagid": 5055,
+        "name": "eSports"
+    },
+    {
+        "tagid": 1743,
+        "name": "Fighting"
+    },
+    {
         "tagid": 5372,
         "name": "Conspiracy"
     },
     {
-        "tagid": 1651,
-        "name": "Satire"
+        "tagid": 1754,
+        "name": "MMORPG"
     },
     {
-        "tagid": 5796,
-        "name": "Bullet Time"
-    },
-    {
-        "tagid": 4202,
-        "name": "Trading"
-    },
-    {
-        "tagid": 1732,
-        "name": "Voxel"
-    },
-    {
-        "tagid": 4853,
-        "name": "Political"
-    },
-    {
-        "tagid": 255534,
-        "name": "Automation"
-    },
-    {
-        "tagid": 1777,
-        "name": "Steampunk"
-    },
-    {
-        "tagid": 4161,
-        "name": "Real-Time"
-    },
-    {
-        "tagid": 809,
-        "name": "Photo Editing"
-    },
-    {
-        "tagid": 220585,
-        "name": "Colony Sim"
-    },
-    {
-        "tagid": 11123,
-        "name": "Mouse only"
-    },
-    {
-        "tagid": 198631,
-        "name": "Mystery Dungeon"
-    },
-    {
-        "tagid": 6625,
-        "name": "Time Manipulation"
-    },
-    {
-        "tagid": 4242,
-        "name": "Episodic"
-    },
-    {
-        "tagid": 4821,
-        "name": "Mechs"
-    },
-    {
-        "tagid": 7782,
-        "name": "Cult Classic"
-    },
-    {
-        "tagid": 3965,
-        "name": "Epic"
-    },
-    {
-        "tagid": 3952,
-        "name": "Gothic"
-    },
-    {
-        "tagid": 10679,
-        "name": "Time Travel"
-    },
-    {
-        "tagid": 9564,
-        "name": "Hunting"
-    },
-    {
-        "tagid": 21006,
-        "name": "Underground"
-    },
-    {
-        "tagid": 22602,
-        "name": "Agriculture"
-    },
-    {
-        "tagid": 9592,
-        "name": "Dynamic Narration"
+        "tagid": 6052,
+        "name": "Noir"
     },
     {
         "tagid": 4559,
         "name": "Quick-Time Events"
     },
     {
-        "tagid": 5981,
-        "name": "Mining"
+        "tagid": 5794,
+        "name": "Science"
     },
     {
-        "tagid": 1718,
-        "name": "MOBA"
+        "tagid": 220585,
+        "name": "Colony Sim"
     },
     {
-        "tagid": 87918,
-        "name": "Farming Sim"
-    },
-    {
-        "tagid": 620519,
-        "name": "Hero Shooter"
-    },
-    {
-        "tagid": 6915,
-        "name": "Martial Arts"
+        "tagid": 7432,
+        "name": "Lovecraftian"
     },
     {
         "tagid": 24003,
         "name": "Word Game"
     },
     {
-        "tagid": 13276,
-        "name": "Tanks"
-    },
-    {
-        "tagid": 31579,
-        "name": "Otome"
-    },
-    {
-        "tagid": 4754,
-        "name": "Politics"
-    },
-    {
-        "tagid": 1681,
-        "name": "Pirates"
-    },
-    {
-        "tagid": 5502,
-        "name": "Hacking"
-    },
-    {
-        "tagid": 1688,
-        "name": "Ninja"
-    },
-    {
-        "tagid": 5708,
-        "name": "Remake"
-    },
-    {
-        "tagid": 4777,
-        "name": "Spectacle fighter"
-    },
-    {
-        "tagid": 5300,
-        "name": "God Game"
-    },
-    {
-        "tagid": 916648,
-        "name": "Creature Collector"
-    },
-    {
-        "tagid": 1638,
-        "name": "Dog"
-    },
-    {
-        "tagid": 4102,
-        "name": "Combat Racing"
-    },
-    {
-        "tagid": 13070,
-        "name": "Solitaire"
-    },
-    {
-        "tagid": 353880,
-        "name": "Looter Shooter"
-    },
-    {
-        "tagid": 18594,
-        "name": "FMV"
-    },
-    {
-        "tagid": 1717,
-        "name": "Hex Grid"
-    },
-    {
-        "tagid": 17770,
-        "name": "Asynchronous Multiplayer"
-    },
-    {
-        "tagid": 5179,
-        "name": "Cold War"
-    },
-    {
-        "tagid": 9271,
-        "name": "Trading Card Game"
-    },
-    {
-        "tagid": 1670,
-        "name": "4X"
-    },
-    {
-        "tagid": 1671,
-        "name": "Superhero"
-    },
-    {
-        "tagid": 15564,
-        "name": "Fishing"
-    },
-    {
-        "tagid": 4376,
-        "name": "Assassin"
-    },
-    {
-        "tagid": 5432,
-        "name": "Programming"
-    },
-    {
-        "tagid": 5160,
-        "name": "Dinosaurs"
-    },
-    {
-        "tagid": 9157,
-        "name": "Underwater"
-    },
-    {
-        "tagid": 7107,
-        "name": "Real-Time with Pause"
-    },
-    {
-        "tagid": 4018,
-        "name": "Vampire"
-    },
-    {
-        "tagid": 6910,
-        "name": "Naval"
-    },
-    {
-        "tagid": 3934,
-        "name": "Immersive"
-    },
-    {
-        "tagid": 1616,
-        "name": "Trains"
-    },
-    {
-        "tagid": 3920,
-        "name": "Cooking"
-    },
-    {
         "tagid": 7702,
         "name": "Narrative"
     },
     {
-        "tagid": 1680,
-        "name": "Heist"
+        "tagid": 4758,
+        "name": "Twin Stick Shooter"
     },
     {
-        "tagid": 1647,
-        "name": "Western"
+        "tagid": 5981,
+        "name": "Mining"
     },
     {
-        "tagid": 180368,
-        "name": "Faith"
+        "tagid": 1651,
+        "name": "Satire"
     },
     {
-        "tagid": 8093,
-        "name": "Minigames"
+        "tagid": 16598,
+        "name": "Space Sim"
     },
     {
-        "tagid": 5153,
-        "name": "Kickstarter"
+        "tagid": 3952,
+        "name": "Gothic"
     },
     {
-        "tagid": 1730,
-        "name": "Sokoban"
+        "tagid": 4364,
+        "name": "Grand Strategy"
     },
     {
-        "tagid": 26921,
-        "name": "Political Sim"
+        "tagid": 4878,
+        "name": "Parody "
     },
     {
-        "tagid": 7108,
-        "name": "Party"
+        "tagid": 21006,
+        "name": "Underground"
     },
     {
-        "tagid": 13382,
-        "name": "Archery"
-    },
-    {
-        "tagid": 7178,
-        "name": "Party Game"
-    },
-    {
-        "tagid": 6310,
-        "name": "Diplomacy"
-    },
-    {
-        "tagid": 1649,
-        "name": "GameMaker"
-    },
-    {
-        "tagid": 51306,
-        "name": "Foreign"
-    },
-    {
-        "tagid": 25085,
-        "name": "Touch-Friendly"
-    },
-    {
-        "tagid": 1084988,
-        "name": "Auto Battler"
-    },
-    {
-        "tagid": 10383,
-        "name": "Transportation"
-    },
-    {
-        "tagid": 5348,
-        "name": "Mod"
-    },
-    {
-        "tagid": 9994,
-        "name": "Experience"
-    },
-    {
-        "tagid": 9803,
-        "name": "Snow"
-    },
-    {
-        "tagid": 4994,
-        "name": "Naval Combat"
-    },
-    {
-        "tagid": 5230,
-        "name": "Sequel"
-    },
-    {
-        "tagid": 1723,
-        "name": "Action RTS"
-    },
-    {
-        "tagid": 13577,
-        "name": "Sailing"
-    },
-    {
-        "tagid": 14153,
-        "name": "Dungeons & Dragons"
-    },
-    {
-        "tagid": 16250,
-        "name": "Gambling"
-    },
-    {
-        "tagid": 8253,
-        "name": "Music-Based Procedural Generation"
-    },
-    {
-        "tagid": 7423,
-        "name": "Sniper"
-    },
-    {
-        "tagid": 4137,
-        "name": "Transhumanism"
-    },
-    {
-        "tagid": 1674,
-        "name": "Typing"
-    },
-    {
-        "tagid": 6702,
-        "name": "Mars"
-    },
-    {
-        "tagid": 11333,
-        "name": "Villain Protagonist"
-    },
-    {
-        "tagid": 15339,
-        "name": "Documentary"
-    },
-    {
-        "tagid": 5390,
-        "name": "Time Attack"
-    },
-    {
-        "tagid": 5310,
-        "name": "Games Workshop"
-    },
-    {
-        "tagid": 1679,
-        "name": "Soccer"
-    },
-    {
-        "tagid": 56690,
-        "name": "On-Rails Shooter"
-    },
-    {
-        "tagid": 7622,
-        "name": "Offroad"
-    },
-    {
-        "tagid": 5382,
-        "name": "World War I"
-    },
-    {
-        "tagid": 7226,
-        "name": "Football"
-    },
-    {
-        "tagid": 6041,
-        "name": "Horses"
-    },
-    {
-        "tagid": 17015,
-        "name": "Werewolves"
-    },
-    {
-        "tagid": 10437,
-        "name": "Trivia"
-    },
-    {
-        "tagid": 150626,
-        "name": "Gaming"
-    },
-    {
-        "tagid": 15954,
-        "name": "Silent Protagonist"
-    },
-    {
-        "tagid": 776177,
-        "name": "360 Video"
-    },
-    {
-        "tagid": 7113,
-        "name": "Crowdfunded"
-    },
-    {
-        "tagid": 4184,
-        "name": "Chess"
-    },
-    {
-        "tagid": 12190,
-        "name": "Boxing"
-    },
-    {
-        "tagid": 14720,
-        "name": "Nostalgia"
-    },
-    {
-        "tagid": 4520,
-        "name": "Farming"
-    },
-    {
-        "tagid": 454187,
-        "name": "Traditional Roguelike"
+        "tagid": 9592,
+        "name": "Dynamic Narration"
     },
     {
         "tagid": 1091588,
         "name": "Roguelike Deckbuilder"
     },
     {
-        "tagid": 1733,
-        "name": "Unforgiving"
+        "tagid": 353880,
+        "name": "Looter Shooter"
     },
     {
-        "tagid": 92092,
-        "name": "Jet"
+        "tagid": 784,
+        "name": "Video Production"
     },
     {
-        "tagid": 1736,
-        "name": "LEGO"
+        "tagid": 91114,
+        "name": "Shop Keeper"
     },
     {
-        "tagid": 1100686,
-        "name": "Outbreak Sim"
+        "tagid": 13782,
+        "name": "Experimental"
     },
     {
-        "tagid": 8075,
-        "name": "TrackIR"
+        "tagid": 22602,
+        "name": "Agriculture"
     },
     {
-        "tagid": 6948,
-        "name": "Rome"
+        "tagid": 1027,
+        "name": "Audio Production"
     },
     {
-        "tagid": 6621,
-        "name": "Pinball"
+        "tagid": 15564,
+        "name": "Fishing"
     },
     {
-        "tagid": 4291,
-        "name": "Spaceships"
+        "tagid": 10816,
+        "name": "Split Screen"
     },
     {
-        "tagid": 198913,
-        "name": "Motorbike"
+        "tagid": 176981,
+        "name": "Battle Royale"
     },
     {
-        "tagid": 856791,
-        "name": "Asymmetric VR"
+        "tagid": 198631,
+        "name": "Mystery Dungeon"
     },
     {
-        "tagid": 71389,
-        "name": "Spelling"
+        "tagid": 1693,
+        "name": "Classic"
     },
     {
-        "tagid": 61357,
-        "name": "Electronic Music"
+        "tagid": 4835,
+        "name": "6DOF"
     },
     {
-        "tagid": 1100688,
-        "name": "Medical Sim"
+        "tagid": 5796,
+        "name": "Bullet Time"
     },
     {
-        "tagid": 7038,
-        "name": "Golf"
+        "tagid": 16250,
+        "name": "Gambling"
     },
     {
-        "tagid": 29855,
-        "name": "Ambient"
+        "tagid": 4150,
+        "name": "World War II"
     },
     {
-        "tagid": 19780,
-        "name": "Submarine"
+        "tagid": 6625,
+        "name": "Time Manipulation"
     },
     {
-        "tagid": 12286,
-        "name": "Warhammer 40K"
+        "tagid": 3934,
+        "name": "Immersive"
+    },
+    {
+        "tagid": 6915,
+        "name": "Martial Arts"
+    },
+    {
+        "tagid": 9626,
+        "name": "Animals"
+    },
+    {
+        "tagid": 17770,
+        "name": "Asynchronous Multiplayer"
+    },
+    {
+        "tagid": 4777,
+        "name": "Spectacle fighter"
+    },
+    {
+        "tagid": 10383,
+        "name": "Transportation"
+    },
+    {
+        "tagid": 4821,
+        "name": "Mechs"
+    },
+    {
+        "tagid": 1732,
+        "name": "Voxel"
+    },
+    {
+        "tagid": 1637,
+        "name": "Dogs"
+    },
+    {
+        "tagid": 4102,
+        "name": "Combat Racing"
+    },
+    {
+        "tagid": 1665,
+        "name": "Match 3"
+    },
+    {
+        "tagid": 1723,
+        "name": "Action RTS"
+    },
+    {
+        "tagid": 35079,
+        "name": "Job Simulator"
+    },
+    {
+        "tagid": 620519,
+        "name": "Hero Shooter"
+    },
+    {
+        "tagid": 5411,
+        "name": "Beautiful"
+    },
+    {
+        "tagid": 18594,
+        "name": "FMV"
+    },
+    {
+        "tagid": 9271,
+        "name": "Trading Card Game"
+    },
+    {
+        "tagid": 1100689,
+        "name": "Open World Survival Craft"
+    },
+    {
+        "tagid": 10679,
+        "name": "Time Travel"
+    },
+    {
+        "tagid": 12686,
+        "name": "Vampires"
+    },
+    {
+        "tagid": 1688,
+        "name": "Ninja"
+    },
+    {
+        "tagid": 5300,
+        "name": "God Game"
+    },
+    {
+        "tagid": 9157,
+        "name": "Underwater"
+    },
+    {
+        "tagid": 723991,
+        "name": "Bullet Heaven"
+    },
+    {
+        "tagid": 13070,
+        "name": "Solitaire"
+    },
+    {
+        "tagid": 1681,
+        "name": "Pirates"
+    },
+    {
+        "tagid": 1777,
+        "name": "Steampunk"
+    },
+    {
+        "tagid": 31579,
+        "name": "Otome"
+    },
+    {
+        "tagid": 1717,
+        "name": "Hex Grid"
+    },
+    {
+        "tagid": 26921,
+        "name": "Political Sim"
+    },
+    {
+        "tagid": 1023537,
+        "name": "Boomer Shooter"
+    },
+    {
+        "tagid": 5502,
+        "name": "Hacking"
+    },
+    {
+        "tagid": 9564,
+        "name": "Hunting"
+    },
+    {
+        "tagid": 1445,
+        "name": "Software Training"
+    },
+    {
+        "tagid": 1616,
+        "name": "Trains"
+    },
+    {
+        "tagid": 1674,
+        "name": "Typing"
+    },
+    {
+        "tagid": 180368,
+        "name": "Faith"
+    },
+    {
+        "tagid": 13276,
+        "name": "Tanks"
+    },
+    {
+        "tagid": 7108,
+        "name": "Party"
+    },
+    {
+        "tagid": 5432,
+        "name": "Programming"
+    },
+    {
+        "tagid": 1670,
+        "name": "4X"
+    },
+    {
+        "tagid": 1718,
+        "name": "MOBA"
+    },
+    {
+        "tagid": 1730,
+        "name": "Sokoban"
+    },
+    {
+        "tagid": 6310,
+        "name": "Diplomacy"
+    },
+    {
+        "tagid": 97070,
+        "name": "Assassins"
+    },
+    {
+        "tagid": 5708,
+        "name": "Remake"
+    },
+    {
+        "tagid": 8093,
+        "name": "Minigames"
+    },
+    {
+        "tagid": 1671,
+        "name": "Superhero"
+    },
+    {
+        "tagid": 1647,
+        "name": "Western"
+    },
+    {
+        "tagid": 809,
+        "name": "Photo Editing"
+    },
+    {
+        "tagid": 5160,
+        "name": "Dinosaurs"
+    },
+    {
+        "tagid": 1680,
+        "name": "Heist"
+    },
+    {
+        "tagid": 454187,
+        "name": "Traditional Roguelike"
+    },
+    {
+        "tagid": 11123,
+        "name": "Mouse Only"
+    },
+    {
+        "tagid": 6910,
+        "name": "Naval"
+    },
+    {
+        "tagid": 3955,
+        "name": "Character Action Game"
+    },
+    {
+        "tagid": 9803,
+        "name": "Snow"
+    },
+    {
+        "tagid": 5179,
+        "name": "Cold War"
+    },
+    {
+        "tagid": 4137,
+        "name": "Transhumanism"
     },
     {
         "tagid": 769306,
         "name": "Escape Room"
     },
     {
-        "tagid": 123332,
-        "name": "Bikes"
+        "tagid": 13577,
+        "name": "Sailing"
     },
     {
-        "tagid": 3796,
-        "name": "Based On A Novel"
+        "tagid": 4994,
+        "name": "Naval Combat"
     },
     {
-        "tagid": 922563,
-        "name": "Roguevania"
+        "tagid": 8253,
+        "name": "Music-Based Procedural Generation"
     },
     {
-        "tagid": 1746,
-        "name": "Basketball"
+        "tagid": 14720,
+        "name": "Nostalgia"
+    },
+    {
+        "tagid": 13382,
+        "name": "Archery"
+    },
+    {
+        "tagid": 4520,
+        "name": "Farming"
+    },
+    {
+        "tagid": 1320952,
+        "name": "Desktop Companion"
+    },
+    {
+        "tagid": 6041,
+        "name": "Horses"
+    },
+    {
+        "tagid": 4190,
+        "name": "Addictive"
+    },
+    {
+        "tagid": 1239876,
+        "name": "Organizing"
+    },
+    {
+        "tagid": 4161,
+        "name": "Real-Time"
+    },
+    {
+        "tagid": 1254546,
+        "name": "Football (Soccer)"
+    },
+    {
+        "tagid": 10437,
+        "name": "Trivia"
+    },
+    {
+        "tagid": 4242,
+        "name": "Episodic"
+    },
+    {
+        "tagid": 17015,
+        "name": "Werewolves"
+    },
+    {
+        "tagid": 7622,
+        "name": "Offroad"
+    },
+    {
+        "tagid": 5390,
+        "name": "Time Attack"
+    },
+    {
+        "tagid": 11333,
+        "name": "Villain Protagonist"
+    },
+    {
+        "tagid": 7107,
+        "name": "Real-Time with Pause"
+    },
+    {
+        "tagid": 3965,
+        "name": "Epic"
+    },
+    {
+        "tagid": 7423,
+        "name": "Sniper"
+    },
+    {
+        "tagid": 56690,
+        "name": "On-Rails Shooter"
+    },
+    {
+        "tagid": 71389,
+        "name": "Spelling"
+    },
+    {
+        "tagid": 23491,
+        "name": "Cleaning"
+    },
+    {
+        "tagid": 4291,
+        "name": "Spaceships"
+    },
+    {
+        "tagid": 42089,
+        "name": "Jump Scare"
+    },
+    {
+        "tagid": 889937,
+        "name": "Decorating"
+    },
+    {
+        "tagid": 5230,
+        "name": "Sequel"
+    },
+    {
+        "tagid": 4535,
+        "name": "Dwarves"
+    },
+    {
+        "tagid": 1100686,
+        "name": "Outbreak Sim"
+    },
+    {
+        "tagid": 7556,
+        "name": "Dice"
+    },
+    {
+        "tagid": 4184,
+        "name": "Chess"
+    },
+    {
+        "tagid": 5382,
+        "name": "World War I"
+    },
+    {
+        "tagid": 6702,
+        "name": "Mars"
+    },
+    {
+        "tagid": 12190,
+        "name": "Boxing"
+    },
+    {
+        "tagid": 1199779,
+        "name": "Extraction Shooter"
     },
     {
         "tagid": 745697,
         "name": "Social Deduction"
     },
     {
-        "tagid": 22955,
-        "name": "Mini Golf"
+        "tagid": 1100688,
+        "name": "Medical Sim"
     },
     {
-        "tagid": 14906,
-        "name": "Intentionally Awkward Controls"
+        "tagid": 5348,
+        "name": "Mod"
     },
     {
-        "tagid": 47827,
-        "name": "Wrestling"
+        "tagid": 1746,
+        "name": "Basketball"
     },
     {
-        "tagid": 189941,
-        "name": "Instrumental Music"
+        "tagid": 7038,
+        "name": "Golf"
     },
     {
-        "tagid": 1753,
-        "name": "Skateboarding"
+        "tagid": 19780,
+        "name": "Submarine"
     },
     {
-        "tagid": 17927,
-        "name": "Pool"
+        "tagid": 25085,
+        "name": "Touch-Friendly"
     },
     {
-        "tagid": 11634,
-        "name": "Vikings"
+        "tagid": 11095,
+        "name": "Boss Rush"
     },
     {
-        "tagid": 5407,
-        "name": "Benchmark"
+        "tagid": 198913,
+        "name": "Motorbike"
     },
     {
-        "tagid": 5914,
-        "name": "Tennis"
+        "tagid": 6621,
+        "name": "Pinball"
     },
     {
-        "tagid": 17337,
-        "name": "Lemmings"
+        "tagid": 150626,
+        "name": "Gaming"
     },
     {
         "tagid": 5727,
         "name": "Baseball"
     },
     {
-        "tagid": 15868,
-        "name": "Motocross"
+        "tagid": 6054,
+        "name": "Elves"
+    },
+    {
+        "tagid": 6948,
+        "name": "Rome"
+    },
+    {
+        "tagid": 776177,
+        "name": "360 Video"
+    },
+    {
+        "tagid": 123332,
+        "name": "Bikes"
+    },
+    {
+        "tagid": 61357,
+        "name": "Electronic Music"
+    },
+    {
+        "tagid": 1220528,
+        "name": "Hobby Sim"
+    },
+    {
+        "tagid": 856791,
+        "name": "Asymmetric VR"
+    },
+    {
+        "tagid": 760247,
+        "name": "Xianxia"
+    },
+    {
+        "tagid": 47827,
+        "name": "Wrestling"
+    },
+    {
+        "tagid": 25959,
+        "name": "Wuxia"
+    },
+    {
+        "tagid": 52406,
+        "name": "Cult"
+    },
+    {
+        "tagid": 1753,
+        "name": "Skateboarding"
+    },
+    {
+        "tagid": 11634,
+        "name": "Vikings"
+    },
+    {
+        "tagid": 189941,
+        "name": "Instrumental Music"
+    },
+    {
+        "tagid": 15954,
+        "name": "Silent Protagonist"
+    },
+    {
+        "tagid": 4852,
+        "name": "Billiards"
+    },
+    {
+        "tagid": 1254552,
+        "name": "Football (American)"
+    },
+    {
+        "tagid": 22955,
+        "name": "Mini Golf"
+    },
+    {
+        "tagid": 6835,
+        "name": "Poker"
+    },
+    {
+        "tagid": 1776,
+        "name": "Espionage"
     },
     {
         "tagid": 96359,
         "name": "Skating"
     },
     {
-        "tagid": 324176,
-        "name": "Hockey"
+        "tagid": 37376,
+        "name": "Falling Blocks"
     },
     {
-        "tagid": 348922,
-        "name": "Steam Machine"
-    },
-    {
-        "tagid": 603297,
-        "name": "Hardware"
-    },
-    {
-        "tagid": 19568,
-        "name": "Cycling"
-    },
-    {
-        "tagid": 7328,
-        "name": "Bowling"
-    },
-    {
-        "tagid": 143739,
-        "name": "Electronic"
+        "tagid": 6214,
+        "name": "Birds"
     },
     {
         "tagid": 337964,
         "name": "Rock Music"
     },
     {
+        "tagid": 19568,
+        "name": "Cycling"
+    },
+    {
+        "tagid": 10617,
+        "name": "Samurai"
+    },
+    {
+        "tagid": 33572,
+        "name": "Mahjong"
+    },
+    {
+        "tagid": 5914,
+        "name": "Tennis"
+    },
+    {
+        "tagid": 507423,
+        "name": "Foxes"
+    },
+    {
+        "tagid": 14906,
+        "name": "Intentionally Awkward Controls"
+    },
+    {
+        "tagid": 15868,
+        "name": "Motocross"
+    },
+    {
+        "tagid": 8075,
+        "name": "TrackIR"
+    },
+    {
+        "tagid": 324176,
+        "name": "Hockey"
+    },
+    {
+        "tagid": 21635,
+        "name": "Language Learning"
+    },
+    {
+        "tagid": 603297,
+        "name": "Hardware"
+    },
+    {
+        "tagid": 7328,
+        "name": "Bowling"
+    },
+    {
         "tagid": 27758,
         "name": "Voice Control"
-    },
-    {
-        "tagid": 117648,
-        "name": "8-bit Music"
-    },
-    {
-        "tagid": 233824,
-        "name": "Feature Film"
-    },
-    {
-        "tagid": 129761,
-        "name": "ATV"
-    },
-    {
-        "tagid": 8461,
-        "name": "Well-Written"
-    },
-    {
-        "tagid": 28444,
-        "name": "Snowboarding"
-    },
-    {
-        "tagid": 252854,
-        "name": "BMX"
     },
     {
         "tagid": 7309,
         "name": "Skiing"
     },
     {
-        "tagid": 11095,
-        "name": "Boss Rush"
+        "tagid": 28444,
+        "name": "Snowboarding"
+    },
+    {
+        "tagid": 3796,
+        "name": "Based On A Novel"
+    },
+    {
+        "tagid": 129761,
+        "name": "ATV"
+    },
+    {
+        "tagid": 117648,
+        "name": "8-bit Music"
+    },
+    {
+        "tagid": 17337,
+        "name": "Lemmings"
+    },
+    {
+        "tagid": 252854,
+        "name": "BMX"
+    },
+    {
+        "tagid": 20486,
+        "name": "Wolves"
+    },
+    {
+        "tagid": 323922,
+        "name": "Musou"
+    },
+    {
+        "tagid": 5407,
+        "name": "Benchmark"
+    },
+    {
+        "tagid": 1352486,
+        "name": "Capybaras"
+    },
+    {
+        "tagid": 46348,
+        "name": "Zoo"
+    },
+    {
+        "tagid": 847164,
+        "name": "Volleyball"
+    },
+    {
+        "tagid": 158638,
+        "name": "Cricket"
+    },
+    {
+        "tagid": 49213,
+        "name": "Rugby"
     },
     {
         "tagid": 5941,

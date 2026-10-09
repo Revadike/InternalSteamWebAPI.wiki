@@ -15,18 +15,18 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `appid` | string | true | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
-> | `badgeid` | string | true | The ID of the badge we are interested in |
+> | `appid` | string | Yes | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `badgeid` | string | Yes | The ID of the badge we are interested in |
 
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `badgeid` | number | `TODO` |
-> | `level` | number | `TODO` |
-> | `xp` | number | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `badgeid` | number | The badge ID |
+> | `level` | number | The level |
+> | `xp` | number | The badge experience points |
 > | `completion_time` | number | `TODO` |
 
 
@@ -38,8 +38,8 @@ GET https://steamcommunity.com/actions/ajaxgetbadgeinfo?appid=440&badgeid=1
 {
     "success": 1,
     "badgeid": 1,
-    "level": 7,
-    "xp": 350,
-    "completion_time": 1441106515
+    "level": 15,
+    "xp": 750,
+    "completion_time": 1307467453
 }
 ```

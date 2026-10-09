@@ -27,20 +27,20 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `level` | number | `TODO` |
-> | `level_class` | string | `TODO` |
-> | `avatar_url` | string | `TODO` |
+> | `level` | number | The level |
+> | `level_class` | string | The CSS class for the level |
+> | `avatar_url` | string | URL of the avatar |
 > | `persona_name` | string | `persona name (display name)` |
-> | `favorite_badge` | object | `TODO` |
-> | `favorite_badge.name` | string | `TODO` |
-> | `favorite_badge.xp` | string | `TODO` |
-> | `favorite_badge.level` | number | `TODO` |
-> | `favorite_badge.description` | string | `TODO` |
-> | `favorite_badge.icon` | string | `TODO` |
-> | `profile_background` | object | `TODO` |
+> | `favorite_badge` | object | The favorite badge |
+> | `favorite_badge.name` | string | The name |
+> | `favorite_badge.xp` | string | The badge experience points |
+> | `favorite_badge.level` | number | The level |
+> | `favorite_badge.description` | string | The description |
+> | `favorite_badge.icon` | string | URL of the icon |
+> | `profile_background` | object | The profile background |
 > | `profile_background.video/webm` | string | `TODO` |
 > | `profile_background.video/mp4` | string | `TODO` |
-> | `avatar_frame` | string | `TODO` |
+> | `avatar_frame` | string | URL of the avatar frame |
 
 ## Example
 ```
@@ -48,21 +48,21 @@ GET https://steam-chat.com/miniprofile/110644573/json/?l=english&origin=https://
 ```
 ```json
 {
-    "level": 104,
-    "level_class": "friendPlayerLevel lvl_100 lvl_plus_0",
-    "avatar_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/avatars/09/09a7bb82b3564078dc17c668d8611abd48dedc04_full.jpg",
+    "level": 212,
+    "level_class": "friendPlayerLevel lvl_200 lvl_plus_10",
+    "avatar_url": "https://avatars.fastly.steamstatic.com/732b19889ee7af3d17aae92e60e4421a5e2f93f3_full.jpg",
     "persona_name": "Calamity",
     "favorite_badge": {
         "name": "Years of Service",
-        "xp": "400",
-        "level": 8,
+        "xp": "700",
+        "level": 14,
         "description": "Member since 4 September, 2012.",
-        "icon": "https://community.akamai.steamstatic.com/public/images/badges/02_years/steamyears8_80.png"
+        "icon": "https://community.fastly.steamstatic.com/public/images/badges/02_years/steamyears14_80.png"
     },
     "profile_background": {
-        "video/webm": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/items/1091500/6dc4ccdc50b58a28d8817c777034382c2ef366ab.webm",
-        "video/mp4": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/items/1091500/5b3f6530d9908627a90597f4b7bcd644a8d038fe.mp4"
+        "video/webm": "https://shared.fastly.steamstatic.com/community_assets/images/items/1902490/0840ca15050ac442f57292cf9c626852be56c709.webm",
+        "video/mp4": "https://shared.fastly.steamstatic.com/community_assets/images/items/1902490/324bc475bb8517be3bce4a8059cc73f291d075b3.mp4"
     },
-    "avatar_frame": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/items/1091500/2504dff701df1c304a964370e15f42aecee8e21b.png"
+    "avatar_frame": "https://shared.fastly.steamstatic.com/community_assets/images/items/860950/6e1b5f5977036a189465f5455f2c54722c12883d.png"
 }
 ```

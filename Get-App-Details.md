@@ -20,24 +20,24 @@
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
 > | `appids` | string | Yes | CSV of Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) to return details of (max 100). |
-> | `client` | `TODO` | No | `TODO` |
+> | `client` | string | No | The client identifier (e.g. `steam`) |
 > | `filters` | string | No | CSV list of keys to return, e.g. `name,platforms,price_overview`.<br>The filter `basic` returns the following keys:<br><ul><li>`type`<li>`name`<li>`steam_appid`<li>`required_age`<li>`dlc`<li>`detailed_description`<li>`about_the_game`<li>`short_description`<li>`supported_languages`<li>`header_image`<li>`website`<li>`pc_requirements`<li>`mac_requirements`<li>`linux_requirements`</ul>Any key names except those listed under basic are acceptable as filter values.|
-> | `cc` | string | No | Country code |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
 > | `l`/`language` | string | No | Language |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `:appid` | object | `TODO` |
-> | `:appid.success` | boolean | `TODO` |
-> | `:appid.data` | object | `TODO` |
+> | `:appid` | object | The app data, keyed by the Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `:appid.success` | boolean | Whether the request was successful |
+> | `:appid.data` | object | The data |
 > | `:appid.data.type` | string | Observed values: "game", "dlc", "demo", "advertising", "mod", "video". |
-> | `:appid.data.name` | string | `TODO` |
-> | `:appid.data.steam_appid` | number | `TODO` |
-> | `:appid.data.required_age` | number | `TODO` |
+> | `:appid.data.name` | string | The name |
+> | `:appid.data.steam_appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `:appid.data.required_age` | number | The required age |
 > | `:appid.data.controller_support` | string | Whether the app has controller support. Known values: "partial", "full". May be omitted. |
-> | `:appid.data.is_free` | boolean | `TODO` |
+> | `:appid.data.is_free` | boolean | Whether the app is free |
 > | `:appid.data.dlc[]` | array | Array of Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs). May be omitted. |
 > | `:appid.data.detailed_description` | string | A detailed description of the app, in HTML. |
 > | `:appid.data.about_the_game` | string | About the game, in HTML. |
@@ -47,19 +47,19 @@
 > | `:appid.data.fullgame[].name` | string | The app name. May be "Uninitialized". |
 > | `:appid.data.supported_languages` | string | Supported languages, in HTML. |
 > | `:appid.data.header_image` | string | URL to the app header image. |
-> | `:appid.data.website` | string | `TODO` |
-> | `:appid.data.pc_requirements` | object | `TODO` |
+> | `:appid.data.website` | string | The website URL |
+> | `:appid.data.pc_requirements` | object | The PC system requirements |
 > | `:appid.data.pc_requirements.minimum` | string | The minimum PC requirements, in HTML. |
 > | `:appid.data.pc_requirements.recommended` | string | The recommended PC requirements, in HTML. May be omitted. |
-> | `:appid.data.mac_requirements` | object | `TODO` |
+> | `:appid.data.mac_requirements` | object | The Mac system requirements |
 > | `:appid.data.mac_requirements.minimum` | string | The minimum Mac requirements, in HTML. |
 > | `:appid.data.mac_requirements.recommended` | string | The recommended Mac requirements, in HTML. May be omitted. |
-> | `:appid.data.linux_requirements` | object | `TODO` |
+> | `:appid.data.linux_requirements` | object | The Linux system requirements |
 > | `:appid.data.linux_requirements.minimum` | string | The minimum Linux requirements, in HTML. |
 > | `:appid.data.linux_requirements.recommended` | string | The recommended Linux requirements, in HTML. May be omitted. |
-> | `:appid.data.legal_notice` | `TODO` | `TODO` |
-> | `:appid.data.developers[]` | array | `TODO` |
-> | `:appid.data.publishers[]` | array | `TODO` |
+> | `:appid.data.legal_notice` | string | The legal notice |
+> | `:appid.data.developers[]` | array | The developers |
+> | `:appid.data.publishers[]` | array | The publishers |
 > | `:appid.data.demos[]` | array | Whether there are demos available for this app. May be omitted. |
 > | `:appid.data.demos[].appid` | number | The Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) of the demo. |
 > | `:appid.data.demos[].description` | number | To note the demo's restrictions. |
@@ -68,71 +68,71 @@
 > | `:appid.data.price_overview.initial` | number | Pre-discount price. |
 > | `:appid.data.price_overview.final` | number | Post-discount price. |
 > | `:appid.data.price_overview.discount_percent` | number | Discount percentage. |
-> | `:appid.data.price_overview.initial_formatted` | string | `TODO` |
-> | `:appid.data.price_overview.final_formatted` | string | `TODO` |
+> | `:appid.data.price_overview.initial_formatted` | string | The pre-discount price (formatted) |
+> | `:appid.data.price_overview.final_formatted` | string | The post-discount price (formatted) |
 > | `:appid.data.packages[]` | array | Array of Steam Package IDs. |
 > | `:appid.data.package_groups[]` | array | Array of purchase options. |
 > | `:appid.data.package_groups[].name` | string | Observed values: "default", "subscriptions". |
-> | `:appid.data.package_groups[].title` | string | `TODO` |
-> | `:appid.data.package_groups[].description` | string | `TODO` |
+> | `:appid.data.package_groups[].title` | string | The title |
+> | `:appid.data.package_groups[].description` | string | The description |
 > | `:appid.data.package_groups[].selection_text` | string | If display_type is 1, this describes what the subs represent. |
 > | `:appid.data.package_groups[].save_text` | string | Marketing text about the massive savings you'll get! |
 > | `:appid.data.package_groups[].display_type` | number | Numeric value noting how it should be displayed on store pages.<ul><li>0 - list subs as seperate purchase blocks.<li>1 - list subs in a dropdown box, contained within a single purchase block for the package group.</ul> |
-> | `:appid.data.package_groups[].is_recurring_subscription` | string | `TODO` |
+> | `:appid.data.package_groups[].is_recurring_subscription` | string | Whether it is a recurring subscription |
 > | `:appid.data.package_groups[].subs[]` | array | Array of subscriptions in this package group. |
-> | `:appid.data.package_groups[].subs[].packageid` | number | `TODO` |
-> | `:appid.data.package_groups[].subs[].percent_savings_text` | string | `TODO` |
-> | `:appid.data.package_groups[].subs[].percent_savings` | number | `TODO` |
-> | `:appid.data.package_groups[].subs[].option_text` | string | `TODO` |
-> | `:appid.data.package_groups[].subs[].option_description` | string | `TODO` |
-> | `:appid.data.package_groups[].subs[].can_get_free_license` | string | `TODO` |
-> | `:appid.data.package_groups[].subs[].is_free_license` | boolean | `TODO` |
-> | `:appid.data.package_groups[].subs[].price_in_cents_with_discount` | number | `TODO` |
-> | `:appid.data.platforms` | object | `TODO` |
-> | `:appid.data.platforms.windows` | boolean | `TODO` |
-> | `:appid.data.platforms.mac` | boolean | `TODO` |
-> | `:appid.data.platforms.linux` | boolean | `TODO` |
+> | `:appid.data.package_groups[].subs[].packageid` | number | The Steam package ID |
+> | `:appid.data.package_groups[].subs[].percent_savings_text` | string | The savings percentage (formatted) |
+> | `:appid.data.package_groups[].subs[].percent_savings` | number | The savings percentage |
+> | `:appid.data.package_groups[].subs[].option_text` | string | The option text |
+> | `:appid.data.package_groups[].subs[].option_description` | string | The option description |
+> | `:appid.data.package_groups[].subs[].can_get_free_license` | string | Whether a free license can be claimed |
+> | `:appid.data.package_groups[].subs[].is_free_license` | boolean | Whether the license is free |
+> | `:appid.data.package_groups[].subs[].price_in_cents_with_discount` | number | The price with discount (in cents) |
+> | `:appid.data.platforms` | object | The supported platforms |
+> | `:appid.data.platforms.windows` | boolean | Whether it supports Windows |
+> | `:appid.data.platforms.mac` | boolean | Whether it supports macOS |
+> | `:appid.data.platforms.linux` | boolean | Whether it supports Linux |
 > | `:appid.data.metacritic` | object | `Metacritic information. May be omitted.|
-> | `:appid.data.metacritic.score` | number | `TODO` |
-> | `:appid.data.metacritic.url` | string | `TODO` |
+> | `:appid.data.metacritic.score` | number | The score |
+> | `:appid.data.metacritic.url` | string | The URL |
 > | `:appid.data.categories[]` | array | The app categories. May be omitted. |
-> | `:appid.data.categories[].id` | number | `TODO` |
-> | `:appid.data.categories[].description` | string | `TODO` |
+> | `:appid.data.categories[].id` | number | The unique identifier |
+> | `:appid.data.categories[].description` | string | The description |
 > | `:appid.data.genres[]` | array | The app genres. May be omitted. |
-> | `:appid.data.genres[].id` | string | `TODO` |
-> | `:appid.data.genres[].description` | string | `TODO` |
+> | `:appid.data.genres[].id` | string | The unique identifier |
+> | `:appid.data.genres[].description` | string | The description |
 > | `:appid.data.screenshots[]` | array | The app screenshots. May be omitted. |
-> | `:appid.data.screenshots[].id` | number | `TODO` |
+> | `:appid.data.screenshots[].id` | number | The unique identifier |
 > | `:appid.data.screenshots[].path_thumbnail` | string | URL to thumbnail image. |
 > | `:appid.data.screenshots[].path_full` | string | URL to full image. |
 > | `:appid.data.movies[]` | array | The app videos. May be omitted. |
-> | `:appid.data.movies[].id` | number | `TODO` |
-> | `:appid.data.movies[].name` | string | `TODO` |
-> | `:appid.data.movies[].thumbnail` | string | `TODO` |
-> | `:appid.data.movies[].webm` | object | `TODO` |
+> | `:appid.data.movies[].id` | number | The unique identifier |
+> | `:appid.data.movies[].name` | string | The name |
+> | `:appid.data.movies[].thumbnail` | string | URL of the thumbnail |
+> | `:appid.data.movies[].webm` | object | The webm video URLs |
 > | `:appid.data.movies[].webm.480` | string | URL of 480p video, in webm format. |
 > | `:appid.data.movies[].webm.max` | string | URL of max-quality video, in webm format. |
-> | `:appid.data.movies[].mp4` | object | `TODO` |
+> | `:appid.data.movies[].mp4` | object | The mp4 video URLs |
 > | `:appid.data.movies[].mp4.480` | string | URL of 480p video, in mp4 format. |
 > | `:appid.data.movies[].mp4.max` | string | URL of max-quality video, in mp4 format. |
-> | `:appid.data.movies[].highlight` | boolean | `TODO` |
+> | `:appid.data.movies[].highlight` | boolean | Whether the video is highlighted |
 > | `:appid.data.recommendations` | object | The app reviews. May be omitted. |
-> | `:appid.data.recommendations.total` | number | `TODO` |
+> | `:appid.data.recommendations.total` | number | The total |
 > | `:appid.data.achievements` | object | The app achievements. May be omitted. |
-> | `:appid.data.achievements.total` | number | `TODO` |
-> | `:appid.data.achievements.highlighted[]` | array | `TODO` |
-> | `:appid.data.achievements.highlighted[].name` | string | `TODO` |
+> | `:appid.data.achievements.total` | number | The total |
+> | `:appid.data.achievements.highlighted[]` | array | The highlighted achievements |
+> | `:appid.data.achievements.highlighted[].name` | string | The name |
 > | `:appid.data.achievements.highlighted[].path` | string | URL to achievement icon. |
-> | `:appid.data.release_date` | object | `TODO` |
+> | `:appid.data.release_date` | object | The release date |
 > | `:appid.data.release_date.coming_soon` | boolean |  `true` if unreleased, `false` if released. |
 > | `:appid.data.release_date.date` | string | Format is localized, according to the `cc` parameter passed. Is an empty string when date is unannounced. |
-> | `:appid.data.support_info` | object | `TODO` |
-> | `:appid.data.support_info.url` | string | `TODO` |
-> | `:appid.data.support_info.email` | string | `TODO` |
-> | `:appid.data.background` | string | `TODO` |
-> | `:appid.data.content_descriptors` | object | `TODO` |
-> | `:appid.data.content_descriptors.ids[]` | array | `TODO` |
-> | `:appid.data.content_descriptors.notes` | string | `TODO` |
+> | `:appid.data.support_info` | object | The support information |
+> | `:appid.data.support_info.url` | string | The URL |
+> | `:appid.data.support_info.email` | string | The support email |
+> | `:appid.data.background` | string | URL of the background image |
+> | `:appid.data.content_descriptors` | object | The content descriptors |
+> | `:appid.data.content_descriptors.ids[]` | array | Array of IDs |
+> | `:appid.data.content_descriptors.notes` | string | The notes |
 
 > ### 400 Bad Request
 > | **Name** | **Type** | **Description** |
@@ -156,15 +156,17 @@ GET https://store.steampowered.com/api/appdetails?appids=440
             "dlc": [
                 629330
             ],
-            "detailed_description": "<p><strong>\"The most fun you can have online\"</strong> - PC Gamer<br>\r\n\t\t\t\t\t\t\t\t\t <strong>Is now FREE!</strong><br>\r\n\t\t\t\t\t\t\t\t\t There’s no catch! Play as much as you want, as long as you like!</p>\r\n\t\t\t\t\t\t\t\t\t <p><strong>The most highly-rated free game of all time!</strong><br>\r\n\t\t\t\t\t\t\t\t\t One of the most popular online action games of all time, Team Fortress 2 delivers constant free updates—new game modes, maps, equipment and, most importantly, hats. Nine distinct classes provide a broad range of tactical abilities and personalities, and lend themselves to a variety of player skills.</p>\r\n\t\t\t\t\t\t\t\t\t <p><strong>New to TF? Don’t sweat it!</strong><br>\r\n\t\t\t\t\t\t\t\t\t No matter what your style and experience, we’ve got a character for you. Detailed training and offline practice modes will help you hone your skills before jumping into one of TF2’s many game modes, including Capture the Flag, Control Point, Payload, Arena, King of the Hill and more.</p>\r\n\t\t\t\t\t\t\t\t\t <p><strong>Make a character your own!</strong><br>\r\n\t\t\t\t\t\t\t\t\t There are hundreds of weapons, hats and more to collect, craft, buy and trade. Tweak your favorite class to suit your gameplay style and personal taste. You don’t need to pay to win—virtually all of the items in the Mann Co. Store can also be found in-game.</p>\r\n\t\t\t\t\t\t\t\t\t<a href=\"http://www.teamfortress.com/freetoplay\"><img src=\"http://storefront.steampowered.com/v/gfx/apps/440/extras/page_banner_english1.jpg\"></a>\r\n\t\t\t\t\t\t\t\t\t",
-            "about_the_game": "<p><strong>\"The most fun you can have online\"</strong> - PC Gamer<br>\r\n\t\t\t\t\t\t\t\t\t <strong>Is now FREE!</strong><br>\r\n\t\t\t\t\t\t\t\t\t There’s no catch! Play as much as you want, as long as you like!</p>\r\n\t\t\t\t\t\t\t\t\t <p><strong>The most highly-rated free game of all time!</strong><br>\r\n\t\t\t\t\t\t\t\t\t One of the most popular online action games of all time, Team Fortress 2 delivers constant free updates—new game modes, maps, equipment and, most importantly, hats. Nine distinct classes provide a broad range of tactical abilities and personalities, and lend themselves to a variety of player skills.</p>\r\n\t\t\t\t\t\t\t\t\t <p><strong>New to TF? Don’t sweat it!</strong><br>\r\n\t\t\t\t\t\t\t\t\t No matter what your style and experience, we’ve got a character for you. Detailed training and offline practice modes will help you hone your skills before jumping into one of TF2’s many game modes, including Capture the Flag, Control Point, Payload, Arena, King of the Hill and more.</p>\r\n\t\t\t\t\t\t\t\t\t <p><strong>Make a character your own!</strong><br>\r\n\t\t\t\t\t\t\t\t\t There are hundreds of weapons, hats and more to collect, craft, buy and trade. Tweak your favorite class to suit your gameplay style and personal taste. You don’t need to pay to win—virtually all of the items in the Mann Co. Store can also be found in-game.</p>\r\n\t\t\t\t\t\t\t\t\t<a href=\"http://www.teamfortress.com/freetoplay\"><img src=\"http://storefront.steampowered.com/v/gfx/apps/440/extras/page_banner_english1.jpg\"></a>\r\n\t\t\t\t\t\t\t\t\t",
+            "detailed_description": "<p class=\"bb_paragraph\" ><strong>&quot;The most fun you can have online&quot;</strong> - PC Gamer</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t <strong>Is now FREE!</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t There’s no catch! Play as much as you want, as long as you like!</p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t <strong>The most highly-rated free game of all time!</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t One of the most popular online action games of all time, Team Fortress 2 delivers constant free updates—new game modes, maps, equipment and, most importantly, hats. Nine distinct classes provide a broad range of tactical abilities and personalities, and lend themselves to a variety of player skills.</p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t <strong>New to TF? Don’t sweat it!</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t No matter what your style and experience, we’ve got a character for you. Detailed training and offline practice modes will help you hone your skills before jumping into one of TF2’s many game modes, including Capture the Flag, Control Point, Payload, Arena, King of the Hill and more.</p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t <strong>Make a character your own!</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t There are hundreds of weapons, hats and more to collect, craft, buy and trade. Tweak your favorite class to suit your gameplay style and personal taste. You don’t need to pay to win—virtually all of the items in the Mann Co. Store can also be found in-game.</p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t</p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t</p>",
+            "about_the_game": "<p class=\"bb_paragraph\" ><strong>&quot;The most fun you can have online&quot;</strong> - PC Gamer</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t <strong>Is now FREE!</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t There’s no catch! Play as much as you want, as long as you like!</p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t <strong>The most highly-rated free game of all time!</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t One of the most popular online action games of all time, Team Fortress 2 delivers constant free updates—new game modes, maps, equipment and, most importantly, hats. Nine distinct classes provide a broad range of tactical abilities and personalities, and lend themselves to a variety of player skills.</p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t <strong>New to TF? Don’t sweat it!</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t No matter what your style and experience, we’ve got a character for you. Detailed training and offline practice modes will help you hone your skills before jumping into one of TF2’s many game modes, including Capture the Flag, Control Point, Payload, Arena, King of the Hill and more.</p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t <strong>Make a character your own!</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t There are hundreds of weapons, hats and more to collect, craft, buy and trade. Tweak your favorite class to suit your gameplay style and personal taste. You don’t need to pay to win—virtually all of the items in the Mann Co. Store can also be found in-game.</p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t</p><p class=\"bb_paragraph\" >\t\t\t\t\t\t\t\t\t</p>",
             "short_description": "Nine distinct classes provide a broad range of tactical abilities and personalities. Constantly updated with new game modes, maps, equipment and, most importantly, hats!",
-            "supported_languages": "English<strong>*</strong>, Danish, Dutch, Finnish, French, German, Italian, Japanese, Norwegian, Polish, Portuguese, Russian, Simplified Chinese, Spanish - Spain, Swedish, Traditional Chinese, Korean, Czech, Hungarian, Portuguese - Brazil, Turkish, Greek, Bulgarian, Romanian, Thai, Ukrainian<br><strong>*</strong>languages with full audio support",
-            "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/440/header.jpg?t=1592263852",
+            "supported_languages": "English<strong>*</strong>, Danish, Dutch, Finnish, French, German, Italian, Japanese, Norwegian, Polish, Portuguese - Portugal, Russian, Simplified Chinese, Spanish - Spain, Swedish, Traditional Chinese, Korean, Czech, Hungarian, Portuguese - Brazil, Turkish, Greek, Bulgarian, Romanian, Thai, Ukrainian, Spanish - Latin America<br><strong>*</strong>languages with full audio support",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
+            "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/capsule_231x87.jpg?t=1757348372",
+            "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/capsule_184x69.jpg?t=1757348372",
             "website": "http://www.teamfortress.com/",
             "pc_requirements": {
-                "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows® 7 (32/64-bit)/Vista/XP<br></li><li><strong>Processor:</strong> 1.7 GHz Processor or better<br></li><li><strong>Memory:</strong> 512 MB RAM<br></li><li><strong>DirectX:</strong> Version 8.1<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 15 GB available space</li></ul>",
-                "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows® 7 (32/64-bit)<br></li><li><strong>Processor:</strong> Pentium 4 processor (3.0GHz, or better)<br></li><li><strong>Memory:</strong> 1 GB RAM<br></li><li><strong>DirectX:</strong> Version 9.0c<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 15 GB available space</li></ul>"
+                "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows® 7 (32/64-bit)/Vista/XP<br></li><li><strong>Processor:</strong> 1.7 GHz Processor or better<br></li><li><strong>Memory:</strong> 512 MB RAM<br></li><li><strong>DirectX:</strong> Version 8.1<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 15 GB available space</li></ul>",
+                "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows® 7 (32/64-bit)<br></li><li><strong>Processor:</strong> Pentium 4 processor (3.0GHz, or better)<br></li><li><strong>Memory:</strong> 1 GB RAM<br></li><li><strong>DirectX:</strong> Version 9.0c<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 15 GB available space</li></ul>"
             },
             "mac_requirements": {
                 "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> OS X version Leopard 10.5.8 and above<br></li><li><strong>Processor:</strong> 1.7 GHz Processor or better<br></li><li><strong>Memory:</strong> 1 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce 8 or higher, ATI X1600 or higher, Intel HD 3000 or higher<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 15 GB available space</li></ul>"
@@ -207,18 +209,18 @@ GET https://store.steampowered.com/api/appdetails?appids=440
                             "packageid": 469,
                             "percent_savings_text": " ",
                             "percent_savings": 0,
-                            "option_text": "The Orange Box - 16,79€",
+                            "option_text": "The Orange Box - 19,49€",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 1679
+                            "price_in_cents_with_discount": 1949
                         }
                     ]
                 }
             ],
             "platforms": {
                 "windows": true,
-                "mac": true,
+                "mac": false,
                 "linux": true
             },
             "metacritic": {
@@ -253,6 +255,26 @@ GET https://store.steampowered.com/api/appdetails?appids=440
                 {
                     "id": 35,
                     "description": "In-App Purchases"
+                },
+                {
+                    "id": 67,
+                    "description": "Camera Comfort"
+                },
+                {
+                    "id": 66,
+                    "description": "Color Alternatives"
+                },
+                {
+                    "id": 68,
+                    "description": "Custom Volume Controls"
+                },
+                {
+                    "id": 69,
+                    "description": "Stereo Sound"
+                },
+                {
+                    "id": 70,
+                    "description": "Surround Sound"
                 },
                 {
                     "id": 18,
@@ -290,357 +312,326 @@ GET https://store.steampowered.com/api/appdetails?appids=440
                 },
                 {
                     "id": "37",
-                    "description": "Free to Play"
+                    "description": "Free To Play"
                 }
             ],
             "screenshots": [
                 {
                     "id": 0,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_ea21f7bbf4f79bada4554df5108d04b6889d3453.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_ea21f7bbf4f79bada4554df5108d04b6889d3453.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_ea21f7bbf4f79bada4554df5108d04b6889d3453.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_ea21f7bbf4f79bada4554df5108d04b6889d3453.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 1,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_e3aedb2ab36bba8cfe611b1e0eaa807e4bb2d742.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_e3aedb2ab36bba8cfe611b1e0eaa807e4bb2d742.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_e3aedb2ab36bba8cfe611b1e0eaa807e4bb2d742.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_e3aedb2ab36bba8cfe611b1e0eaa807e4bb2d742.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 2,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_ee24a769dc1d81dcbd7b250d16530394adee4264.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_ee24a769dc1d81dcbd7b250d16530394adee4264.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_ee24a769dc1d81dcbd7b250d16530394adee4264.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_ee24a769dc1d81dcbd7b250d16530394adee4264.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 3,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_9faaa506d91bf19dbb398e0c06a684b337f85f91.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_9faaa506d91bf19dbb398e0c06a684b337f85f91.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_9faaa506d91bf19dbb398e0c06a684b337f85f91.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_9faaa506d91bf19dbb398e0c06a684b337f85f91.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 4,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_7de978f22a7059151c31d0488dc57c5c7703c48b.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_7de978f22a7059151c31d0488dc57c5c7703c48b.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_7de978f22a7059151c31d0488dc57c5c7703c48b.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_7de978f22a7059151c31d0488dc57c5c7703c48b.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 5,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_e79f2490af3247b4b0f8d412d437b72c321cfe3b.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_e79f2490af3247b4b0f8d412d437b72c321cfe3b.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_e79f2490af3247b4b0f8d412d437b72c321cfe3b.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_e79f2490af3247b4b0f8d412d437b72c321cfe3b.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 6,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_8f28c75172e3d08e65222725202b82f58bfe7df7.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/ss_8f28c75172e3d08e65222725202b82f58bfe7df7.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_8f28c75172e3d08e65222725202b82f58bfe7df7.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/ss_8f28c75172e3d08e65222725202b82f58bfe7df7.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 7,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002574.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002574.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002574.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002574.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 8,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002575.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002575.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002575.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002575.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 9,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002576.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002576.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002576.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002576.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 10,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002577.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002577.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002577.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002577.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 11,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002578.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002578.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002578.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002578.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 12,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002579.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002579.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002579.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002579.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 13,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002580.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002580.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002580.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002580.1920x1080.jpg?t=1757348372"
                 },
                 {
                     "id": 14,
-                    "path_thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002581.600x338.jpg?t=1592263852",
-                    "path_full": "https://cdn.akamai.steamstatic.com/steam/apps/440/0000002581.1920x1080.jpg?t=1592263852"
+                    "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002581.600x338.jpg?t=1757348372",
+                    "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/0000002581.1920x1080.jpg?t=1757348372"
                 }
             ],
             "movies": [
                 {
                     "id": 256698790,
                     "name": "Jungle Inferno",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/256698790/movie.293x165.jpg?t=1519429751",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/256698790/movie480.webm?t=1519429751",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/256698790/movie_max.webm?t=1519429751"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/256698790/movie480.mp4?t=1519429751",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/256698790/movie_max.mp4?t=1519429751"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256698790/movie.293x165.jpg?t=1682961253",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/129304/a9d97ffaf28cac468369400c12abe442a7b688b2/1749861261/dash_av1.mpd?t=1682961253",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/129304/a9d97ffaf28cac468369400c12abe442a7b688b2/1749861261/dash_h264.mpd?t=1682961253",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/129304/a9d97ffaf28cac468369400c12abe442a7b688b2/1749861261/hls_264_master.m3u8?t=1682961253",
                     "highlight": true
+                },
+                {
+                    "id": 931,
+                    "name": "Team Fortress 2 Trailer 2",
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/931/movie.jpg?t=1682961246",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/393/c904e24c94bdea912a900a3210da17e2d7d64fe9/1749861208/dash_av1.mpd?t=1682961246",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/393/c904e24c94bdea912a900a3210da17e2d7d64fe9/1749861208/dash_h264.mpd?t=1682961246",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/393/c904e24c94bdea912a900a3210da17e2d7d64fe9/1749861208/hls_264_master.m3u8?t=1682961246",
+                    "highlight": false
                 },
                 {
                     "id": 2030252,
                     "name": "Mann vs. Machine - The Sound of Medicine",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/2030252/movie.293x165.jpg?t=1519429757",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/2030252/movie480.webm?t=1519429757",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/2030252/movie_max.webm?t=1519429757"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/2030252/movie480.mp4?t=1519429757",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/2030252/movie_max.mp4?t=1519429757"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2030252/movie.293x165.jpg?t=1682961260",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/15532/067441b3fb41b75e0293c99aef6ae9bbb3a9fa79/1749861261/dash_av1.mpd?t=1682961260",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/15532/067441b3fb41b75e0293c99aef6ae9bbb3a9fa79/1749861261/dash_h264.mpd?t=1682961260",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/15532/067441b3fb41b75e0293c99aef6ae9bbb3a9fa79/1749861261/hls_264_master.m3u8?t=1682961260",
                     "highlight": false
                 },
                 {
                     "id": 81943,
                     "name": "Mann vs Machine_Trailer",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/81943/movie.293x165.jpg?t=1519429767",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/81943/movie480.webm?t=1519429767",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/81943/movie_max.webm?t=1519429767"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/81943/movie480.mp4?t=1519429767",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/81943/movie_max.mp4?t=1519429767"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/81943/movie.293x165.jpg?t=1682961267",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/8728/9f6212e66778d59b79fdb8ba0da36592b15c0524/1749861261/dash_av1.mpd?t=1682961267",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/8728/9f6212e66778d59b79fdb8ba0da36592b15c0524/1749861261/dash_h264.mpd?t=1682961267",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/8728/9f6212e66778d59b79fdb8ba0da36592b15c0524/1749861261/hls_264_master.m3u8?t=1682961267",
                     "highlight": false
                 },
                 {
                     "id": 81800,
                     "name": "Meet the Pyro - TF2",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/81800/movie.293x165.jpg?t=1519429778",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/81800/movie480.webm?t=1519429778",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/81800/movie_max.webm?t=1519429778"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/81800/movie480.mp4?t=1519429778",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/81800/movie_max.mp4?t=1519429778"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/81800/movie.293x165.jpg?t=1682961275",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/8042/e45b0680102774b5cbb2267485902f82cf22cb81/1749861261/dash_av1.mpd?t=1682961275",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/8042/e45b0680102774b5cbb2267485902f82cf22cb81/1749861261/dash_h264.mpd?t=1682961275",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/8042/e45b0680102774b5cbb2267485902f82cf22cb81/1749861261/hls_264_master.m3u8?t=1682961275",
                     "highlight": false
                 },
                 {
                     "id": 80923,
                     "name": "Team Fortress 2: Meet The Medic",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/80923/movie.293x165.jpg?t=1519429787",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/80923/movie480.webm?t=1519429787",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/80923/movie_max.webm?t=1519429787"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/80923/movie480.mp4?t=1519429787",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/80923/movie_max.mp4?t=1519429787"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/80923/movie.293x165.jpg?t=1682961282",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/5315/34a447d612add6cf1efb2bc08bec63ae3ec0c65b/1749861261/dash_av1.mpd?t=1682961282",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/5315/34a447d612add6cf1efb2bc08bec63ae3ec0c65b/1749861261/dash_h264.mpd?t=1682961282",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/5315/34a447d612add6cf1efb2bc08bec63ae3ec0c65b/1749861261/hls_264_master.m3u8?t=1682961282",
                     "highlight": false
                 },
                 {
                     "id": 80924,
                     "name": "Team Fortress 2 Free to Play",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/80924/movie.293x165.jpg?t=1519429797",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/80924/movie480.webm?t=1519429797",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/80924/movie_max.webm?t=1519429797"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/80924/movie480.mp4?t=1519429797",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/80924/movie_max.mp4?t=1519429797"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/80924/movie.293x165.jpg?t=1682961289",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/5317/b6350222ba223e970f35b60b99d241ad1eb88a4a/1749861261/dash_av1.mpd?t=1682961289",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/5317/b6350222ba223e970f35b60b99d241ad1eb88a4a/1749861261/dash_h264.mpd?t=1682961289",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/5317/b6350222ba223e970f35b60b99d241ad1eb88a4a/1749861261/hls_264_master.m3u8?t=1682961289",
                     "highlight": false
                 },
                 {
                     "id": 5734,
                     "name": "TF2 Mac Trailer",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/5734/movie.293x165.jpg?t=1519429807",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/5734/movie480.webm?t=1519429807",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/5734/movie_max.webm?t=1519429807"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/5734/movie480.mp4?t=1519429807",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/5734/movie_max.mp4?t=1519429807"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734/movie.293x165.jpg?t=1682961296",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/3657/38c00dc446deb086e0bf0e37dced7b322b2be179/1749861257/dash_av1.mpd?t=1682961296",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/3657/38c00dc446deb086e0bf0e37dced7b322b2be179/1749861257/dash_h264.mpd?t=1682961296",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/3657/38c00dc446deb086e0bf0e37dced7b322b2be179/1749861257/hls_264_master.m3u8?t=1682961296",
                     "highlight": false
                 },
                 {
-                    "id": 931,
-                    "name": "Team Fortress 2 Trailer 2",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/931/movie.jpg?t=1519429823",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/931/movie480.webm?t=1519429823",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/931/movie_max.webm?t=1519429823"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/931/movie480.mp4?t=1519429823",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/931/movie_max.mp4?t=1519429823"
-                    },
+                    "id": 923,
+                    "name": "Team Fortress 2 Trailer",
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/923/movie.jpg?t=1682961303",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/337/73d48cf3822ec20542eae592e36e42a80e287156/1749861207/dash_av1.mpd?t=1682961303",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/337/73d48cf3822ec20542eae592e36e42a80e287156/1749861207/dash_h264.mpd?t=1682961303",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/337/73d48cf3822ec20542eae592e36e42a80e287156/1749861207/hls_264_master.m3u8?t=1682961303",
                     "highlight": false
                 },
                 {
                     "id": 960,
                     "name": "Team Fortress 2: Meet the Heavy",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/960/movie.jpg?t=1519429832",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/960/movie480.webm?t=1519429832",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/960/movie_max.webm?t=1519429832"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/960/movie480.mp4?t=1519429832",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/960/movie_max.mp4?t=1519429832"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960/movie.jpg?t=1682961310",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/618/4582926c6061a224556bf6a984d270e15137ed3a/1749861208/dash_av1.mpd?t=1682961310",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/618/4582926c6061a224556bf6a984d270e15137ed3a/1749861208/dash_h264.mpd?t=1682961310",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/618/4582926c6061a224556bf6a984d270e15137ed3a/1749861208/hls_264_master.m3u8?t=1682961310",
                     "highlight": false
                 },
                 {
                     "id": 985,
                     "name": "Team Fortress 2: Meet the Soldier (English)",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/985/movie.jpg?t=1519429842",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/985/movie480.webm?t=1519429842",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/985/movie_max.webm?t=1519429842"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/985/movie480.mp4?t=1519429842",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/985/movie_max.mp4?t=1519429842"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/985/movie.jpg?t=1682961318",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/772/d18f06225ffe63bc2a32866f96c9a540c0d3c0a3/1749861209/dash_av1.mpd?t=1682961318",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/772/d18f06225ffe63bc2a32866f96c9a540c0d3c0a3/1749861209/dash_h264.mpd?t=1682961318",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/772/d18f06225ffe63bc2a32866f96c9a540c0d3c0a3/1749861209/hls_264_master.m3u8?t=1682961318",
                     "highlight": false
                 },
                 {
                     "id": 987,
                     "name": "Team Fortress 2: Meet the Engineer",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/987/movie.jpg?t=1519429853",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/987/movie480.webm?t=1519429853",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/987/movie_max.webm?t=1519429853"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/987/movie480.mp4?t=1519429853",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/987/movie_max.mp4?t=1519429853"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/987/movie.jpg?t=1682961325",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/797/9dc70246e050342cbacaffb9662c7a1d3176b829/1749861212/dash_av1.mpd?t=1682961325",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/797/9dc70246e050342cbacaffb9662c7a1d3176b829/1749861212/dash_h264.mpd?t=1682961325",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/797/9dc70246e050342cbacaffb9662c7a1d3176b829/1749861212/hls_264_master.m3u8?t=1682961325",
                     "highlight": false
                 },
                 {
                     "id": 997,
                     "name": "Team Fortress 2: Meet the Demoman",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/997/movie.jpg?t=1519429869",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/997/movie480.webm?t=1519429869",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/997/movie_max.webm?t=1519429869"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/997/movie480.mp4?t=1519429869",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/997/movie_max.mp4?t=1519429869"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997/movie.jpg?t=1682961340",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/840/bc4fcc2db331bbd1072f7602ebf1458c7efd642d/1749861212/dash_av1.mpd?t=1682961340",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/840/bc4fcc2db331bbd1072f7602ebf1458c7efd642d/1749861212/dash_h264.mpd?t=1682961340",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/840/bc4fcc2db331bbd1072f7602ebf1458c7efd642d/1749861212/hls_264_master.m3u8?t=1682961340",
                     "highlight": false
                 },
                 {
                     "id": 5032,
                     "name": "Team Fortress 2: Meet the Scout (English)",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/5032/movie.jpg?t=1519429900",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/5032/movie480.webm?t=1519429900",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/5032/movie_max.webm?t=1519429900"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/5032/movie480.mp4?t=1519429900",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/5032/movie_max.mp4?t=1519429900"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032/movie.jpg?t=1682961362",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/1039/daf37ed6e825e0778d4aced69887364a2cbaf899/1749861212/dash_av1.mpd?t=1682961362",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/1039/daf37ed6e825e0778d4aced69887364a2cbaf899/1749861212/dash_h264.mpd?t=1682961362",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/1039/daf37ed6e825e0778d4aced69887364a2cbaf899/1749861212/hls_264_master.m3u8?t=1682961362",
                     "highlight": false
                 },
                 {
                     "id": 5051,
                     "name": "Team Fortress 2: Meet the Sniper",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/5051/movie.293x165.jpg?t=1519429953",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/5051/movie480.webm?t=1519429953",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/5051/movie_max.webm?t=1519429953"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/5051/movie480.mp4?t=1519429953",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/5051/movie_max.mp4?t=1519429953"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051/movie.293x165.jpg?t=1682961398",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/1147/f85ffc0d4fb811b628e67f3e13f62f2b4010200a/1749861247/dash_av1.mpd?t=1682961398",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/1147/f85ffc0d4fb811b628e67f3e13f62f2b4010200a/1749861247/dash_h264.mpd?t=1682961398",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/1147/f85ffc0d4fb811b628e67f3e13f62f2b4010200a/1749861247/hls_264_master.m3u8?t=1682961398",
                     "highlight": false
                 },
                 {
                     "id": 5073,
                     "name": "Team Fortress 2: Meet the Sandvich",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/5073/movie.jpg?t=1519430028",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/5073/movie480.webm?t=1519430028",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/5073/movie_max.webm?t=1519430028"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/5073/movie480.mp4?t=1519430028",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/5073/movie_max.mp4?t=1519430028"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073/movie.jpg?t=1682961450",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/1263/dee0914b228d28ac72b94cbbe9055c1d20328297/1749861247/dash_av1.mpd?t=1682961450",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/1263/dee0914b228d28ac72b94cbbe9055c1d20328297/1749861247/dash_h264.mpd?t=1682961450",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/1263/dee0914b228d28ac72b94cbbe9055c1d20328297/1749861247/hls_264_master.m3u8?t=1682961450",
                     "highlight": false
                 },
                 {
                     "id": 5260,
                     "name": "Team Fortress 2: Meet the Spy",
-                    "thumbnail": "https://cdn.akamai.steamstatic.com/steam/apps/5260/movie.293x165.jpg?t=1519430068",
-                    "webm": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/5260/movie480.webm?t=1519430068",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/5260/movie_max.webm?t=1519430068"
-                    },
-                    "mp4": {
-                        "480": "http://cdn.akamai.steamstatic.com/steam/apps/5260/movie480.mp4?t=1519430068",
-                        "max": "http://cdn.akamai.steamstatic.com/steam/apps/5260/movie_max.mp4?t=1519430068"
-                    },
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260/movie.293x165.jpg?t=1682961477",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/440/1970/cff2e5d153164aeba36757d0d801f9e2ac97dcfc/1749861404/dash_av1.mpd?t=1682961477",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/440/1970/cff2e5d153164aeba36757d0d801f9e2ac97dcfc/1749861404/dash_h264.mpd?t=1682961477",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/440/1970/cff2e5d153164aeba36757d0d801f9e2ac97dcfc/1749861404/hls_264_master.m3u8?t=1682961477",
                     "highlight": false
                 }
             ],
             "recommendations": {
-                "total": 12297
+                "total": 48016
             },
             "achievements": {
                 "total": 520,
                 "highlighted": [
                     {
+                        "icon": "tf_play_game_everyclass.jpg",
+                        "localized_name": "Head of the Class",
+                        "archived": 0,
+                        "hidden": 0,
                         "name": "Head of the Class",
-                        "path": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/440/tf_play_game_everyclass.jpg"
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/440/tf_play_game_everyclass.jpg"
                     },
                     {
+                        "icon": "tf_play_game_everymap.jpg",
+                        "localized_name": "World Traveler",
+                        "archived": 0,
+                        "hidden": 0,
                         "name": "World Traveler",
-                        "path": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/440/tf_play_game_everymap.jpg"
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/440/tf_play_game_everymap.jpg"
                     },
                     {
+                        "icon": "tf_get_healpoints.jpg",
+                        "localized_name": "Team Doctor",
+                        "archived": 0,
+                        "hidden": 0,
                         "name": "Team Doctor",
-                        "path": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/440/tf_get_healpoints.jpg"
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/440/tf_get_healpoints.jpg"
                     },
                     {
+                        "icon": "tf_burn_playersinminimumtime.jpg",
+                        "localized_name": "Flamethrower",
+                        "archived": 0,
+                        "hidden": 0,
                         "name": "Flamethrower",
-                        "path": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/440/tf_burn_playersinminimumtime.jpg"
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/440/tf_burn_playersinminimumtime.jpg"
                     },
                     {
+                        "icon": "tf_get_turretkills.jpg",
+                        "localized_name": "Sentry Gunner",
+                        "archived": 0,
+                        "hidden": 0,
                         "name": "Sentry Gunner",
-                        "path": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/440/tf_get_turretkills.jpg"
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/440/tf_get_turretkills.jpg"
                     },
                     {
+                        "icon": "tf_kill_nemesis.jpg",
+                        "localized_name": "Nemesis",
+                        "archived": 0,
+                        "hidden": 0,
                         "name": "Nemesis",
-                        "path": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/440/tf_kill_nemesis.jpg"
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/440/tf_kill_nemesis.jpg"
                     },
                     {
+                        "icon": "tf_get_consecutivekills_nodeaths.jpg",
+                        "localized_name": "Hard to Kill",
+                        "archived": 0,
+                        "hidden": 0,
                         "name": "Hard to Kill",
-                        "path": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/440/tf_get_consecutivekills_nodeaths.jpg"
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/440/tf_get_consecutivekills_nodeaths.jpg"
                     },
                     {
+                        "icon": "tf_get_healed_byenemy.jpg",
+                        "localized_name": "Master of Disguise",
+                        "archived": 0,
+                        "hidden": 0,
                         "name": "Master of Disguise",
-                        "path": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/440/tf_get_healed_byenemy.jpg"
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/440/tf_get_healed_byenemy.jpg"
                     },
                     {
+                        "icon": "tf_play_game_friendsonly.jpg",
+                        "localized_name": "With Friends Like these...",
+                        "archived": 0,
+                        "hidden": 0,
                         "name": "With Friends Like these...",
-                        "path": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/440/tf_play_game_friendsonly.jpg"
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/440/tf_play_game_friendsonly.jpg"
                     },
                     {
+                        "icon": "tf_win_multiplegames.jpg",
+                        "localized_name": "Dynasty",
+                        "archived": 0,
+                        "hidden": 0,
                         "name": "Dynasty",
-                        "path": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/440/tf_win_multiplegames.jpg"
+                        "path": "https://shared.akamai.steamstatic.com/community_assets/images/apps/440/tf_win_multiplegames.jpg"
                     }
                 ]
             },
@@ -652,13 +643,52 @@ GET https://store.steampowered.com/api/appdetails?appids=440
                 "url": "http://steamcommunity.com/app/440",
                 "email": ""
             },
-            "background": "https://cdn.akamai.steamstatic.com/steam/apps/440/page_bg_generated_v6b.jpg?t=1592263852",
+            "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/440?t=1757348372",
+            "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/page_bg_raw.jpg?t=1757348372",
             "content_descriptors": {
-                "ids": [
-                    2,
-                    5
-                ],
-                "notes": "Includes cartoon violence and gore."
+                "ids": [],
+                "notes": null
+            },
+            "ratings": {
+                "usk": {
+                    "rating": "16"
+                },
+                "agcom": {
+                    "rating": "12",
+                    "descriptors": "Violenza"
+                },
+                "dejus": {
+                    "rating_generated": "1",
+                    "rating": "18",
+                    "required_age": "18",
+                    "banned": "0",
+                    "use_age_gate": "0",
+                    "descriptors": "Nudez\nViolência"
+                },
+                "steam_germany": {
+                    "rating_generated": "1",
+                    "rating": "16",
+                    "required_age": "16",
+                    "banned": "0",
+                    "use_age_gate": "0",
+                    "descriptors": "Gewalt"
+                },
+                "igrs": {
+                    "rating_generated": "1",
+                    "rating": "18",
+                    "required_age": "18",
+                    "banned": "0",
+                    "use_age_gate": "0",
+                    "descriptors": "Interaksi Daring\nKekerasan"
+                },
+                "steam_australia": {
+                    "rating_generated": "1",
+                    "rating": "M",
+                    "required_age": "15",
+                    "banned": "0",
+                    "use_age_gate": "0",
+                    "descriptors": "Mild Nudity\nMild Violence"
+                }
             }
         }
     }

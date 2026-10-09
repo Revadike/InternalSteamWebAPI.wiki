@@ -15,16 +15,16 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `month` | string | `TODO` | `TODO` |
-> | `day` | string | `TODO` | `TODO` |
-> | `year` | string | `TODO` | `TODO` |
+> | `month` | string | No | `TODO` |
+> | `day` | string | No | `TODO` |
+> | `year` | string | No | `TODO` |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | boolean | `TODO` |
-> | `cookie` | string | `TODO` |
+> | `success` | boolean | Whether the request was successful |
+> | `cookie` | string | The cookie |
 
 ## Example
 ```
@@ -33,6 +33,6 @@ GET https://store.steampowered.com/api/createagegatecookie?month=1&day=1&year=19
 ```json
 {
     "success": true,
-    "cookie": "1-January-1970"
+    "cookie": "a0b1c2d3e4f5g6h7i8j9klmn"
 }
 ```

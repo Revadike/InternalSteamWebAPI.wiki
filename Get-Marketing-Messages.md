@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -15,27 +15,27 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
-> | `gids` | string | `TODO` | `TODO` |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
+> | `gids` | string | No | Comma-separated list of 64-bit IDs |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `[]gid` | string | `TODO` |
-> | `[]linkurl` | string | `TODO` |
-> | `[]button_text` | string | `TODO` |
+> | `[]gid` | string | The 64-bit ID of the message |
+> | `[]linkurl` | string | The link URL |
+> | `[]button_text` | string | The button text |
 > | `[]partner` | string | `TODO` |
-> | `[]legal_text` | string | `TODO` |
-> | `[]image` | string | `TODO` |
-> | `[]association` | object | `TODO` |
-> | `[]association.type` | number | `TODO` |
-> | `[]association.id` | number | `TODO` |
-> | `[]windows` | boolean | `TODO` |
-> | `[]mac` | boolean | `TODO` |
-> | `[]linux` | boolean | `TODO` |
-> | `[]full_gamepad` | boolean | `TODO` |
+> | `[]legal_text` | string | The legal text |
+> | `[]image` | string | URL of the image |
+> | `[]association` | object | The association |
+> | `[]association.type` | number | The type |
+> | `[]association.id` | number | The unique identifier |
+> | `[]windows` | boolean | Whether it supports Windows |
+> | `[]mac` | boolean | Whether it supports macOS |
+> | `[]linux` | boolean | Whether it supports Linux |
+> | `[]full_gamepad` | boolean | Whether it has full gamepad support |
 
 ## Example
 ```
@@ -96,8 +96,8 @@ GET https://store.steampowered.com/api/messages/?cc=NL&l=english&gids=8289723263
         },
         "windows": true,
         "mac": true,
-        "linux": false,
-        "full_gamepad": false
+        "linux": true,
+        "full_gamepad": true
     },
     {
         "gid": "4912530843213122558",
@@ -177,7 +177,7 @@ GET https://store.steampowered.com/api/messages/?cc=NL&l=english&gids=8289723263
         "windows": true,
         "mac": false,
         "linux": false,
-        "full_gamepad": false
+        "full_gamepad": true
     },
     {
         "gid": "2010781778034165194",
@@ -237,22 +237,6 @@ GET https://store.steampowered.com/api/messages/?cc=NL&l=english&gids=8289723263
         "association": {
             "type": 1,
             "id": 1643320
-        },
-        "windows": true,
-        "mac": false,
-        "linux": false,
-        "full_gamepad": true
-    },
-    {
-        "gid": "6105827301041667419",
-        "linkurl": "https://store.steampowered.com/app/109600",
-        "button_text": "Click for details",
-        "partner": "Perfect World Entertainment",
-        "legal_text": "&copy; 2021 Valve Corporation and Perfect World Entertainment.<br />\r\nAll Trademarks are property of their respective owners in the US and other countries.",
-        "image": "https://cdn.akamai.steamstatic.com/steam/marketing/6105827301041667419/images/english.jpg",
-        "association": {
-            "type": 1,
-            "id": 109600
         },
         "windows": true,
         "mac": false,

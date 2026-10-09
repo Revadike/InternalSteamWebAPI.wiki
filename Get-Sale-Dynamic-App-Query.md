@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -15,79 +15,83 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
-> | `clanAccountID` | number | `TODO` | `TODO` |
-> | `clanAnnouncementGID` | number | `TODO` | `TODO` |
-> | `flavor` | string | `TODO` | `TODO` |
-> | `strFacetFilter` | string | `TODO` | `TODO` |
-> | `start` | number | `TODO` | `TODO` |
-> | `count` | number | `TODO` | `TODO` |
-> | `tabuniqueid` | number | `TODO` | `TODO` |
-> | `return_capsules` | boolean | `TODO` | `TODO` |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
+> | `clanAccountID` | number | No | The 32-bit account ID of the group |
+> | `clanAnnouncementGID` | number | No | `TODO` |
+> | `flavor` | string | No | `TODO` |
+> | `strFacetFilter` | string | No | `TODO` |
+> | `start` | number | No | The starting offset |
+> | `count` | number | Yes | The number of items |
+> | `tabuniqueid` | number | No | `TODO` |
+> | `return_capsules` | boolean | No | `TODO` |
 > | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
-> | `bForceUseSaleTag` | boolean | `TODO` | `TODO` |
-> | `strContentHub` | string | `TODO` | `TODO` |
-> | `bRequestFacetCounts` | boolean | `TODO` | `TODO` |
-> | `bContentHubDiscountedOnly` | string | `TODO` | `TODO` |
+> | `bForceUseSaleTag` | boolean | No | `TODO` |
+> | `strContentHub` | string | No | The content hub identifier |
+> | `bRequestFacetCounts` | boolean | No | Whether to request facet counts |
+> | `bContentHubDiscountedOnly` | string | No | Whether to only include discounted content hub items |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `appids[]` | array | `TODO` |
-> | `faceting` | object | `TODO` |
-> | `faceting.:TODO` | string | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `appids[]` | array | Array of Steam [AppIDs](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `faceting` | object | The faceting information |
+> | `faceting.:facetname` | string | A facet value, keyed by facet name |
 > | `app_info[]` | array | `TODO` |
-> | `app_info[].appid` | number | `TODO` |
-> | `app_info[].type` | string | `TODO` |
-> | `app_info[].title` | string | `TODO` |
-> | `app_info[].capsule` | string | `TODO` |
-> | `app_info[].main_capsule` | string | `TODO` |
-> | `app_info[].tiny_capsule` | string | `TODO` |
-> | `app_info[].subid` | string | `TODO` |
-> | `app_info[].orig_price_in_cents` | object | `TODO` |
-> | `app_info[].orig_price` | object | `TODO` |
-> | `app_info[].price_in_cents` | object | `TODO` |
-> | `app_info[].price` | string | `TODO` |
-> | `app_info[].is_free` | boolean | `TODO` |
-> | `app_info[].library_asset` | string | `TODO` |
-> | `app_info[].discount_percent` | string | `TODO` |
-> | `app_info[].rt_release_date` | number | `TODO` |
-> | `app_info[].release` | string | `TODO` |
-> | `app_info[].reviews_filtered` | object | `TODO` |
-> | `app_info[].reviews_filtered.num_reviews` | number | `TODO` |
-> | `app_info[].reviews_filtered.num_positive` | number | `TODO` |
-> | `app_info[].reviews_filtered.score` | number | `TODO` |
-> | `app_info[].reviews_filtered.label` | string | `TODO` |
-> | `app_info[].reviews_unfiltered` | object | `TODO` |
-> | `app_info[].reviews_unfiltered.num_reviews` | number | `TODO` |
-> | `app_info[].reviews_unfiltered.num_positive` | number | `TODO` |
-> | `app_info[].reviews_unfiltered.score` | number | `TODO` |
-> | `app_info[].reviews_unfiltered.label` | string | `TODO` |
-> | `app_info[].content_descriptors[]` | array | `TODO` |
-> | `app_info[].available_windows` | boolean | `TODO` |
-> | `app_info[].available_mac` | boolean | `TODO` |
-> | `app_info[].available_linux` | boolean | `TODO` |
-> | `app_info[].screenshot_list[]` | array | `TODO` |
-> | `app_info[].microtrailer` | string | `TODO` |
-> | `app_info[].microtrailer_mp4` | string | `TODO` |
-> | `app_info[].button_action` | string | `TODO` |
-> | `app_info[].tags[]` | array | `TODO` |
-> | `app_info[].tags[].name` | string | `TODO` |
-> | `app_info[].tags[].tagid` | number | `TODO` |
-> | `app_info[].app_to_run` | number | `TODO` |
-> | `app_info[].coming_soon` | boolean | `TODO` |
-> | `app_info[].early_access` | boolean | `TODO` |
-> | `app_info[].no_main_cap` | boolean | `TODO` |
-> | `app_info[].required_age` | string | `TODO` |
-> | `app_info[].support_vrhmd` | boolean | `TODO` |
-> | `app_info[].support_vrhmd_only` | boolean | `TODO` |
-> | `app_info[].creator_clan_ids[]` | array | `TODO` |
-> | `app_info[].localized_langs[]` | array | `TODO` |
+> | `app_info[].appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `app_info[].type` | string | The type |
+> | `app_info[].title` | string | The title |
+> | `app_info[].capsule` | string | URL of the capsule image |
+> | `app_info[].main_capsule` | string | URL of the main capsule image |
+> | `app_info[].tiny_capsule` | string | URL of the tiny capsule image |
+> | `app_info[].subid` | string | The subscription ID |
+> | `app_info[].orig_price_in_cents` | object | The original price (in cents) |
+> | `app_info[].orig_price` | object | The original price |
+> | `app_info[].price_in_cents` | object | The price (in cents) |
+> | `app_info[].price` | string | The price |
+> | `app_info[].is_free` | boolean | Whether the app is free |
+> | `app_info[].library_asset` | string | URL of the library asset |
+> | `app_info[].discount_percent` | string | The discount percentage |
+> | `app_info[].rt_release_date` | number | Unix timestamp of the release date |
+> | `app_info[].release` | string | The release date (formatted) |
+> | `app_info[].reviews_filtered` | object | The filtered reviews |
+> | `app_info[].reviews_filtered.num_reviews` | number | The number of reviews |
+> | `app_info[].reviews_filtered.num_positive` | number | The number of positive reviews |
+> | `app_info[].reviews_filtered.score` | number | The score |
+> | `app_info[].reviews_filtered.label` | string | The label |
+> | `app_info[].reviews_unfiltered` | object | The unfiltered reviews |
+> | `app_info[].reviews_unfiltered.num_reviews` | number | The number of reviews |
+> | `app_info[].reviews_unfiltered.num_positive` | number | The number of positive reviews |
+> | `app_info[].reviews_unfiltered.score` | number | The score |
+> | `app_info[].reviews_unfiltered.label` | string | The label |
+> | `app_info[].content_descriptors[]` | array | The content descriptors |
+> | `app_info[].available_windows` | boolean | Whether it is available on Windows |
+> | `app_info[].available_mac` | boolean | Whether it is available on macOS |
+> | `app_info[].available_linux` | boolean | Whether it is available on Linux |
+> | `app_info[].screenshot_list[]` | array | The list of screenshots |
+> | `app_info[].microtrailer` | string | URL of the micro trailer |
+> | `app_info[].microtrailer_mp4` | string | URL of the micro trailer (MP4) |
+> | `app_info[].button_action` | string | The button action |
+> | `app_info[].tags[]` | array | The tags |
+> | `app_info[].tags[].name` | string | The name |
+> | `app_info[].tags[].tagid` | number | The tag ID |
+> | `app_info[].app_to_run` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) to launch |
+> | `app_info[].coming_soon` | boolean | `true` if unreleased, `false` if released |
+> | `app_info[].early_access` | boolean | Whether the app is in early access |
+> | `app_info[].no_main_cap` | boolean | Whether the main capsule is missing |
+> | `app_info[].required_age` | string | The required age |
+> | `app_info[].support_vrhmd` | boolean | Whether it supports VR headsets |
+> | `app_info[].support_vrhmd_only` | boolean | Whether it only supports VR headsets |
+> | `app_info[].creator_clan_ids[]` | array | The account IDs of the creator groups |
+> | `app_info[].localized_langs[]` | array | The localized languages |
 > | `solr_index` | number | `TODO` |
-> | `possible_has_more` | boolean | `TODO` |
+> | `possible_has_more` | boolean | `true` if more results are available |
+> | `store_item_keys[]` | array | The store item keys |
+> | `multifaceting[]` | array | The multi-facet data |
+> | `match_count` | number | The number of matches |
+> | `request` | string | The request identifier |
 
 ## Example
 ```

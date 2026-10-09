@@ -30,6 +30,6 @@ POST https://store.steampowered.com/account/removelicense { sessionid: "a0b1c2d3
 ```
 ```json
 {
-    "success": 1
+    "success": 29
 }
 ```

@@ -15,28 +15,28 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `cc` | string | `TODO` | Country code |
-> | `l` | string | `TODO` | Language |
-> | `cart` | string | `TODO` | `TODO` |
+> | `cc` | string | No | The country code of the region (e.g. `US`) |
+> | `l` | string | No | Language |
+> | `cart` | string | No | `TODO` |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `cart` | object | `TODO` |
-> | `cart.gid` | string | `TODO` |
-> | `cart.packages[]` | array | `TODO` |
+> | `cart.gid` | string | The 64-bit ID of the cart |
+> | `cart.packages[]` | array | The packages |
 > | `cart.packages[].lineitemid` | string | `TODO` |
-> | `cart.packages[].packageid` | number | `TODO` |
-> | `cart.packages[].name` | string | `TODO` |
-> | `cart.packages[].price` | object | `TODO` |
-> | `cart.packages[].price.currency` | string | `TODO` |
-> | `cart.packages[].price.initial` | number | `TODO` |
-> | `cart.packages[].price.final` | number | `TODO` |
-> | `cart.packages[].price.discount_percent` | number | `TODO` |
+> | `cart.packages[].packageid` | number | The Steam package ID |
+> | `cart.packages[].name` | string | The name |
+> | `cart.packages[].price` | object | The price |
+> | `cart.packages[].price.currency` | string | The currency code |
+> | `cart.packages[].price.initial` | number | The pre-discount price |
+> | `cart.packages[].price.final` | number | The post-discount price |
+> | `cart.packages[].price.discount_percent` | number | The discount percentage |
 > | `cart.enable_self_purchase` | boolean | `TODO` |
 > | `cart.enable_gift_purchase` | boolean | `TODO` |
-> | `success` | boolean | `TODO` |
+> | `success` | boolean | Whether the request was successful |
 
 ## Example
 ```

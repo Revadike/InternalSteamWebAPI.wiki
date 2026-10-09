@@ -21,18 +21,20 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `appid` | number | `TODO` |
-> | `clanAccountID` | number | `TODO` |
-> | `clanSteamIDString` | string | `TODO` |
-> | `member_count` | number | `TODO` |
-> | `vanity_url` | string | `TODO` |
-> | `is_ogg` | boolean | `TODO` |
-> | `is_creator_home` | number | `TODO` |
-> | `is_curator` | boolean | `TODO` |
-> | `has_visible_store_page` | boolean | `TODO` |
-> | `avatar_full_url` | string | `TODO` |
-> | `group_name` | string | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `clanAccountID` | number | The 32-bit account ID of the group |
+> | `clanSteamIDString` | string | The 64-bit SteamID of the group |
+> | `member_count` | number | The number of members |
+> | `vanity_url` | string | The vanity URL |
+> | `is_ogg` | boolean | Whether it is an Official Game Group |
+> | `is_creator_home` | number | Whether it has a creator home |
+> | `is_curator` | boolean | Whether it is a curator |
+> | `has_visible_store_page` | boolean | Whether it has a visible store page |
+> | `avatar_full_url` | string | URL of the full-size avatar |
+> | `avatar_medium_url` | string | URL of the medium avatar |
+> | `partner_events_enabled` | boolean | Whether partner events are enabled |
+> | `group_name` | string | The name of the group |
 
 ## Example
 ```
@@ -44,13 +46,15 @@ GET https://steamcommunity.com/ogg/730/ajaxgetvanityandclanid/
     "appid": 730,
     "clanAccountID": 3381077,
     "clanSteamIDString": "103582791432902485",
-    "member_count": 2911025,
+    "member_count": 4951119,
     "vanity_url": "CSGO",
     "is_ogg": true,
     "is_creator_home": 0,
     "is_curator": false,
     "has_visible_store_page": true,
-    "avatar_full_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/avatars/69/69f7ebe2735c366c65c0b33dae00e12dc40edbe4_full.jpg",
-    "group_name": "Counter-Strike: Global Offensive"
+    "avatar_full_url": "https://avatars.fastly.steamstatic.com/8dbc71957312bbd3baea65848b545be9eae2a355_full.jpg",
+    "avatar_medium_url": "https://avatars.fastly.steamstatic.com/8dbc71957312bbd3baea65848b545be9eae2a355_medium.jpg",
+    "group_name": "Counter-Strike 2",
+    "partner_events_enabled": true
 }
 ```

@@ -22,31 +22,31 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `purchase_result_details` | number | `TODO` |
-> | `purchase_receipt_info` | object | `TODO` |
-> | `purchase_receipt_info.transactionid` | string | `TODO` |
-> | `purchase_receipt_info.packageid` | number | `TODO` |
-> | `purchase_receipt_info.purchase_status` | number | `TODO` |
-> | `purchase_receipt_info.result_detail` | number | `TODO` |
-> | `purchase_receipt_info.transaction_time` | number | `TODO` |
-> | `purchase_receipt_info.payment_method` | number | `TODO` |
-> | `purchase_receipt_info.base_price` | string | `TODO` |
-> | `purchase_receipt_info.total_discount` | string | `TODO` |
-> | `purchase_receipt_info.tax` | string | `TODO` |
-> | `purchase_receipt_info.shipping` | string | `TODO` |
+> | `purchase_result_details` | number | The purchase result details |
+> | `purchase_receipt_info` | object | The purchase receipt information |
+> | `purchase_receipt_info.transactionid` | string | The transaction ID |
+> | `purchase_receipt_info.packageid` | number | The Steam package ID |
+> | `purchase_receipt_info.purchase_status` | number | The purchase status |
+> | `purchase_receipt_info.result_detail` | number | The result detail |
+> | `purchase_receipt_info.transaction_time` | number | The transaction time |
+> | `purchase_receipt_info.payment_method` | number | The payment method |
+> | `purchase_receipt_info.base_price` | string | The base price |
+> | `purchase_receipt_info.total_discount` | string | The total discount |
+> | `purchase_receipt_info.tax` | string | The tax amount |
+> | `purchase_receipt_info.shipping` | string | The shipping amount |
 > | `purchase_receipt_info.currency_code` | number | `TODO` |
-> | `purchase_receipt_info.country_code` | string | `TODO` |
-> | `purchase_receipt_info.error_headline` | string | `TODO` |
-> | `purchase_receipt_info.error_string` | string | `TODO` |
-> | `purchase_receipt_info.error_link_text` | string | `TODO` |
-> | `purchase_receipt_info.error_link_url` | string | `TODO` |
-> | `purchase_receipt_info.error_appid` | number | `TODO` |
-> | `purchase_receipt_info.line_items[]` | array | `TODO` |
-> | `purchase_receipt_info.line_items[].packageid` | number | `TODO` |
-> | `purchase_receipt_info.line_items[].appid` | number | `TODO` |
-> | `purchase_receipt_info.line_items[].line_item_description` | string | `TODO` |
-> | `success` | number | `TODO` |
-> | `rwgrsn` | number | `TODO` |
+> | `purchase_receipt_info.country_code` | string | The country code |
+> | `purchase_receipt_info.error_headline` | string | The error headline |
+> | `purchase_receipt_info.error_string` | string | The error string |
+> | `purchase_receipt_info.error_link_text` | string | The error link text |
+> | `purchase_receipt_info.error_link_url` | string | The error link URL |
+> | `purchase_receipt_info.error_appid` | number | The error app ID |
+> | `purchase_receipt_info.line_items[]` | array | The line items |
+> | `purchase_receipt_info.line_items[].packageid` | number | The Steam package ID |
+> | `purchase_receipt_info.line_items[].appid` | number | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
+> | `purchase_receipt_info.line_items[].line_item_description` | string | The line item description |
+> | `success` | number | Whether the request was successful |
+> | `rwgrsn` | number | The revision number (internal) |
 
 ## Example
 ```
@@ -60,7 +60,7 @@ POST https://store.steampowered.com/account/ajaxregisterkey { product_key: "TZV5
         "packageid": 4294967295,
         "purchase_status": 2,
         "result_detail": 9,
-        "transaction_time": 1632363621,
+        "transaction_time": 1791570072,
         "payment_method": 1,
         "base_price": "0",
         "total_discount": "0",

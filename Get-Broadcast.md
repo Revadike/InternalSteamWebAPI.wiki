@@ -4,7 +4,7 @@
 > *No known rate limit*
 
 ## Request
-> **Authenticated**: `TODO`
+> **Authenticated**: No
 > 
 > **Method**: `GET`
 > 
@@ -15,27 +15,27 @@
 > **Query Parameters**:
 > | **Name** | **Type** | **Required** | **Description** |
 > |:---|:---|:---|:---|
-> | `steamid` | string | `TODO` | `TODO` |
-> | `broadcastid` | string | `TODO` | `TODO` |
-> | `location` | string | `TODO` | `TODO` |
+> | `steamid` | string | Yes | The 64-bit SteamID |
+> | `broadcastid` | string | No | The broadcast ID |
+> | `location` | string | No | `TODO` |
 
 ## Response
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | `TODO` |
-> | `appid` | string | `TODO` |
+> | `success` | number | Whether the request was successful |
+> | `appid` | string | The Steam [AppID](https://developer.valvesoftware.com/wiki/Steam_Application_IDs) |
 > | `app_title` | string | `TODO` |
-> | `title` | string | `TODO` |
-> | `viewer_count` | number | `TODO` |
+> | `title` | string | The title |
+> | `viewer_count` | number | The number of viewers |
 > | `permission` | number | `TODO` |
-> | `is_rtmp` | number | `TODO` |
+> | `is_rtmp` | number | Whether the broadcast is RTMP |
 > | `seconds_delay` | number | `TODO` |
 > | `is_publisher` | number | `TODO` |
 > | `thumbnail_url` | string | `TODO` |
 > | `update_interval` | number | `TODO` |
 > | `is_online` | boolean | `TODO` |
-> | `is_replay` | number | `TODO` |
+> | `is_replay` | number | Whether the broadcast is a replay |
 
 ## Example
 ```
