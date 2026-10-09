@@ -221,21 +221,22 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * `TODO` /api/removefromcart
  * `TODO` /api/setcouponforcartlineitem
 
-# About group & profiles endpoints
+# Group & profile endpoints
 These endpoints may use the following URL variations:
  * Group: `/gid/:groupid/*`
     * Also accepts: `/groups/:vanity_url/*`, `/ogg/:appid/*` (if ogg), `/games/:vanity_url/*` (if ogg)
  * Profiles: `/profiles/:steamid/*`
     * Also accepts: `/id/:vanity_url/*` (if custom URL set), `/my/*` (if logged in)
 
-# About global rate limits & domains
- * `store.steampowered.com`: There's a limit to 300 store requests per 5 mins.
+# Rate limits
+ * `store.steampowered.com`: There's a global limit to 300 store requests per 5 mins.
+ * Additional rate limits are listed in the individual endpoint pages.
 
-# About HTTP methods
+# HTTP methods
 Some endpoints support multiple HTTP methods.
 The displayed method is determined using the following priority order:
  1. `GET`
  2. `POST`
 
-# About Authentication
+# Authentication
 An endpoint is authenticated when it behaves differently when the user is logged in. This is typically reflected in the returned data. Additionally, an endpoint may not even work without an authenticated user.
