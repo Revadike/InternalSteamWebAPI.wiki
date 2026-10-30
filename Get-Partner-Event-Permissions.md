@@ -1,5 +1,7 @@
 # GET /gid/:gid/ajaxgetpartnereventpermissions/
 
+Returns the authenticated user's permissions for the group's partner events.
+
 ## Rate limits
 > *No known rate limit*
 
@@ -16,6 +18,11 @@
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
 > | `:gid` | number | The group ID |
+>
+> **Headers**:
+> | **Name** | **Required** | **Description** |
+> |:---|:---|:---|
+> | `X-Requested-With` | Yes | Use `XMLHttpRequest` as value (mandatory) |
 
 ## Response
 > ### 200 OK
