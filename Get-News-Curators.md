@@ -61,7 +61,7 @@ GET https://store.steampowered.com/events/ajaxgetnewscurators?origin=https:%2F%2
             "clanAccountID": 33526,
             "followers": 314387
         },
-        ...
+        // ...
     ],
     "groupvanityinfo": [
         {
@@ -82,7 +82,7 @@ GET https://store.steampowered.com/events/ajaxgetnewscurators?origin=https:%2F%2
             "creator_page_bg_url": "https://clan.fastly.steamstatic.com/images/1850/a0ee410874be6c84accf59a7e3dcdf09edcaafd7.jpg",
             "partner_events_enabled": true
         },
-        ...
+        // ...
     ]
 }
 ```
