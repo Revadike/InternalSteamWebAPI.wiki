@@ -17,19 +17,35 @@
 > |:---|:---|:---|:---|
 > | `cc` | string | No | The country code of the region (e.g. `US`) |
 > | `l` | string | No | Language |
+> | `rgExcludedContentDescriptors[]` | array | No | Content descriptor IDs to exclude; empty when the adult content age gate is confirmed |
 > | `clanAccountID` | number | No | The 32-bit account ID of the group |
-> | `clanAnnouncementGID` | number | No | `TODO` |
-> | `flavor` | string | No | `TODO` |
-> | `strFacetFilter` | string | No | `TODO` |
+> | `clanAnnouncementGID` | number | No | The 64-bit ID of the event the sale page belongs to |
+> | `flavor` | string | No | The recommendation flavor (e.g. `popularpurchased`); `ml_wishlist_recommender` and `ml_playtime_recommender` are handled by the per-user variant of this endpoint |
+> | `strFacetFilter` | string | No | The facet filter query |
 > | `start` | number | No | The starting offset |
 > | `count` | number | Yes | The number of items |
-> | `tabuniqueid` | number | No | `TODO` |
-> | `return_capsules` | boolean | No | `TODO` |
+> | `tabuniqueid` | number | No | The unique identifier of the sale page tab |
+> | `sectionuniqueid` | number | No | The unique identifier of the sale page section |
+> | `return_capsules` | boolean | No | Whether to return app capsules |
+> | `search` | string | No | The search text, used when the flavor is a search |
 > | `origin` | string | No | The origin URL, changes the `Access-Control-Allow-Origin` header in the response |
-> | `bForceUseSaleTag` | boolean | No | `TODO` |
-> | `strContentHub` | string | No | The content hub identifier |
+> | `strContentHubType` | string | No | The content hub type (e.g. `space`) |
+> | `strContentHubCategory` | string | No | The content hub category |
+> | `nContentHubTagID` | number | No | The content hub tag ID |
+> | `bContentHubDiscountedOnly` | boolean | No | Whether to only include discounted content hub items |
+> | `strTabFilter` | string | No | The filter configured for the sale page tab |
+> | `strSectionFilter` | string | No | The filter configured for the sale page section |
+> | `bPrioritizeDiscounts` | boolean | No | Whether to prioritize discounted items |
 > | `bRequestFacetCounts` | boolean | No | Whether to request facet counts |
-> | `bContentHubDiscountedOnly` | string | No | Whether to only include discounted content hub items |
+> | `prune_list_optin_name` | string | No | The name of the opt-in prune list |
+> | `optin_tagid` | number | No | The opt-in tag ID |
+> | `optin_prune_tagid` | number | No | The tag ID to prune from the opt-in list |
+> | `optin_only` | boolean | No | Whether to only return opted-in items |
+> | `controller_category` | number | No | The numeric controller category |
+> | `bUseCreatorHomeApps` | boolean | No | Whether to use the apps of the creator's home page |
+> | `bAllowDemos` | boolean | No | Whether to allow demos |
+> | `bForceUseSaleTag` | boolean | No | Legacy parameter; still accepted but no longer sent by the current client |
+> | `strContentHub` | string | No | Legacy parameter; the content hub identifier. Still accepted but no longer sent by the current client (replaced by `strContentHubType`) |
 
 ## Response
 > ### 200 OK
