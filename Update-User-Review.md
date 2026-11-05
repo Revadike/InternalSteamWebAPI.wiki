@@ -31,10 +31,14 @@ Updates the current user's own review.
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | Whether the request was successful |
+> | `success` | number | Whether the request was successful:<br><ul><li>`1` = success</li><li>`15` = the request was denied (e.g. the review does not belong to the authenticated user)</li><li>`21` = not logged in</li></ul> |
 
 ## Example
 ```
 POST https://steamcommunity.com/userreviews/update/94916226 { is_public: true, sessionid: "a0b1c2d3e4f5g6h7i8j9klmn" }
 ```
-`TODO`
+```json
+{
+    "success": 15
+}
+```

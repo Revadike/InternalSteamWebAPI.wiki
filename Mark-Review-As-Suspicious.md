@@ -28,10 +28,14 @@ Marks a review as suspicious.
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | Whether the request was successful |
+> | `success` | number | Whether the request was successful:<br><ul><li>`1` = success</li><li>`15` = the account lacks moderator privileges</li><li>`21` = not logged in</li><li>`24` = the account does not meet the requirements</li></ul> |
 
 ## Example
 ```
 POST https://steamcommunity.com/userreviews/markassuspicious/236692607 { sessionid: "a0b1c2d3e4f5g6h7i8j9klmn" }
 ```
-`TODO`
+```json
+{
+    "success": 15
+}
+```

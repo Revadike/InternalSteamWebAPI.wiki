@@ -29,10 +29,14 @@ Reports a review for violating the Steam Terms of Service or Online Conduct Rule
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | Whether the request was successful |
+> | `success` | number | Whether the request was successful:<br><ul><li>`1` = success</li><li>`21` = not logged in</li><li>`24` = the account does not meet the feature requirements</li></ul> |
 
 ## Example
 ```
-POST https://steamcommunity.com/userreviews/report/236692607 { reportnote: "Off-topic review", sessionid: "a0b1c2d3e4f5g6h7i8j9klmn" }
+POST https://steamcommunity.com/userreviews/report/236692607 { reportnote: "Documentation probe", sessionid: "a0b1c2d3e4f5g6h7i8j9klmn" }
 ```
-`TODO`
+```json
+{
+    "success": 24
+}
+```

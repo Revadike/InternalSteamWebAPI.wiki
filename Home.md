@@ -295,6 +295,7 @@ Please, check out the [README.md](/Revadike/InternalSteamWebAPI/blob/master/READ
  * POST [/userreviews/cleardeveloperflag/:recommendationid](/Revadike/InternalSteamWebAPI/wiki/Clear-Review-Developer-Flag) ([*](#documentation))
  * POST [/userreviews/markassuspicious/:recommendationid](/Revadike/InternalSteamWebAPI/wiki/Mark-Review-As-Suspicious) ([*](#documentation))
  * POST [/userreviews/moderate/:recommendationid](/Revadike/InternalSteamWebAPI/wiki/Moderate-User-Review) ([*](#documentation))
+ * POST [/userreviews/rate/:recommendationid](/Revadike/InternalSteamWebAPI/wiki/Rate-User-Review) ([*](#documentation))
  * POST [/userreviews/report/:recommendationid](/Revadike/InternalSteamWebAPI/wiki/Report-User-Review) ([*](#documentation))
  * POST [/userreviews/setdeveloperresponse/:recommendationid](/Revadike/InternalSteamWebAPI/wiki/Set-Review-Developer-Response) ([*](#documentation))
  * POST [/userreviews/update/:recommendationid](/Revadike/InternalSteamWebAPI/wiki/Update-User-Review) ([*](#documentation))
