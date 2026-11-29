@@ -45,11 +45,11 @@ Returns the active listings for an item.
 > | `[0].filters` | object | No | Facet filters, keyed by facet category |
 > | `[0].accessoryFilters` | object | No | Accessory filters, keyed by accessory type |
 > | `[0].propertyFilters` | object | No | Asset-property filters keyed by property ID, e.g. `{ "2": { "property_id": 2, "float_min": 0, "float_max": 0.07 } }` |
-> | `[0].propertyFilters.<property_id>.property_id` | number | Yes | The asset property ID from the item's `AssetPropertySchema` |
-> | `[0].propertyFilters.<property_id>.float_min` | number | No | The minimum float value |
-> | `[0].propertyFilters.<property_id>.float_max` | number | No | The maximum float value |
-> | `[0].propertyFilters.<property_id>.int_min` | number | No | The minimum integer property value |
-> | `[0].propertyFilters.<property_id>.int_max` | number | No | The maximum integer property value |
+> | `[0].propertyFilters.:property_id.property_id` | number | Yes | The asset property ID from the item's `AssetPropertySchema` |
+> | `[0].propertyFilters.:property_id.float_min` | number | No | The minimum float value |
+> | `[0].propertyFilters.:property_id.float_max` | number | No | The maximum float value |
+> | `[0].propertyFilters.:property_id.int_min` | number | No | The minimum integer property value |
+> | `[0].propertyFilters.:property_id.int_max` | number | No | The maximum integer property value |
 
 ## Response
 > ### 200 OK
