@@ -1,6 +1,6 @@
 # POST /market/createbuyorder
 
-Creates a buy order on the Community Market.
+Creates a Community Market buy order. Commodity items use this flow.
 
 ## Rate limits
 > *No known rate limit*
@@ -39,8 +39,8 @@ Creates a buy order on the Community Market.
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `success` | number | Whether the request was successful (`1` = created) |
-> | `buy_orderid` | number | The buy order ID |
+> | `success` | number | Whether the request was successful (`1` = created). The order may match available sell listings immediately. |
+> | `buy_orderid` | number | The buy order ID. Check [Get-Buy-Order-Status](/Revadike/InternalSteamWebAPI/wiki/Get-Buy-Order-Status) for its purchase status and remaining quantity. |
 
 > ### 400 Bad Request
 > The response body is `[]`.

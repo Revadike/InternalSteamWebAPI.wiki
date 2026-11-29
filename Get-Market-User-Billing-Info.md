@@ -20,6 +20,14 @@ Returns the authenticated user's billing information for the Community Market.
 > |:---|:---|:---|
 > | `require_billing_info` | boolean | Whether billing information is required |
 > | `country_code` | string | The billing country code |
+> | `billing_address` | object | The saved billing address, when configured |
+> | `billing_address.firstname` | string | The saved first name |
+> | `billing_address.lastname` | string | The saved last name |
+> | `billing_address.address1` | string | The saved street address |
+> | `billing_address.address2` | string | The second address line |
+> | `billing_address.city` | string | The saved city |
+> | `billing_address.state` | string | The saved state or province |
+> | `billing_address.postcode` | string | The saved postal code |
 > | `billing_states` | object | The billing states, keyed by `:state` |
 > | `billing_states.:state.state_code` | string | The state code |
 > | `billing_states.:state.support_shipping` | number | Whether shipping is supported |
@@ -48,6 +56,9 @@ Returns the authenticated user's billing information for the Community Market.
 > | `ssa.latest_accepted` | boolean | Whether the latest agreement was accepted |
 > | `ssa.eu_ssa` | boolean | Whether the EU agreement applies |
 > | `confirmation_type` | number | The confirmation type |
+> | `tax_rate` | object | Tax settings for the market fee |
+> | `tax_rate.tradefee_addtax` | boolean or number | Whether tax is added to the market fee |
+> | `tax_rate.tradefee_taxrate` | number | The tax rate applied to the market fee, in percent |
 
 ## Example
 ```

@@ -1,6 +1,6 @@
 # POST /market/buylisting/:listingid
 
-Buys a listing on the Community Market.
+Buys an individually addressable Community Market listing. Commodity items use buy orders.
 
 ## Rate limits
 > *No known rate limit*

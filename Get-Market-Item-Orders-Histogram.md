@@ -1,5 +1,7 @@
 # GET /market/itemordershistogram
 
+Returns the legacy buy and sell order histogram.
+
 ## Rate limits
 > 10 unique items query per hour (can query the same 10 items more that)
 
@@ -19,7 +21,7 @@
 > | `country` | string | No | The country code of the region (e.g. `US`) |
 > | `language` | string | No | The language in which the response will be displayed |
 > | `currency` | string | No | The currency in which the response will be displayed |
-> | `item_nameid` | string | Yes | The numeric ID of the item queried |
+> | `item_nameid` | string | Yes | The numeric ID of the item queried. The redesigned market page no longer exposes this value. Use [Get-Market-Order-Book](/Revadike/InternalSteamWebAPI/wiki/Get-Market-Order-Book) for current order-book data. |
 > | `two_factor` | string | No | `TODO` |
 
 ## Response

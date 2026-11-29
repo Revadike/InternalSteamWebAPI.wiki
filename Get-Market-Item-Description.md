@@ -60,6 +60,9 @@ Returns the description of an item by market hash name or bucket ID.
 > | `data.type` | string | The type |
 > | `data.market_name` | string | The market name of the item |
 > | `data.market_hash_name` | string | The market hash name of the item |
+> | `data.market_bucket_group_id` | string | The market bucket-group ID, when the item belongs to a group |
+> | `data.market_bucket_id` | string | The market bucket ID for this item variant, when available |
+> | `data.market_name_inside_group` | string | The variant name within its market bucket group, when available |
 > | `data.market_actions[]` | array | The market actions |
 > | `data.commodity` | boolean | Whether the item is a commodity |
 > | `data.market_tradable_restriction` | number | The market tradable restriction in days |

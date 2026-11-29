@@ -27,6 +27,7 @@ Returns the status of a buy order on the Community Market.
 > | `success` | number | Whether the request was successful (`1` = found) |
 > | `purchased` | boolean | Whether the buy order was purchased |
 > | `quantity_remaining` | number | The remaining quantity |
+> | `purchases[]` | array | Purchase details when the buy order is filled |
 
 > ### 400 Bad Request
 > The response body is `[]`.
