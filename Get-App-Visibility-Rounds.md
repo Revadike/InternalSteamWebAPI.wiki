@@ -34,6 +34,12 @@ Returns the visibility rounds (launch and update) of an app, used by the communi
 > | `data[].feature_type` | number | The visibility round type (matches the `type` query parameter) |
 > | `data[].announcementid` | string | The 64-bit ID of the announcement |
 
+> ### 400 Bad Request
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `success` | number | Whether the request was successful |
+> | `msg` | string | The error message |
+
 > ### 401 Unauthorized
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|

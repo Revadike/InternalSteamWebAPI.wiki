@@ -29,6 +29,11 @@ Returns the depot branches (builds) of an app, used by the community event edito
 > | `branches[].build_id` | number | The build ID of the branch |
 > | `branches[].date` | number | Unix timestamp when the build was set on the branch |
 
+> ### 400 Bad Request
+> | **Name** | **Type** | **Description** |
+> |:---|:---|:---|
+> | `success` | number | Whether the request was successful |
+
 > ### 401 Unauthorized
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
